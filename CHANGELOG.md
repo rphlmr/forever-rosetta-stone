@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Added Lord Grayson Shadowbreaker's missing turn-in dialogue for A Friend of the Family (quest 98191) in all 19 supported languages. He now addresses you by your character's class.
+
 ## [1.10.3] - 2026-11-28
 
 ### Fixed
