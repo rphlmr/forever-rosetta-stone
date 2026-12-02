@@ -53,8 +53,8 @@ queueing authorship. This exception applies only to book/letter fields in the de
 ## Target languages
 
 Official Forever locales are `enUS`, `deDE`, `esES`, `esMX`, `frFR`, `koKR`, `ptBR`, `ruRU`,
-`zhCN` and `zhTW`. Additional locales are `csCZ`, `daDK`, `hrHR`, `itIT`, `ltLT`, `plPL`, `svSE`,
-`trTR` and `ukUA`; Italian belongs to this additional group for Forever. Code owns these
+`zhCN` and `zhTW`. Additional locales are `csCZ`, `daDK`, `hrHR`, `itIT`, `ltLT`, `plPL`, `roRO`, `svSE`,
+`thTH`, `trTR` and `ukUA`; Italian belongs to this additional group for Forever. Code owns these
 sets in [`official_text.py`](../tools/catalogs/official_text.py); configured targets live in
 [`catalogs/quests/metadata.json`](../catalogs/quests/metadata.json).
 Quest text and NPC dialogue have [specific exceptions](#quest-text-and-captured-objectives).

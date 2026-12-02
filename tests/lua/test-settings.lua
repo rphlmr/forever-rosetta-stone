@@ -193,7 +193,7 @@ do
     local resolvedWidth = 0
     languageList.GetWidth = function() return resolvedWidth end
     -- Native size callbacks can precede the anchor-derived GetWidth update.
-    languageList:Fire("OnSizeChanged", 635, 206)
+    languageList:Fire("OnSizeChanged", 635, 228)
     equal(languageList.buttons[1]:GetWidth(), 188.75, "size callback uses its resolved width instead of stale GetWidth")
     local host = languageList:GetParent()
     Addon:AttachRadioList(host, "locale")
@@ -227,6 +227,7 @@ do
         zhCN = [[Fonts\ARKai_T.ttf]],
         zhTW = chineseFont,
         koKR = [[Fonts\2002.TTF]],
+        thTH = [[Interface\AddOns\ForeverRosettaStone\media\fonts\Sarabun-Regular.ttf]],
     }
     local tip = Addon:GetWidgetTooltip()
     local accurateLines = tip.accurateLines
@@ -241,7 +242,18 @@ do
         equal(button.text:GetText(), nativeLabel, "radio displays the original language name")
         local alphabet = ({ zhTW = "traditionalchinese", zhCN = "simplifiedchinese", koKR = "korean",
             ruRU = "russian", ukUA = "russian" })[button.value] or "roman"
-        if button.value == "csCZ" or button.value == "ltLT" then
+        if button.value == "thTH" then
+            equal(button.text:GetFontObject(), ForeverRosettaStoneThaiLabelFont,
+                "Thai radio inherits the dedicated font object")
+            equal(select(1, button.text:GetFont()), font, "radio uses the Thai font: " .. nativeLabel)
+            equal(Addon:UsesNonSpaceWrap(button.value), true, "Thai enables wrapping without spaces")
+            local nativeSample, thaiSample = Addon:GetOptionPreview("locale", button.value)
+            local sampleID = databaseAPI:GetItemName(19019, button.value) and 19019 or 6948
+            equal(nativeSample:find(databaseAPI:GetItemName(sampleID, GetLocale()), 1, true) ~= nil, true,
+                "the source preview uses the same item as the sparse locale")
+            equal(thaiSample:find(databaseAPI:GetItemName(sampleID, button.value), 1, true) ~= nil, true,
+                "the Thai preview uses an item translated by the pilot")
+        elseif button.value == "csCZ" or button.value == "ltLT" or button.value == "roRO" then
             equal(button.text.fontObject, ForeverRosettaStoneExtendedLatinLabelFont,
                 "extended Latin labels inherit the shared font object before the panel opens")
             equal(select(1, button.text:GetFont()), notoSans, "radio uses extended Latin glyphs: " .. nativeLabel)
@@ -316,7 +328,7 @@ do
     equal(positionList.buttons[3].navigationOverrides.down(), true, "no row below keeps focus in place")
     SmartNavigation.GetButtonInfoInDirection = navigation
     local rows = math.ceil(#languageList.buttons / 2)
-    equal(4 + rows * 22 + 4 <= 206, true, "language template height fits every language row")
+    equal(4 + rows * 22 + 4 <= 228, true, "language template height fits every language row")
 end
 for locale in pairs(ForeverRosettaStoneDB:GetLocales()) do
     equal(available[locale] ~= nil, locale ~= "enGB" and locale:sub(1, 2) ~= GetLocale():sub(1, 2),

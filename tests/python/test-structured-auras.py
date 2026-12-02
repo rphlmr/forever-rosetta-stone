@@ -38,7 +38,7 @@ class StructuredAuraTests(unittest.TestCase):
                 assert(loadfile('ForeverRosettaStone/locales/tooltips/' .. locale .. '.lua'))('addon', addon)
             end
             for _, path in ipairs({'tooltips/tooltip-extra-formats.lua', 'tooltips/spell-live-values.lua',
-                'tooltips/tooltip-descriptions.lua', 'tooltips/components/spell-tooltip.lua'}) do
+                'tooltips/client-labels.lua', 'tooltips/tooltip-descriptions.lua', 'tooltips/components/spell-tooltip.lua'}) do
                 assert(loadfile('ForeverRosettaStone/' .. path))('addon', addon)
             end
             aura = {spellId = 1243, points = {4}, dispelName = 'Magic', expirationTime = 3160, timeMod = 1}
@@ -99,6 +99,16 @@ class StructuredAuraTests(unittest.TestCase):
                 })
                 assert(#rows==2 and rows[2].left:find('6',1,true))
                 assert(not rows[2].left:find('999',1,true))
+            end
+        ''')
+
+    def test_typed_dispel_can_use_catalog_only_labels(self):
+        self.lua.execute(b'''
+            for _, locale in ipairs({'ltLT', 'thTH'}) do
+                targetLocale = locale
+                render(1243)
+                local label = ForeverRosettaStoneDB:GetGlobalStringByKey('STRING_SCHOOL_MAGIC', locale)
+                assert(label and rows[1].right == label, locale)
             end
         ''')
 

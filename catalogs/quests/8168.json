@@ -1116,6 +1116,86 @@
         }
       }
     },
+    "roRO": {
+      "description": "{name}, bătălia pentru Bazinul Arathi este o luptă pentru resurse și teritoriu.  Punctele-cheie din zonă trebuie să fie ținute și exploatate pentru a le furniza forțelor noastre materiile prime și proviziile de care au mare nevoie.  Îți încredințez sarcina de a ataca punctele cele mai îndepărtate de baza noastră din Bazinul Arathi.\n\nAtacă ferma, mina, gaterul și fierăria când se află sub controlul inamicului.  Găsește stindardul inamicului și smulge-l de pe catarg!\n\nDupă ce ai făcut asta în toate cele patru puncte, întoarce-te la mine.",
+      "dialogue": {
+        "1bbc3d203ffe4c738c54": "Am primit rapoarte despre isprăvile tale din Bazinul Arathi, $n.  Bravo!  Cu oameni ca tine alături de noi în aceste lupte, am încredere că într-o zi ne vom recuceri ținuturile natale.",
+        "f50bdaf5eb632a4bd33f": "$N, bătălia pentru Bazinul Arathi este o luptă pentru resurse și teritoriu.  Punctele-cheie din zonă trebuie să fie ținute și exploatate pentru a le furniza forțelor noastre materiile prime și proviziile de care au mare nevoie.  Îți încredințez sarcina de a ataca punctele cele mai îndepărtate de baza noastră din Bazinul Arathi.$B$BAtacă ferma, mina, gaterul și fierăria când se află sub controlul inamicului.  Găsește stindardul inamicului și smulge-l de pe catarg!$B$BDupă ce ai făcut asta în toate cele patru puncte, întoarce-te la mine."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Mină atacată",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Gater atacat",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Fierărie atacată",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} Fermă atacată",
+          "type": "monster"
+        }
+      ],
+      "summary": "Atacă mina, gaterul, fierăria și ferma, apoi întoarce-te la mareșalul de câmp Oslight în Refuge Pointe.",
+      "title": "Bătălia pentru Bazinul Arathi!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.1bbc3d203ffe4c738c54": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f50bdaf5eb632a4bd33f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "{name}, битва за Низину Арати – это битва за ресурсы и за территорию. Ключевые точки на этой местности нужно удерживать с целью обеспечить наши силы поставками сырья и различных припасов. Я отдаю тебе приказ атаковать самые удаленные от нашей базы точки. \n\nНапади на ферму, рудник, лесопилку и кузницу, когда они будут находиться под контролем врага. Найди вражеский флаг и сорви его с флагштока! \n\nКогда сумеешь сделать это в четырех указанных точках, возвращайся ко мне.",
       "dialogue": {
@@ -1282,6 +1362,86 @@
             "sourceLocale": "enUS",
             "sourceRevision": "0.10.1",
             "sourceTextSha256": "3328eb46ca9e40597d9db7da9d1fda4a09ae22e072e68af769b2f9b3344dce01"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "{name} ศึกชิง Arathi Basin คือการต่อสู้เพื่อทรัพยากรและดินแดน เราต้องยึดและดำเนินงานตามจุดยุทธศาสตร์ในพื้นที่ เพื่อส่งวัตถุดิบและเสบียงที่กองกำลังของเราต้องการอย่างยิ่ง ข้ามอบหมายให้เจ้าเข้าจู่โจมจุดที่อยู่ไกลจากฐานของเราใน Arathi Basin มากที่สุด\n\nจงจู่โจมฟาร์ม เหมือง โรงเลื่อย และโรงตีเหล็กขณะที่ศัตรูควบคุมอยู่ หาธงของศัตรูแล้วกระชากมันลงจากเสา!\n\nเมื่อเจ้าทำเช่นนี้ครบทั้งสี่จุดแล้ว จงกลับมาหาข้า",
+      "dialogue": {
+        "1bbc3d203ffe4c738c54": "ข้าได้รับรายงานวีรกรรมของเจ้าใน Arathi Basin แล้ว $n ทำได้ดีมาก! เมื่อมีคนอย่างเจ้ามาร่วมต่อสู้ที่นี่ ข้าเชื่อว่าสักวันเราจะยึดบ้านเกิดกลับคืนมาได้",
+        "f50bdaf5eb632a4bd33f": "$N ศึกชิง Arathi Basin คือการต่อสู้เพื่อทรัพยากรและดินแดน เราต้องยึดและดำเนินงานตามจุดยุทธศาสตร์ในพื้นที่ เพื่อส่งวัตถุดิบและเสบียงที่กองกำลังของเราต้องการอย่างยิ่ง ข้ามอบหมายให้เจ้าเข้าจู่โจมจุดที่อยู่ไกลจากฐานของเราใน Arathi Basin มากที่สุด$B$Bจงจู่โจมฟาร์ม เหมือง โรงเลื่อย และโรงตีเหล็กขณะที่ศัตรูควบคุมอยู่ หาธงของศัตรูแล้วกระชากมันลงจากเสา!$B$Bเมื่อเจ้าทำเช่นนี้ครบทั้งสี่จุดแล้ว จงกลับมาหาข้า"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "จู่โจมเหมืองแล้ว {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "จู่โจมโรงเลื่อยแล้ว {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "จู่โจมโรงตีเหล็กแล้ว {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "จู่โจมฟาร์มแล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "จู่โจมเหมือง โรงเลื่อย โรงตีเหล็ก และฟาร์ม แล้วกลับไปหา Field Marshal Oslight ที่ Refuge Pointe",
+      "title": "ศึกชิง Arathi Basin!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.1bbc3d203ffe4c738c54": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f50bdaf5eb632a4bd33f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

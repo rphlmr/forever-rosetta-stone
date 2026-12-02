@@ -76,6 +76,32 @@ with no online translation service needed while you play.
 
 See the [player guide](https://github.com/rphlmr/forever-rosetta-stone/blob/main/docs/player-guide.md) for settings, quest controls, and gamepad navigation.
 
+## Supported Languages
+
+Forever Rosetta Stone offers **21 translation locales** for WoW Forever.
+
+- **English** (English)
+- **French** (Français)
+- **German** (Deutsch)
+- **Spanish (Spain)** (Español)
+- **Spanish (Latin America)** (Español latinoamericano)
+- **Italian** (Italiano)
+- **Portuguese (Brazil)** (Português brasileiro)
+- **Russian** (Русский)
+- **Ukrainian** (Українська)
+- **Polish** (Polski)
+- **Czech** (Čeština)
+- **Danish** (Dansk)
+- **Swedish** (Svenska)
+- **Croatian** (Hrvatski)
+- **Lithuanian** (Lietuvių)
+- **Turkish** (Türkçe)
+- **Romanian** (Română)
+- **Thai** (ภาษาไทย)
+- **Korean** (한국어)
+- **Simplified Chinese** (简体中文)
+- **Traditional Chinese** (繁體中文)
+
 ## Translations and AI
 
 The database combines game data, community translations, and translations generated or adapted with AI.

@@ -1072,6 +1072,82 @@
         }
       }
     },
+    "roRO": {
+      "description": "Îi ținem prizonieri, {race}. Vorbesc despre comandanții lor de escadrilă. A fost o luptă aprigă pe cer, dar până la urmă au căzut! Din păcate, cei mai buni piloți ai noștri au fost doborâți într-un contraatac asupra fortăreței Frostwolf. Trebuie să afli ce s-a întâmplat cu ei.\n\nCaută în vestul Tower Point și la fortăreața Frostwolf. Acestea au fost ultimele locuri în care se știa că se aflau. Cercetează bine zonele acestea.",
+      "dialogue": {
+        "bfb62e87929cf223a266": "Îi ținem prizonieri, $r. Vorbesc despre comandanții lor de escadrilă. A fost o luptă aprigă pe cer, dar până la urmă au căzut! Din păcate, cei mai buni piloți ai noștri au fost doborâți într-un contraatac asupra fortăreței Frostwolf. Trebuie să afli ce s-a întâmplat cu ei.$B$BCaută în vestul Tower Point și la fortăreața Frostwolf. Acestea au fost ultimele locuri în care se știa că se aflau. Cercetează bine zonele acestea.",
+        "c109b7baef471a245774": "Ai ceva ce m-ar interesa să aud?",
+        "ed15e020cc779b612b09": "Incredibil! I-ai eliberat, nu-i așa? Nu-i așa??? Ei bine, măcar știm unde au fost ținuți."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Locul unde se află Ichman a fost descoperit",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Locul unde se află Vipore a fost descoperit",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Locul unde se află Slidore a fost descoperit",
+          "type": "monster"
+        }
+      ],
+      "summary": "Călătorește pe teritoriul Frostwolf și caută-i pe comandanții de escadrilă Slidore, Vipore și Ichman. Întoarce-te la comandantul Duffy dacă îți îndeplinești misiunea.",
+      "title": "Stăpânii căzuți ai cerului",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.bfb62e87929cf223a266": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c109b7baef471a245774": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ed15e020cc779b612b09": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Мы взяли их в плен, {race}. Мы захватили командиров звена. В небе разразилась яростная битва, но в итоге они все же уступили! К сожалению, во время контратаки против крепости Северного Волка были сбиты наши лучшие пилоты. Нужно выяснить, что с ними случилось. \n\nОбыщи западную Смотровую башню и крепость Северного Волка. Там они были замечены в последний раз. Как можно тщательней осмотри эти районы.",
       "dialogue": {
@@ -1229,6 +1305,82 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "b252b9b96055c599ef9571c8207508a82a6ffa64e9b07565b150229c6c5cf349"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เราจับพวกมันเป็นเชลยไว้แล้ว {race} ข้าหมายถึงผู้บัญชาการกองบินของพวกมันน่ะ การต่อสู้บนฟ้านั้นดุเดือด แต่ในที่สุดพวกมันก็ร่วงลงมา! น่าเสียดายที่นักบินฝีมือดีที่สุดของเราถูกยิงร่วงระหว่างการโจมตีตอบโต้ที่ Frostwolf Keep เจ้าต้องไปสืบว่าเกิดอะไรขึ้นกับพวกเขา\n\nค้นหาที่ Tower Point West และ Frostwolf Keep นั่นคือสถานที่สุดท้ายที่เรารู้ว่าพวกเขาอยู่ จงค้นพื้นที่เหล่านี้ให้ทั่ว",
+      "dialogue": {
+        "bfb62e87929cf223a266": "เราจับพวกมันเป็นเชลยไว้แล้ว $r ข้าหมายถึงผู้บัญชาการกองบินของพวกมันน่ะ การต่อสู้บนฟ้านั้นดุเดือด แต่ในที่สุดพวกมันก็ร่วงลงมา! น่าเสียดายที่นักบินฝีมือดีที่สุดของเราถูกยิงร่วงระหว่างการโจมตีตอบโต้ที่ Frostwolf Keep เจ้าต้องไปสืบว่าเกิดอะไรขึ้นกับพวกเขา$B$Bค้นหาที่ Tower Point West และ Frostwolf Keep นั่นคือสถานที่สุดท้ายที่เรารู้ว่าพวกเขาอยู่ จงค้นพื้นที่เหล่านี้ให้ทั่ว",
+        "c109b7baef471a245774": "มีอะไรที่ข้าอยากฟังบ้างไหม?",
+        "ed15e020cc779b612b09": "เหลือเชื่อ! เจ้าปล่อยพวกเขาเป็นอิสระแล้วใช่ไหม? ใช่ไหม??? อย่างน้อยเราก็รู้แล้วว่าพวกเขาถูกขังไว้ที่ไหน"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "พบตำแหน่งของ Ichman แล้ว {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "พบตำแหน่งของ Vipore แล้ว {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "พบตำแหน่งของ Slidore แล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "เดินทางไปยังดินแดน Frostwolf และตามหา Wing Commander Slidore, Wing Commander Vipore และ Wing Commander Ichman เมื่อทำภารกิจสำเร็จให้กลับไปหา Commander Duffy",
+      "title": "จ้าวเวหาผู้ร่วงหล่น",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.bfb62e87929cf223a266": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c109b7baef471a245774": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ed15e020cc779b612b09": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

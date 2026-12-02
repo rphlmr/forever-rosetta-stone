@@ -36,6 +36,12 @@ local function NativeFormat(key)
     return Readable(value, "string") and CanonicalFormat(value) or nil
 end
 
+local function TargetFormat(key, locale)
+    local formats = locale == "enUS" and Addon.englishTooltipFormats
+        or Addon.tooltipFormatsByLocale and Addon.tooltipFormatsByLocale[locale]
+    return formats and formats[key] or Addon.GetClientLabel and Addon:GetClientLabel(key, locale)
+end
+
 local function Normalize(text, preserveMarkup)
     if preserveMarkup then
         text = text:gsub("|C", "|c"):gsub("|R", "|r"):gsub("|T([^:|]+)[^|]*|t", "|T%1|t")
@@ -237,9 +243,7 @@ local function TranslateTooltipEffect(addon, line, kind, id, locale, data)
             if effect.spellID == line.spellID and effect.triggerType == 6 then count = count + 1 end
         end
         if count ~= 1 then return nil, true end
-        local formats = (locale == "enUS") and addon.englishTooltipFormats
-            or addon.tooltipFormatsByLocale and addon.tooltipFormatsByLocale[locale]
-        local prefix = formats and formats.ITEM_SPELL_TRIGGER_ONUSE
+        local prefix = TargetFormat("ITEM_SPELL_TRIGGER_ONUSE", locale)
         local target = ForeverRosettaStoneDB:GetItemDetails(id, locale)
         local description = type(target) == "table" and target.description
         if not Readable(prefix, "string") or not prefix:find("%S")
@@ -301,10 +305,8 @@ local function TranslateTooltipEffect(addon, line, kind, id, locale, data)
     local key = linked and ({ [0] = "ITEM_SPELL_TRIGGER_ONUSE", [1] = "ITEM_SPELL_TRIGGER_ONEQUIP",
         [2] = "ITEM_SPELL_TRIGGER_ONPROC" })[linked.triggerType]
     if not key then return nil, true end
-    local formats = (locale == "enUS") and addon.englishTooltipFormats
-        or addon.tooltipFormatsByLocale and addon.tooltipFormatsByLocale[locale]
-    local prefix = formats and formats[key]
-    local captured = prefix and TranslateCapturedEffect(addon, line, locale, key, formats)
+    local prefix = TargetFormat(key, locale)
+    local captured = prefix and TranslateCapturedEffect(addon, line, locale, key, prefix)
     -- Item effects use displayed values just like spells, talents and auras.
     -- An incomplete capture must never fall back to calculated character values.
     return captured, true
@@ -379,7 +381,7 @@ local function TranslateFormat(text, source, target, translateValue, strict, loc
     return RenderFormatArguments(target, arguments, locale)
 end
 
-TranslateCapturedEffect = function(addon, line, locale, key, formats)
+TranslateCapturedEffect = function(addon, line, locale, key, localizedPrefix)
     if not Readable(line.leftText, "string")
         or not Readable(NativeFormat(key), "string") then return end
     -- Same-language effects already contain the client's exact wording and typography.
@@ -389,7 +391,7 @@ TranslateCapturedEffect = function(addon, line, locale, key, formats)
     local targetPrefix = ""
     if native:sub(1, #prefix) == prefix then
         native = native:sub(#prefix + 1):gsub("^[ \t\r\n]+", "")
-        targetPrefix = formats[key] .. " "
+        targetPrefix = localizedPrefix .. " "
     end
     -- Parentheses can belong to the catalog description rather than a cooldown suffix.
     local function Description(body)
@@ -401,9 +403,10 @@ TranslateCapturedEffect = function(addon, line, locale, key, formats)
     -- Match the client's cooldown formats rather than assuming ASCII delimiters.
     for _, suffixKey in ipairs({"ITEM_COOLDOWN_TOTAL_SEC", "ITEM_COOLDOWN_TOTAL_MIN",
         "ITEM_COOLDOWN_TOTAL_HOURS", "ITEM_COOLDOWN_TOTAL_DAYS", "ITEM_COOLDOWN_TOTAL"}) do
-        if formats[suffixKey] and Readable(NativeFormat(suffixKey), "string") then
+        local targetSuffix = TargetFormat(suffixKey, locale)
+        if targetSuffix and Readable(NativeFormat(suffixKey), "string") then
             for start in native:gmatch("[ \t\r\n]+()") do
-                local translatedSuffix = TranslateFormat(native:sub(start), NativeFormat(suffixKey), formats[suffixKey], function(value)
+                local translatedSuffix = TranslateFormat(native:sub(start), NativeFormat(suffixKey), targetSuffix, function(value)
                             return addon:TranslateLiveTooltipValue(value, locale, false)
                         or addon:TranslateLiveTooltipValue(value, locale, true)
                 end, true, locale)
@@ -424,7 +427,7 @@ function Addon:TranslateOwnedTooltipFormat(text, key, locale, convert)
     return Readable(target, "string") and TranslateFormat(text, NativeFormat(key), target, convert, true, locale) or nil
 end
 
-local function TranslateKnownFormats(text, formats, translateValue, strict, locale, sources)
+local function TranslateKnownFormats(text, formats, translateValue, strict, locale, sources, getTarget)
     if Addon.GetClientLabelFormats and not sources then
         formats = Addon:GetClientLabelFormats(text, locale or "enUS", formats)
     end
@@ -433,7 +436,10 @@ local function TranslateKnownFormats(text, formats, translateValue, strict, loca
     for key, target in pairs(formats) do
         local source = sources and sources[key] or NativeFormat(key)
         if Readable(source, "string") and not source:find("%%") and Normalize(source) == normalized
-            and (not exactKey or key < exactKey) then exact, exactKey = target, key end
+            and (not exactKey or key < exactKey) then
+            if getTarget then target = getTarget(key) end
+            if target then exact, exactKey = target, key end
+        end
     end
     if exact then return exact end
 
@@ -447,7 +453,8 @@ local function TranslateKnownFormats(text, formats, translateValue, strict, loca
             -- Reject incompatible literals before building patterns or translating captures.
             -- Plural markup must still be expanded by TranslateFormat.
             if prefix:find("|4", 1, true) or normalized:sub(1, #prefix) == prefix then
-                local translated = TranslateFormat(text, source, target, translateValue and function(value)
+                if getTarget then target = getTarget(key) end
+                local translated = target and TranslateFormat(text, source, target, translateValue and function(value)
                     return translateValue(value, key)
                 end, strict, locale)
                 local literals = normalizedSource:gsub("%%[%d%.%$]*[dscfFg]", "")
@@ -591,39 +598,57 @@ function Addon:TranslateCharacterStatText(text, locale, labelKey)
     if not Readable(text, "string") then return end
     -- The pinned itIT stat sources are English fallback, so authored targets also apply within that locale.
     if (locale == GetLocale() and locale ~= "itIT") or not HasTranslatableText(text) then return text end
-    local formats = self.characterStatFormats[locale]
-    if not formats then return end
+    local staticFormats = self.characterStatFormats[locale]
+    local statKeys = staticFormats or self.characterStatFormats.enUS
+    if not staticFormats and not self.GetClientLabel then return end
+    local function StatTarget(key)
+        if staticFormats then return staticFormats[key] end
+        return self:GetClientLabel(key, locale)
+    end
     local function TranslateValue(value)
         if not HasTranslatableText(value) then return value end
         -- Rendered text has the elided "de"/"d'"; raw tooltip data keeps the "|2" code.
         if GetLocale() == "frFR" then
             value = value:gsub("^|2 ?", ""):gsub("^de ", ""):gsub("^d'", ""):gsub("^d’", "")
         end
-        for key, target in pairs(formats) do
-            if Readable(NativeFormat(key), "string") and Normalize(value) == Normalize(NativeFormat(key)) then return target end
+        local normalized = Normalize(value)
+        for key in pairs(statKeys) do
+            local native = NativeFormat(key)
+            if Readable(native, "string") and normalized == Normalize(native) then
+                local target = StatTarget(key)
+                if target then return target end
+            end
         end
         local shared = self.tooltipFormatsByLocale and self.tooltipFormatsByLocale[locale]
+            or not staticFormats and self.englishTooltipFormats
         for key, target in pairs(shared or {}) do
-            if Readable(NativeFormat(key), "string") and Normalize(value) == Normalize(NativeFormat(key)) then return target end
+            local native = NativeFormat(key)
+            if Readable(native, "string") and normalized == Normalize(native) then
+                local translated = staticFormats and target or TargetFormat(key, locale)
+                if translated then return translated end
+            end
         end
     end
     local sources = {}
-    for key in pairs(formats) do
-        if Readable(NativeFormat(key), "string") then sources[key] = NativeFormat(key):gsub("|2", "") end
+    for key in pairs(statKeys) do
+        local native = NativeFormat(key)
+        if Readable(native, "string") then sources[key] = native:gsub("|2", "") end
     end
-    local translated = TranslateKnownFormats(text, formats, TranslateValue, true, locale, sources)
+    local translated = TranslateKnownFormats(text, statKeys, TranslateValue, true, locale, sources,
+        not staticFormats and StatTarget or nil)
     if translated then return translated end
 
     local prefix, body, suffix = text:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
     body = body or text
     local title, titleKey, titleLength
-    for key, target in pairs(formats) do
+    for key in pairs(statKeys) do
         local label = NativeFormat(key)
         if Readable(label, "string") and not label:find("%%") and body:sub(1, #label) == label then
             local value = body:sub(#label + 1)
             if not HasTranslatableText(value) and (not titleLength or #label > titleLength
                 or (#label == titleLength and (key == labelKey or (titleKey ~= labelKey and key < titleKey)))) then
-                title, titleKey, titleLength = target .. value, key, #label
+                local target = StatTarget(key)
+                if target then title, titleKey, titleLength = target .. value, key, #label end
             end
         end
     end
@@ -633,8 +658,9 @@ function Addon:TranslateCharacterStatText(text, locale, labelKey)
     if Readable(warning, "string") and text:sub(-#warning) == warning and #text > #warning then
         local body = text:sub(1, #text - #warning):gsub("[ \t\r\n]+$", "")
         local result = self:TranslateCharacterStatText(body, locale, labelKey)
-        if result and formats.SPIRIT_STANDING_WARNING then
-            return result .. "\n\n" .. formats.SPIRIT_STANDING_WARNING
+        local targetWarning = StatTarget("SPIRIT_STANDING_WARNING")
+        if result and targetWarning then
+            return result .. "\n\n" .. targetWarning
         end
     end
 
@@ -1202,10 +1228,6 @@ function Addon:GetEnglishTooltipSubtext(line, kind, id)
     return TranslateSharedTooltipText(self, line.rightText, "enUS")
 end
 
-local function GetTargetFormats(locale)
-    return Addon.tooltipFormatsByLocale and Addon.tooltipFormatsByLocale[locale]
-end
-
 local function TranslateLocalizedTooltipLine(self, line, kind, id, locale, data, sharedTextCache)
     if kind == "item" then
         local enchantment = TranslateItemEnchantment(self, line, locale)
@@ -1245,8 +1267,7 @@ local function TranslateLocalizedTooltipLine(self, line, kind, id, locale, data,
     end
     local left, right = line.leftText, line.rightText
     if IsLineType(line, "SellPrice") and Readable(line.price, "number") then
-        local formats = GetTargetFormats(locale)
-        local label = formats and formats.SELL_PRICE
+        local label = TargetFormat("SELL_PRICE", locale)
         if label then
             label = label:gsub("[ \t\r\n]+$", "")
             local hasColon = label:sub(-1) == ":" or label:sub(-3) == "："
@@ -1783,8 +1804,8 @@ function Addon:FillEnglishTooltip(spec)
             local liveAura = self.GetTooltipAuraData and self:GetTooltipAuraData(source)
             local dispel = liveAura and liveAura.spellId == spec.id and liveAura.dispelName
             if Readable(dispel, "string") then
-                local formats = GetTargetFormats(locale)
-                subtext = formats and formats["AURA_DISPEL_" .. dispel]
+                subtext = TargetFormat("AURA_DISPEL_" .. dispel, locale)
+                if not subtext and dispel == "Magic" then subtext = TargetFormat("STRING_SCHOOL_MAGIC", locale) end
             end
             subtext = subtext or TranslateSharedTooltipText(self, nameLine.rightText, locale)
         elseif spec.kind == "talent" then

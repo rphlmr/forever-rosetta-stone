@@ -11,7 +11,7 @@ from database_harness import ROOT, install_metadata, load_database, read_metadat
 
 sys.path.insert(0, str(ROOT))
 from tools.catalogs.catalog_storage import load_catalog
-from tools.build.runtime_catalog import EXCLUDED_QUEST_STATUSES
+from tools.build.runtime_catalog import EXCLUDED_QUEST_STATUSES, project_localized_record
 
 
 LABELS = {
@@ -29,8 +29,10 @@ LABELS = {
     'csCZ': (('Mág', 'Člověk'), ('Mágyně', 'Člověk')),
     'daDK': (('Magiker', 'Menneske'), ('Magiker', 'Menneske')),
     'hrHR': (('Mag', 'Čovjek'), ('Maga', 'Čovjek')),
+    'ltLT': (('Magas', 'Žmogus'), ('Magė', 'Žmogus')),
     'plPL': (('Mag', 'Człowiek'), ('Magini', 'Człowiek')),
     'svSE': (('Magiker', 'Människa'), ('Magiker', 'Människa')),
+    'thTH': (('จอมเวท', 'มนุษย์'), ('จอมเวท', 'มนุษย์')),
     'trTR': (('Büyücü', 'İnsan'), ('Büyücü', 'İnsan')),
     'ukUA': (('Маг', 'Людина'), ('Магиня', 'Людина')),
 }
@@ -104,8 +106,8 @@ class QuestVariableMatrix(unittest.TestCase):
             function addon:GetTargetLocale() return target end
             function GetLocale() return source end
             function UnitName() return 'Rosetta' end
-            function UnitClass() return 'NativeClass', 'MAGE' end
-            function UnitRace() return 'NativeRace', 'Human' end
+            function UnitClass() return 'NativeClass', 'MAGE', 8 end
+            function UnitRace() return 'NativeRace', 'Human', 1 end
             function UnitSex() return sex end
             objectives = {}
             changedObjectives = {}
@@ -135,7 +137,10 @@ class QuestVariableMatrix(unittest.TestCase):
                 counts['excluded'] += 1
                 continue
             counts['eligible'] += 1
-            records = quest.get('locales', {})
+            records = {
+                locale: project_localized_record('quests', int(quest_id), quest, locale, {}) or {}
+                for locale in quest['locales']
+            }
             variable_fields = {}
             for locale, record in records.items():
                 for field, text in fields(record):

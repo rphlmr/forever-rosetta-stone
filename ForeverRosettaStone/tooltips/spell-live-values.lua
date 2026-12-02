@@ -692,6 +692,7 @@ local function Match(segments,native,sourceLocale,targetLocale,valueLocale)
                 local target = valueLocale == targetLocale and location
                     or ForeverRosettaStoneDB.TranslateLocationLabel
                         and ForeverRosettaStoneDB:TranslateLocationLabel(location, valueLocale, targetLocale)
+                    or node.expected
                 if target then value={text=target,canonical=captured,capturedText=not node.expected} end
             end
         elseif node.valueType=="icon" then

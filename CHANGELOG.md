@@ -2,9 +2,20 @@
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-02
+
+### Added
+
+- Added 11 NPCs, 11 books and letters, and 10 book pages from verified sources.
+- Added Romanian coverage to 85,210 existing catalog entries, including quests, NPCs and their dialogue, items, spells, talents, books, zones, and shared interface labels.
+- Added Thai coverage to 85,275 existing catalog entries, including quests, NPCs and their dialogue, items, spells, talents, books, zones, and shared interface labels. Thai text uses the bundled Sarabun font.
+
 ### Fixed
 
-- Added Lord Grayson Shadowbreaker's missing turn-in dialogue for A Friend of the Family (quest 98191) in all 19 supported languages. He now addresses you by your character's class.
+- Updated 1,086 quest dialogue translations across ten languages using verified Spoken pack text, including 36 previously missing lines.
+- Refreshed 4,370 existing catalog entries with updated quest, NPC, spell, item, and book data. Completed Romanian character-stat labels and Thai and Romanian NPC tooltip formats.
+- Resolved player race and class placeholders in Thai quests and dialogue. Character-stat, sell-price, and Magic dispel labels can use the bundled locale packs, including Thai and Lithuanian.
+- Added Lord Grayson Shadowbreaker's missing turn-in dialogue for A Friend of the Family (quest 98191) in all 21 supported locales. He now addresses you by your character's class.
 
 ## [1.10.3] - 2026-11-28
 

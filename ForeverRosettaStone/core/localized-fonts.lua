@@ -11,7 +11,9 @@ local cyrillic = { latinExtended[1], [[Fonts\FRIZQT___CYR.TTF]] }
 local fonts = {
     csCZ = latinExtended,
     ltLT = latinExtended,
+    roRO = latinExtended,
     ruRU = cyrillic,
+    thTH = { [[Interface\AddOns\ForeverRosettaStone\media\fonts\Sarabun-Regular.ttf]] },
     ukUA = cyrillic,
     zhCN = eastAsianFonts.zhCN,
     zhTW = eastAsianFonts.zhTW,
@@ -23,7 +25,7 @@ function Addon:UsesLocalizedFont(locale)
 end
 
 function Addon:UsesNonSpaceWrap(locale)
-    return eastAsianFonts[locale] ~= nil
+    return eastAsianFonts[locale] ~= nil or locale == "thTH"
 end
 
 local function TryFont(target, candidates, size, flags)

@@ -571,6 +571,7 @@
     "koKR": {
       "description": "아, 안녕하십니까, 이방인이여. 유능한 모험가처럼 보이시는군요. 저는...\r\n\r\n<끔찍한 고통에 시달리며 얼굴을 찡그리는 스카이본 사내>\r\n\r\n...혹시 일거리를 찾고 계십니까? 제 농장을 구할 전투원을 모집하려고 발라나르까지 왔습니다. 관심이 있으시다면 발라나르 서쪽 저지대의 과수원으로 가서 제 아내 아멜리아 윈드필드를 찾아 주세요.",
       "dialogue": {
+        "77e8da683b2067536827": "<알바리온에게 무슨 일이 있었는지 당신의 설명을 경청하는 아멜리아>\n\n그래도 그이가 발라나르에서 안전하다는 건 알게 됐군요.\n\n이방인 손님, 이런 말씀 드리기 싫지만 제 바보 남편이 괜히 여기까지 보내 목숨을 걸게 한 모양입니다. 조금이라도 분별이 있다면 지금 떠나세요. 이건 이방인이 끼어들 싸움이 아닙니다.",
         "fb947c2b66f9a0bac967": "뭐라고요? 알바리온이 살아 있다고요?"
       },
       "objectiveLines": [
@@ -593,6 +594,13 @@
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "koKR"
+          },
+          "dialogue.77e8da683b2067536827": {
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioShared_koKR@20261201T225145Z",
+            "sourceSha256": "b0c41959ccc3090ac8ceed5a45ac0a73c523691973fc39612911f9ca94394322"
           },
           "dialogue.fb947c2b66f9a0bac967": {
             "origin": "ai",
@@ -806,6 +814,66 @@
         }
       }
     },
+    "roRO": {
+      "description": "S--Salut, străine. Pari un aventurier capabil. Eu...\r\n\r\n<Bărbatul din neamul fiilor cerului tresare, suferind în mod vădit dureri cumplite>\r\n\r\n...mă întrebam dacă îți cauți de lucru. Am venit aici, în Valanaar, să recrutez luptători care să mă ajute să-mi salvez ferma. Dacă te interesează, te rog s-o cauți pe soția mea, Aamelia Windfield, la livada noastră de la vest de Valanaar, în șesuri.",
+      "dialogue": {
+        "77e8da683b2067536827": "<Aamelia ascultă în timp ce îi explici ce s-a întâmplat cu Alvarion.>\n\nMăcar știu că va fi în siguranță în Valanaar.\n\nStrăine, îmi pare rău să-ți spun asta, dar cred că soțul meu, idiotul, probabil te-a trimis aici să mori degeaba. Dacă ai un strop de minte, ar trebui să pleci acum. Nu e lupta ta.",
+        "fb947c2b66f9a0bac967": "Ce? Alvarion trăiește?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Găsește-o pe Aamelia Windfield",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Ascultă povestea lui Alvarion Windfield (Opțional)",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ascultă ce are de spus Alvarion Windfield și găsește-o pe Aamelia Windfield la Livada Windfield.",
+      "title": "Dijma de sânge",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.77e8da683b2067536827": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fb947c2b66f9a0bac967": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "З... здравствуй. Кажется, ты опытный искатель приключений. Я...\r\n\r\n<Небеснорожденный морщится – он явно испытывает сильную боль.>\r\n\r\nЯ хотел спросить, не ищешь ли ты какую-нибудь работу... Хочу нанять в Валанааре бойцов, чтобы спасти мою ферму. Если такая задача по тебе, отыщи мою жену, Аамелию Поле Ветров, в нашем саду. Он находится в низине, на западе от Валанаара.",
       "dialogue": {
@@ -922,6 +990,66 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "26426e32d5777dbe7ee88290e7eb1c21e8e7913a7bd4180dce60f0fa789893d8"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ส...สวัสดี คนแปลกหน้า เจ้าดูเหมือนนักผจญภัยที่มีฝีมือ ข้า...\r\n\r\n<ชายชาว Skyborne นิ่วหน้า เห็นได้ชัดว่าเขาเจ็บปวดอย่างแสนสาหัส>\r\n\r\n...ข้าอยากรู้ว่าเจ้ากำลังมองหางานอยู่หรือไม่ ข้ามาที่ Valanaar เพื่อหานักสู้ไปช่วยกอบกู้ฟาร์มของข้า หากเจ้าสนใจ โปรดไปหา Aamelia Windfield ภรรยาของข้าที่สวนผลไม้ของเราทางตะวันตกของ Valanaar ในเขตที่ราบลุ่ม",
+      "dialogue": {
+        "77e8da683b2067536827": "<Aamelia รับฟังขณะที่เจ้าเล่าว่าเกิดอะไรขึ้นกับ Alvarion>\n\nอย่างน้อยข้าก็รู้ว่าเขาจะปลอดภัยใน Valanaar\n\nคนแปลกหน้า ข้าไม่อยากพูดเลย แต่ข้าคิดว่าสามีโง่ๆ ของข้าคงส่งเจ้ามาตายเปล่า หากเจ้ายังมีสติอยู่บ้าง ก็ควรไปเสียเดี๋ยวนี้ นี่ไม่ใช่เรื่องที่เจ้าต้องมาสู้",
+        "fb947c2b66f9a0bac967": "อะไรนะ? Alvarion ยังมีชีวิตอยู่หรือ?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ตามหา Aamelia Windfield",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} ฟังเรื่องราวของ Alvarion Windfield (ไม่บังคับ)",
+          "type": "monster"
+        }
+      ],
+      "summary": "ฟังสิ่งที่ Alvarion Windfield จะบอก และตามหา Aamelia Windfield ที่สวนผลไม้ Windfield",
+      "title": "ส่วยโลหิต",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.77e8da683b2067536827": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fb947c2b66f9a0bac967": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1045,6 +1173,7 @@
     "zhCN": {
       "description": "你、你好，陌生人。看得出，你是个能干的冒险者。我……\r\n\r\n<这位天裔男子痛苦地皱起脸，显然正忍受着剧痛>\r\n\r\n……想问问你，愿不愿意接份差事？我来瓦拉纳尔，是想找些能打的人，救救我的农场。如果你有兴趣，就去西边低地的果园找我妻子阿米莉亚·风野吧。",
       "dialogue": {
+        "77e8da683b2067536827": "<阿米莉亚听你讲述了阿尔瓦里昂的遭遇。>\n\n至少我知道他在瓦拉纳尔会很安全。\n\n陌生人，这话我实在不想说，但我那白痴丈夫八成只是派你来白白送死的。你要是还有点理智，现在就该走。这趟浑水你不该趟。",
         "fb947c2b66f9a0bac967": "什么？阿尔瓦里昂还活着？"
       },
       "objectiveLines": [
@@ -1067,6 +1196,13 @@
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "zhCN"
+          },
+          "dialogue.77e8da683b2067536827": {
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioShared_zhCN@20261130T164833Z",
+            "sourceSha256": "a57fbc6112afa0af09a56941432ef9b0c9f5a5656628fec0881dec32695723fa"
           },
           "dialogue.fb947c2b66f9a0bac967": {
             "origin": "ai",
@@ -1104,6 +1240,7 @@
     "zhTW": {
       "description": "你、你好啊，陌生人。你看起來像是有本領的冒險者。我…\r\n\r\n<天裔精靈男子的身體畏縮了一下，顯然正受到劇烈疼痛折騰。>\r\n\r\n…你想不想找工作？我到瓦拉納爾這裡來招募打手，拯救我的農場。如果你有興趣，請你去我們在瓦拉納爾西邊低地的果園，找我妻子阿梅莉雅‧荒原。",
       "dialogue": {
+        "77e8da683b2067536827": "<阿梅莉雅聽著你解釋亞瓦里安的狀況。>\n\n至少我知道他在瓦拉納爾安全了。\n\n陌生人，我很不想這麼說，但我覺得我的傻丈夫送你來這裡，只會害你白白喪命而已。如果你還夠理智的話，最好立刻離開。這真的不是你該面對的戰鬥。",
         "fb947c2b66f9a0bac967": "什麼？阿爾瓦里昂還活著？"
       },
       "objectiveLines": [
@@ -1126,6 +1263,13 @@
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "zhTW"
+          },
+          "dialogue.77e8da683b2067536827": {
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioShared_zhTW@20261130T165519Z",
+            "sourceSha256": "e58f621f4726d22db3da1e00be804149c75ba53d9683cbf70c5aead3396a40a0"
           },
           "dialogue.fb947c2b66f9a0bac967": {
             "origin": "ai",

@@ -278,7 +278,7 @@
           "type": "item"
         }
       ],
-      "summary": "Lleva el molde para llave esqueleto y 2 barras de torio a la cima de la Cresta del Penacho en Llamas en el Cráter de Un'Goro. Utiliza el molde para llave esqueleto en el lago de lava para forjar la llave esqueleto sin terminar.\n\nLlévale la llave esqueleto sin terminar al boticario Dithers a El Baluarte, en las Tierras de la Peste del Oeste.",
+      "summary": "Lleva el molde para llave esqueleto y 2 barras de torio a la cima de la Cresta del Penacho en Llamas en el Cráter de Un'Goro. Utiliza el molde para llave esqueleto en el lago de lava para forjar la llave esqueleto incompleta.\n\nLlévale la llave esqueleto incompleta al boticario Dithers a El Baluarte, en las Tierras de la Peste del Oeste.",
       "title": "La forja del Penacho en Llamas",
       "translationMetadata": {
         "fields": {
@@ -314,7 +314,8 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "esES"
+            "sourceLocale": "esES",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
@@ -797,6 +798,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Ai nevoie de două lingouri de thoriu și de o sursă de căldură foarte puternică pentru a făuri tija cheii. Pentru thoriu te descurci pe cont propriu, dar te pot ajuta cu căldura.\n\nLa vest de noi, în Craterul Un'Goro, se află Creasta Penei de Foc, un vulcan care încă mocnește. Lacul de lavă din vârf este suficient de fierbinte pentru a topi thoriul și osul împreună. Cu aurul tău ai cumpărat o matriță pe care trebuie doar să o scufunzi în lacul din vârf; lava se va ocupa de restul.\n\nAsta-i tot ce pot face eu. Ca să-ți termini cheia, va trebui să vorbești din nou cu Dithers.",
+      "dialogue": {
+        "26a7924f52fe8197fadb": "Avem acolo o cheie scheletică destul de costisitoare, nu-i așa, $N? Totuși, încă nu este terminată; a sosit timpul să dăm creației noastre un punct de focalizare. Pentru asta, va trebui să înfrunți dușmanul suprem împotriva căruia ne-am pregătit în Andorhal... ființa care conduce totul între zidurile orașului ruinat.$B$BVorbesc despre Araj Invocatorul, un lich și una dintre cele mai puternice ființe aflate în slujba Flagelului.",
+        "6f946c3b42fc5ef60943": "Ai terminat tija cheii scheletice? Îmi pare sincer rău că a trebuit să suporți cea mai mare parte a costului matriței, dar trebuie să ne facem cu toții partea pentru a înfrunta Flagelul. Odată ce-mi dai cheia neterminată, vei fi gata să obții ultimul obiect necesar pentru a o termina.$B$BNu va fi deloc ușor, dar munca depusă până acum pentru a pregăti un atac asupra Andorhalului va începe să dea roade. Ai să vezi.",
+        "f80f99e984e21893200c": "Ai nevoie de două lingouri de thoriu și de o sursă de căldură foarte puternică pentru a făuri tija cheii. Pentru thoriu te descurci pe cont propriu, dar te pot ajuta cu căldura.$B$BLa vest de noi, în Craterul Un'Goro, se află Creasta Penei de Foc, un vulcan care încă mocnește. Lacul de lavă din vârf este suficient de fierbinte pentru a topi thoriul și osul împreună. Cu aurul tău ai cumpărat o matriță pe care trebuie doar să o scufunzi în lacul din vârf; lava se va ocupa de restul.$B$BAsta-i tot ce pot face eu. Ca să-ți termini cheia, va trebui să vorbești din nou cu Dithers."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Cheie scheletică neterminată",
+          "type": "item"
+        }
+      ],
+      "summary": "Du Matrița Cheii Scheletice și 2 Lingouri de Thoriu în vârful Crestei Penei de Foc din Craterul Un'Goro. Folosește Matrița Cheii Scheletice lângă lacul de lavă pentru a făuri Cheia Scheletică Neterminată.\n\nDu Cheia Scheletică Neterminată la apotecarul Dithers la Bastion, în Western Plaguelands.",
+      "title": "Făurită în Pana de Foc",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.26a7924f52fe8197fadb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.6f946c3b42fc5ef60943": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f80f99e984e21893200c": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Чтобы выковать основу ключа тебе понадобится два ториевых слитка и мощный источник тепла. Торий добывай самостоятельно, а где найти подходящую плавильню, я подскажу.\n\nНа западе от Кратера Ун'Горо располагается Вулкан Огненного Венца – действующий вулкан. Лава из его жерла сплавит торий и кость воедино. Твои денежки потрачены не зря – эту форму для отливки можно просто-напросто окунуть в огненное озеро, а остальное сделает лава.\n\nВот и все, чем я могу тебе помочь. Как доделать ключ тебе подскажет Дитерс.",
       "dialogue": {
@@ -912,6 +969,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "9a5b17f0fe9937711d2643c48c966b83caf9acc6e6dc1eea26dfb6f8be249ba2"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เจ้าต้องใช้แท่ง thorium สองแท่งและแหล่งความร้อนที่ร้อนจัดเพื่อตีแกนกุญแจ เจ้าต้องหา thorium เอง แต่ข้าช่วยเรื่องความร้อนได้\n\nทางตะวันตกของเราใน Un'Goro Crater มี Fire Plume Ridge ซึ่งเป็นภูเขาไฟที่คุกรุ่นอยู่ ทะเลสาบลาวาบนยอดเขาร้อนพอที่จะหลอม thorium กับกระดูกให้ติดกัน ทองของเจ้าซื้อแม่พิมพ์มาแล้ว เพียงจุ่มมันลงในทะเลสาบบนยอดเขา ลาวาจะจัดการส่วนที่เหลือเอง\n\nส่วนของข้ามีเท่านี้ หากจะทำกุญแจให้เสร็จ เจ้าต้องคุยกับ Dithers อีกครั้ง",
+      "dialogue": {
+        "26a7924f52fe8197fadb": "กุญแจโครงกระดูกนี่ราคาเอาเรื่องเลยทีเดียว ใช่ไหม $N? ถึงอย่างนั้นมันก็ยังไม่เสร็จ ถึงเวลาที่เราต้องเติมจุดรวมพลังให้สิ่งที่เราสร้างขึ้นแล้ว เพื่อการนั้น เจ้าจะต้องเผชิญหน้ากับศัตรูตัวฉกาจที่เราเตรียมการมาโดยตลอดเพื่อรับมือใน Andorhal... ผู้ที่กุมอำนาจอยู่ภายในกำแพงเมืองที่พังพินาศ$B$Bข้าหมายถึง Araj the Summoner ลิชผู้เป็นหนึ่งในสิ่งมีชีวิตที่ทรงพลังที่สุดของ Scourge",
+        "6f946c3b42fc5ef60943": "เจ้าทำแกนกุญแจโครงกระดูกเสร็จแล้วหรือ? ข้าเสียใจจริงๆ ที่เจ้าต้องออกค่าแม่พิมพ์เป็นส่วนใหญ่ แต่เราทุกคนต้องช่วยกันต่อต้าน Scourge เมื่อเจ้าส่งกุญแจที่ยังไม่เสร็จให้ข้า เจ้าก็จะพร้อมสำหรับสิ่งสุดท้ายที่จำเป็นต่อการทำมันให้เสร็จ$B$Bมันไม่ง่ายเลย แต่งานที่เจ้าทำมาจนถึงตอนนี้เพื่อเตรียมบุก Andorhal จะเริ่มส่งผลตอบแทนแล้ว เจ้าจะเห็นเอง",
+        "f80f99e984e21893200c": "เจ้าต้องใช้แท่ง thorium สองแท่งและแหล่งความร้อนที่ร้อนจัดเพื่อตีแกนกุญแจ เจ้าต้องหา thorium เอง แต่ข้าช่วยเรื่องความร้อนได้$B$Bทางตะวันตกของเราใน Un'Goro Crater มี Fire Plume Ridge ซึ่งเป็นภูเขาไฟที่คุกรุ่นอยู่ ทะเลสาบลาวาบนยอดเขาร้อนพอที่จะหลอม thorium กับกระดูกให้ติดกัน ทองของเจ้าซื้อแม่พิมพ์มาแล้ว เพียงจุ่มมันลงในทะเลสาบบนยอดเขา ลาวาจะจัดการส่วนที่เหลือเอง$B$Bส่วนของข้ามีเท่านี้ หากจะทำกุญแจให้เสร็จ เจ้าต้องคุยกับ Dithers อีกครั้ง"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} กุญแจโครงกระดูกที่ยังไม่เสร็จ",
+          "type": "item"
+        }
+      ],
+      "summary": "นำแม่พิมพ์กุญแจโครงกระดูกและแท่ง Thorium 2 แท่งไปยังยอด Fire Plume Ridge ใน Un'Goro Crater ใช้แม่พิมพ์กุญแจโครงกระดูกที่ริมทะเลสาบลาวาเพื่อตีกุญแจโครงกระดูกที่ยังไม่เสร็จ\n\nนำกุญแจโครงกระดูกที่ยังไม่เสร็จไปให้ Apothecary Dithers ที่ Bulwark ใน Western Plaguelands",
+      "title": "หลอมใน Fire Plume",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.26a7924f52fe8197fadb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.6f946c3b42fc5ef60943": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f80f99e984e21893200c": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

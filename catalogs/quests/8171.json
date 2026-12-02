@@ -1117,6 +1117,86 @@
         }
       }
     },
+    "roRO": {
+      "description": "După cum ai auzit, fără îndoială, Liga din Arathor trimite numeroase trupe în Bazinul Arathi. Dornici de hrană și provizii, acești nesăbuiți ai Alianței sunt hotărâți să pună mâna pe bogatele resurse de acolo și să le controleze. Trebuie să le arătăm că Arathi nu va mai fi niciodată un cămin pentru oameni!\n\nDu-te în Bazinul Arathi și atacă mina, gaterul, fierăria și grajdurile. Doboară steagurile dușmanilor și revendică acele teritorii pentru Hoardă.\n\nDu-te, {name}. Întoarce-te la mine când ai îndeplinit această sarcină.",
+      "dialogue": {
+        "095fc3c6ce8abf592dec": "După cum ai auzit, fără îndoială, Liga din Arathor trimite numeroase trupe în Bazinul Arathi. Dornici de hrană și provizii, acești nesăbuiți ai Alianței sunt hotărâți să pună mâna pe bogatele resurse de acolo și să le controleze. Trebuie să le arătăm că Arathi nu va mai fi niciodată un cămin pentru oameni!$B$BDu-te în Bazinul Arathi și atacă mina, gaterul, fierăria și grajdurile. Doboară steagurile dușmanilor și revendică acele teritorii pentru Hoardă.$B$BDu-te, $N. Întoarce-te la mine când ai îndeplinit această sarcină.",
+        "d9634d2d15e6f18eca27": "O iscoadă a Profanatorilor a venit la mine cu vestea reușitei tale, $n. Bravo.$b$bDupă cum vei afla, pentru a câștiga bătălia pentru Bazinul Arathi, trebuie să fim mereu vigilenți și să zdrobim orice încercare de extindere a Alianței. Fă asta și victoria noastră aici este asigurată."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Mină atacată",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Gater atacat",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Fierărie atacată",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} Grajd atacat",
+          "type": "monster"
+        }
+      ],
+      "summary": "Atacă mina, gaterul, fierăria și grajdurile din Bazinul Arathi, apoi întoarce-te la Maestrul Morții Dwire în Hammerfall.",
+      "title": "Bătălia pentru Bazinul Arathi!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.095fc3c6ce8abf592dec": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d9634d2d15e6f18eca27": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Как ты, конечно, слышал, Лига Аратора посылает огромное количество войск в Низину Арати. Жадные до пищи и припасов, эти идиоты из Альянса намереваются захватить под свой контроль тамошние богатые источники ресурсов. Мы должны показать им, что Арати никогда больше не будет домом для людей!\n\nОтправляйся в Низину Арати и напади на рудник, лесопилку, кузницу и стойла. Сорви с флагштоков вражеские знамена, заявив о правах Орды на эти территории.\n\nИди, {name}. Доложи мне, когда выполнишь задание.",
       "dialogue": {
@@ -1283,6 +1363,86 @@
             "sourceLocale": "enUS",
             "sourceRevision": "0.10.1",
             "sourceTextSha256": "3328eb46ca9e40597d9db7da9d1fda4a09ae22e072e68af769b2f9b3344dce01"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เจ้าคงได้ยินมาแล้วว่า League of Arathor กำลังส่งกองกำลังจำนวนมากเข้าสู่ Arathi Basin พวกโง่พันธมิตรเหล่านี้กระหายอาหารและเสบียง จึงมุ่งหมายจะยึดครองทรัพยากรอันอุดมสมบูรณ์ที่นั่น เราต้องแสดงให้พวกมันเห็นว่า Arathi จะไม่มีวันเป็นบ้านของมนุษย์อีกต่อไป!\n\nไปที่ Arathi Basin แล้วบุกยึดเหมือง โรงเลื่อย โรงตีเหล็ก และคอกม้า ปลดธงของศัตรูลงเพื่อประกาศว่าดินแดนเหล่านั้นเป็นของฮอร์ด\n\nไปเถิด {name} กลับมารายงานข้าเมื่องานนี้สำเร็จ",
+      "dialogue": {
+        "095fc3c6ce8abf592dec": "เจ้าคงได้ยินมาแล้วว่า League of Arathor กำลังส่งกองกำลังจำนวนมากเข้าสู่ Arathi Basin พวกโง่พันธมิตรเหล่านี้กระหายอาหารและเสบียง จึงมุ่งหมายจะยึดครองทรัพยากรอันอุดมสมบูรณ์ที่นั่น เราต้องแสดงให้พวกมันเห็นว่า Arathi จะไม่มีวันเป็นบ้านของมนุษย์อีกต่อไป!$B$Bไปที่ Arathi Basin แล้วบุกยึดเหมือง โรงเลื่อย โรงตีเหล็ก และคอกม้า ปลดธงของศัตรูลงเพื่อประกาศว่าดินแดนเหล่านั้นเป็นของฮอร์ด$B$Bไปเถิด $N กลับมารายงานข้าเมื่องานนี้สำเร็จ",
+        "d9634d2d15e6f18eca27": "หน่วยสอดแนม Defiler มารายงานความสำเร็จของเจ้าให้ข้าทราบแล้ว $n ทำได้ดีมาก$b$bเจ้าจะได้เรียนรู้ว่า หากจะชนะศึกชิง Arathi Basin เราต้องเฝ้าระวังอยู่เสมอและบดขยี้ทุกความพยายามขยายอำนาจของพันธมิตร ทำเช่นนี้แล้วชัยชนะของเราที่นี่จะเป็นสิ่งแน่นอน"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "บุกยึดเหมือง {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "บุกยึดโรงเลื่อย {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "บุกยึดโรงตีเหล็ก {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "บุกยึดคอกม้า {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "บุกยึดเหมือง โรงเลื่อย โรงตีเหล็ก และคอกม้าใน Arathi Basin แล้วกลับไปหา Deathmaster Dwire ที่ Hammerfall",
+      "title": "ศึกชิง Arathi Basin!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.095fc3c6ce8abf592dec": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d9634d2d15e6f18eca27": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

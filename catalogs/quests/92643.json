@@ -434,7 +434,7 @@
     "koKR": {
       "description": "알아케스 내부에 배신자가 있습니다. 교단이 이 섬을 두고 품은 진짜 속셈을 안다며 투항하고 싶다고 하더군요. 다만 안전을 보장해 주지 않으면 모습을 드러내지 않겠다고 합니다.\r\n\r\n이탈자는 발라나르 북서쪽 고원 안쪽의 외딴 거처에 숨어 있습니다. 은밀히 그곳으로 가 배신자를 찾아서 우리 쪽으로 호위해 주십시오. 함정일 수도 있지만, 이탈자가 쥔 정보가 정말 그만큼 중요하다면 어느 정도 위험을 감수할 가치는 있습니다.",
       "dialogue": {
-        "ceb4e6549be8fa0018b7": "알아케스 중에 전향자가 있다. 그자는 이 섬에 대한 교단의 진짜 의도를 안다며 우리에게 오고 싶어 하지만, 보호를 보장해야만 하겠다고 한다.\n\n전향자는 발라나르 북서쪽 고지대의 외딴 저택에 숨어 있다. 조용히 그곳에 가서 배신자를 찾아 우리에게 호위해 올 사람이 필요하다. 함정일 수도 있지만, 정보가 그자의 주장만큼 중요하다면 어느 정도 위험을 감수할 가치가 있다."
+        "ceb4e6549be8fa0018b7": "알아케스 내부에 배신자가 있습니다. 교단이 이 섬을 두고 품은 진짜 속셈을 안다며 투항하고 싶다고 하더군요. 다만 안전을 보장해 주지 않으면 모습을 드러내지 않겠다고 합니다.\n\n이탈자는 발라나르 북서쪽 고원 안쪽의 외딴 거처에 숨어 있습니다. 은밀히 그곳으로 가 배신자를 찾아서 우리 쪽으로 호위해 주십시오. 함정일 수도 있지만, 이탈자가 쥔 정보가 정말 그만큼 중요하다면 어느 정도 위험을 감수할 가치는 있습니다."
       },
       "objectiveLines": [
         {
@@ -453,9 +453,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.ceb4e6549be8fa0018b7": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioShared_koKR@20261201T225145Z",
+            "sourceSha256": "b0c41959ccc3090ac8ceed5a45ac0a73c523691973fc39612911f9ca94394322"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -615,6 +617,50 @@
         }
       }
     },
+    "roRO": {
+      "description": "Printre cei din Al'Aketh se află un dezertor. Spune că știe adevăratele intenții ale cultului pentru insulă și vrea să vină la noi, dar numai dacă îi garantăm protecția.\r\n\r\nDezertorul se ascunde într-o casă retrasă, la nord-vest de Valanaar, chiar la intrarea în ținuturile înalte. Am nevoie de cineva care să meargă discret acolo, să-l găsească pe trădător și să-l escorteze înapoi la noi. Ar putea fi o capcană, dar dacă informațiile sunt atât de importante pe cât susține trădătorul, merită să ne asumăm un risc.",
+      "dialogue": {
+        "ceb4e6549be8fa0018b7": "Printre cei din Al'Aketh se află un dezertor. Spune că știe adevăratele intenții ale cultului pentru insulă și vrea să vină la noi, dar numai dacă îi garantăm protecția.\n\nDezertorul se ascunde într-o casă retrasă, la nord-vest de Valanaar, chiar la intrarea în ținuturile înalte. Am nevoie de cineva care să meargă discret acolo, să-l găsească pe trădător și să-l escorteze înapoi la noi. Ar putea fi o capcană, dar dacă informațiile sunt atât de importante pe cât susține trădătorul, merită să ne asumăm un risc."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Găsește casa retrasă din Ținuturile Înalte Shen'dar",
+          "type": "monster"
+        }
+      ],
+      "summary": "Găsește cultistul dezertor la casa aflată chiar la intrarea în ținuturile înalte, la nord-vest de Valanaar.",
+      "title": "Dezertorul",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ceb4e6549be8fa0018b7": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Мы вышли на связь с отступником из Ал'акета. Он утверждает, что знает истинные планы культа в отношении острова, и хочет встретиться с нами, но только если мы предоставим ему защиту.\r\n\r\nЭтот перебежчик скрывается в уединенном жилище к северо-западу от Валанаара, на нагорье. Нужно, чтобы кто-то незаметно добрался туда, отыскал предателя и привел его к нам. Это может быть ловушка, но если у отступника и правда есть важная информация, нам стоит рискнуть.",
       "dialogue": {
@@ -704,6 +750,50 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "80a6a1d661b5581fa9023bb937529d7bd3bc91b5496ea84a0ee13b1189ab5231"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "มีคนทรยศอยู่ในกลุ่ม Al'Aketh คนผู้นั้นอ้างว่ารู้เจตนาที่แท้จริงของลัทธิต่อเกาะแห่งนี้และต้องการเข้ามามอบตัว แต่จะทำก็ต่อเมื่อได้รับคำรับรองว่าจะได้รับความคุ้มครอง\r\n\r\nผู้แปรพักตร์คนนี้ซ่อนตัวอยู่ในบ้านอันห่างไกลทางตะวันตกเฉียงเหนือของ Valanaar เลยเข้าไปในเขตที่ราบสูง ข้าต้องการคนที่สามารถไปที่นั่นอย่างเงียบเชียบ ตามหาคนทรยศและคุ้มกันเขากลับมาหาพวกเรา นี่อาจเป็นกับดัก แต่หากข้อมูลนี้สำคัญอย่างที่เขาอ้าง ก็ย่อมคุ้มที่จะเสี่ยง",
+      "dialogue": {
+        "ceb4e6549be8fa0018b7": "มีคนทรยศอยู่ในกลุ่ม Al'Aketh คนผู้นั้นอ้างว่ารู้เจตนาที่แท้จริงของลัทธิต่อเกาะแห่งนี้และต้องการเข้ามามอบตัว แต่จะทำก็ต่อเมื่อได้รับคำรับรองว่าจะได้รับความคุ้มครอง\n\nผู้แปรพักตร์คนนี้ซ่อนตัวอยู่ในบ้านอันห่างไกลทางตะวันตกเฉียงเหนือของ Valanaar เลยเข้าไปในเขตที่ราบสูง ข้าต้องการคนที่สามารถไปที่นั่นอย่างเงียบเชียบ ตามหาคนทรยศและคุ้มกันเขากลับมาหาพวกเรา นี่อาจเป็นกับดัก แต่หากข้อมูลนี้สำคัญอย่างที่เขาอ้าง ก็ย่อมคุ้มที่จะเสี่ยง"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ตามหาบ้านอันห่างไกลใน Shen'dar Highlands",
+          "type": "monster"
+        }
+      ],
+      "summary": "ตามหาสมาชิกลัทธิที่แปรพักตร์ในบ้านซึ่งอยู่เลยเข้าไปในเขตที่ราบสูงทางตะวันตกเฉียงเหนือของ Valanaar",
+      "title": "ผู้แปรพักตร์",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ceb4e6549be8fa0018b7": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -808,7 +898,7 @@
     "zhCN": {
       "description": "奥拉凯斯里出了个叛徒。他声称知道密教对这座岛的真正图谋，想要投诚，前提是我们必须保证他的安全。\r\n\r\n这个叛徒眼下就躲在瓦拉纳尔西北高地的一处僻静屋子里。我需要有人悄悄潜进去，找到他，然后把他安全护送回来。这没准是个陷阱，但如果他的情报真有他说的那么重要，那这险就值得冒。",
       "dialogue": {
-        "ceb4e6549be8fa0018b7": "阿尔阿凯斯中有人想要倒戈。那人声称知道邪教对这座岛的真正意图，想投靠我们，但只有得到保护的保证才肯现身。\n\n这名叛逃者藏在瓦拉纳尔西北方高地的一处偏僻住所。我需要有人悄悄前去，找到他并护送他回来。这可能是个陷阱，但如果情报真像他说的那么重要，就值得冒些风险。"
+        "ceb4e6549be8fa0018b7": "奥拉凯斯里出了个叛徒。他声称知道密教对这座岛的真正图谋，想要投诚，前提是我们必须保证他的安全。\n\n这个叛徒眼下就躲在瓦拉纳尔西北高地的一处僻静屋子里。我需要有人悄悄潜进去，找到他，然后把他安全护送回来。这没准是个陷阱，但如果他的情报真有他说的那么重要，那这险就值得冒。"
       },
       "objectiveLines": [
         {
@@ -827,9 +917,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.ceb4e6549be8fa0018b7": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioShared_zhCN@20261130T164833Z",
+            "sourceSha256": "a57fbc6112afa0af09a56941432ef9b0c9f5a5656628fec0881dec32695723fa"
           },
           "objectiveLines.1": {
             "origin": "original",

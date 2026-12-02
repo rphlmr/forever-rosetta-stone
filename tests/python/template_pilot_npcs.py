@@ -65,8 +65,9 @@ def run_matrix(sources, targets, profiles):
                                          if field == 'name' else original_text(record, source))
                         if field == 'level':
                             native[field] = render_integer(native[field], amount)
-                            # Additional-language NPC formats are currently declared in Lua.
-                            template = to_python(formats[target.encode()][b'formats'][1])
+                            target_formats = formats[target.encode()]
+                            template = (to_python(target_formats[b'formats'][1]) if target_formats
+                                        else level_label.get('locales', {}).get(target, {}).get('name'))
                             expected[field] = render_integer(template, amount)
                         else:
                             expected[field] = record.get('locales', {}).get(target, {}).get('name')
@@ -104,6 +105,6 @@ def run_matrix(sources, targets, profiles):
                                 error=error, reason=reason, category=category)
     report = cases.finish({'ids': [NPC_ID], 'factionId': faction_id,
                            'creatureTypeId': CREATURE_TYPE_ID, 'levelLabelId': LEVEL_LABEL_ID,
-                           'fields': list(records), 'levelTargetOwner': 'database/npc-tooltip-data.lua'})
+                           'fields': list(records), 'levelTargetOwner': 'NPC formats or the catalog GlobalString'})
     report['expectedCases'] = len(sources) * len(targets) * len(profiles) * len(records)
     return report

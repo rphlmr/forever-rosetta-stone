@@ -680,7 +680,7 @@
       "dialogue": {
         "37ed3069efd078d00661": "이미 보셨겠지만, 되살아난 성기사 모두가 새로운 삶에 잘 적응한 것은 아니오. 생전의 편견을 그대로 품은 자들도 있고, 같은 포세이큰에게 칼을 겨누는 자들도 있소.\r\n\r\n살아 있는 자들이 빛의 이름으로 자행한 박해를 기억하는 동족들은 이미 우리를 의심하고 있소. 이런 공격은 그 불신을 더 키울 뿐이오. 바로 그런 빛바랜 자들 여럿이 남서쪽 어둠골짜기에 자리 잡았더군. 빛바랜 자들을 끝장내고 우두머리의 머리카락을 가져오시오.",
         "50f645bed63ce1dc32f9": "수고했네, $N. 타락한 자들 중 하나가 포세이큰을 공격해 죽일 때마다 우리의 반대자들이 성기사에 대한 불신을 부추기기가 더 쉬워지지. 그들을 제거하면 우리의 대의를 진전시키고 이곳 티리스팔에서 입지를 굳히는 데 도움이 될 걸세.\n\n포세이큰과 호드가 우리를 완전히 받아들이기까지는 오랜 시간이 걸릴지도 모르네. 몇 년... 아니 수십 년이 걸릴지도 모르지만, 우리가 할 수 있는 최선은 계속 스스로를 증명하는 것일세.",
-        "9a4d3b71110e768912a8": "타락한 자들은 다른 포세이큰이 우리에게 가진 얼마 안 되는 호의를 위협하고 있네. 옛 형제자매들과 칼을 맞대는 것은 고통스럽지만, 갓 태어난 우리 결사가 살아남으려면 그들을 막아야 하네."
+        "9a4d3b71110e768912a8": "빛바랜 자들은 다른 포세이큰과 간신히 쌓아 올린 우호마저 위협하고 있소. 한때 형제자매였던 이들과 칼을 맞대는 건 가슴 아픈 일이지만, 갓 창설한 우리 기사단이 살아남으려면 반드시 막아야 하오."
       },
       "objectiveLines": [
         {
@@ -714,9 +714,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9a4d3b71110e768912a8": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioHorde_koKR@20261201T225145Z",
+            "sourceSha256": "61a7b51255a669f0cd6c51666db0c488b9cde8ffee3c432ab81068364c93d002"
           },
           "objectiveLines.2": {
             "origin": "community",
@@ -952,12 +954,78 @@
         }
       }
     },
+    "roRO": {
+      "description": "Nu toți paladinii înviați s-au obișnuit cu noua noastră existență, după cum poate ai văzut deja. Unii și-au păstrat prejudecățile din timpul vieții și continuă să recurgă la violență împotriva semenilor lor Părăsiți.\r\n\r\nAșa cum stau lucrurile, poporul nostru nu are încredere în noi, căci își amintește bine persecuția îndurată din partea celor vii în numele Luminii, iar aceste atacuri nu ajută deloc. O parte dintre acești pângăriți s-au stabilit la Shadowvale, în sud-vest. Pune-le capăt și adu-mi capul conducătorului lor.",
+      "dialogue": {
+        "37ed3069efd078d00661": "Nu toți paladinii înviați s-au obișnuit cu noua noastră existență, după cum poate ai văzut deja. Unii și-au păstrat prejudecățile din timpul vieții și continuă să recurgă la violență împotriva semenilor lor Părăsiți.\n\nAșa cum stau lucrurile, poporul nostru nu are încredere în noi, căci își amintește bine persecuția îndurată din partea celor vii în numele Luminii, iar aceste atacuri nu ajută deloc. O parte dintre acești pângăriți s-au stabilit la Shadowvale, în sud-vest. Pune-le capăt și adu-mi capul conducătorului lor.",
+        "50f645bed63ce1dc32f9": "Excelentă treabă, $N. De fiecare dată când unul dintre acești Pângăriți atacă și ucide un Părăsit, potrivnicilor noștri le este și mai ușor să stârnească neîncrederea față de noi, paladinii. Eliminarea lor ne va ajuta să ne promovăm cauza și să ne întărim locul aici, în Tirisfal.\n\nBănuiesc că ar putea dura mult până când Părăsiții și Hoarda ne vor accepta pe deplin. Ar putea trece ani... sau poate chiar decenii, dar tot ce putem face este să continuăm să ne dovedim valoarea.",
+        "9a4d3b71110e768912a8": "Pângăriții amenință puțina bunăvoință de care ne bucurăm printre ceilalți Părăsiți. Oricât de dureros ar fi să încrucișez săbiile cu foștii noștri frați și fostele noastre surori, trebuie opriți dacă vrem ca ordinul nostru abia înființat să supraviețuiască."
+      },
+      "objectiveLines": [
+        {
+          "index": 2,
+          "text": "Truditor pângărit: {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "Zelot pângărit: {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ucide 8 truditori pângăriți și 6 zeloți pângăriți și adună capul comandantului Rudolph Gelhardt din Tirisfal Glades.",
+      "title": "Pângăriții",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.37ed3069efd078d00661": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.50f645bed63ce1dc32f9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9a4d3b71110e768912a8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Как ты, возможно, уже обратил внимание, не все восставшие из мертвых паладины смирились со своей новой формой бытия. Некоторые из них до сих пор одержимы предрассудками из прошлой жизни, и потому проявляют агрессию к своим новым братьям-Отрекшимся.\r\n\r\nК нам с недоверием относятся наши же собратья, которые пока еще слишком хорошо помнят притеснения, творимые живыми во имя Света, и подобные неприятности нам совершенно ни к чему. Группа таких \"Порочных\" обосновалась в Тенедоле, что к юго-западу отсюда. Перебей всех и принеси мне голову их лидера.",
       "dialogue": {
         "37ed3069efd078d00661": "Как ты, возможно, уже обратил внимание, не все восставшие из мертвых паладины смирились со своей новой формой бытия. Некоторые из них до сих пор одержимы предрассудками из прошлой жизни, и потому проявляют агрессию к своим новым братьям-Отрекшимся.\r\n\r\nК нам с недоверием относятся наши же собратья, которые пока еще слишком хорошо помнят притеснения, творимые живыми во имя Света, и подобные неприятности нам совершенно ни к чему. Группа таких \"Порочных\" обосновалась в Тенедоле, что к юго-западу отсюда. Перебей всех и принеси мне голову их лидера.",
         "50f645bed63ce1dc32f9": "Отличная работа, $N. Каждый раз, когда один из Запятнанных нападает и убивает Отрёкшегося, нашим недоброжелателям становится легче разжигать недоверие к нам, паладинам. Их устранение поможет нашему делу и укрепит наше положение здесь, в Тирисфале.\n\nПолагаю, пройдёт немало времени, прежде чем Отрёкшиеся и Орда полностью нас примут. На это могут уйти годы... или даже десятилетия, но лучшее, что мы можем сделать, — продолжать доказывать свою преданность.",
-        "9a4d3b71110e768912a8": "Запятнанные угрожают тем немногим добрым отношениям, что у нас есть с другими Отрёкшимися. Как бы ни было больно скрестить клинки с бывшими братьями и сёстрами, их нужно остановить, если нашему молодому ордену суждено выжить."
+        "9a4d3b71110e768912a8": "Омраченные угрожают расстроить наши и без того натянутые отношения с другими Отрекшимися. Как бы мне ни было больно скрещивать клинки с бывшими братьями и сестрами, их необходимо остановить, если мы хотим, чтобы наш новый орден уцелел."
       },
       "objectiveLines": [
         {
@@ -991,9 +1059,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9a4d3b71110e768912a8": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "ruRU",
+            "sourceRevision": "SpokenQuestsAudioHorde_ruRU@20261130T123700Z",
+            "sourceSha256": "895e391c831a57eb418b3b4a0e1c9facd113731f7ef6ed8d1068f4734cdcbabc"
           },
           "objectiveLines.2": {
             "origin": "community",
@@ -1086,6 +1156,72 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "30871ff79d383e8fa9e32275b22520b145cab62449a1e95b8ce617c22c8279ea"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "อย่างที่เจ้าอาจได้เห็นมาแล้ว ไม่ใช่พาลาดินที่ฟื้นคืนชีพทุกคนจะปรับตัวเข้ากับสภาพใหม่ของเราได้ดี บางคนยังคงยึดติดกับอคติเมื่อครั้งยังมีชีวิต และยังคงใช้ความรุนแรงกับเพื่อนร่วมเผ่า Forsaken\r\n\r\nทุกวันนี้พวกเราก็ถูกคนของเราหวาดระแวงอยู่แล้ว พวกเขายังจำการกดขี่ข่มเหงที่ผู้มีชีวิตกระทำในนามของแสงสว่างได้ดี และการโจมตีเหล่านี้ก็ยิ่งทำให้แย่ลง พวก Tarnished จำนวนหนึ่งได้ไปตั้งหลักอยู่ที่ Shadowvale ทางตะวันตกเฉียงใต้ จงกำจัดพวกมันและนำศีรษะของหัวหน้าพวกมันมาให้ข้า",
+      "dialogue": {
+        "37ed3069efd078d00661": "อย่างที่เจ้าอาจได้เห็นมาแล้ว ไม่ใช่พาลาดินที่ฟื้นคืนชีพทุกคนจะปรับตัวเข้ากับสภาพใหม่ของเราได้ดี บางคนยังคงยึดติดกับอคติเมื่อครั้งยังมีชีวิต และยังคงใช้ความรุนแรงกับเพื่อนร่วมเผ่า Forsaken\n\nทุกวันนี้พวกเราก็ถูกคนของเราหวาดระแวงอยู่แล้ว พวกเขายังจำการกดขี่ข่มเหงที่ผู้มีชีวิตกระทำในนามของแสงสว่างได้ดี และการโจมตีเหล่านี้ก็ยิ่งทำให้แย่ลง พวก Tarnished จำนวนหนึ่งได้ไปตั้งหลักอยู่ที่ Shadowvale ทางตะวันตกเฉียงใต้ จงกำจัดพวกมันและนำศีรษะของหัวหน้าพวกมันมาให้ข้า",
+        "50f645bed63ce1dc32f9": "เยี่ยมมาก $N ทุกครั้งที่พวก Tarnished ออกไปสังหารชาว Forsaken ผู้ที่คัดค้านเราก็ยิ่งปลุกปั่นให้ผู้คนหวาดระแวงพวกเราพาลาดินได้ง่ายขึ้น การกำจัดพวกมันจะช่วยผลักดันเป้าหมายของเราและทำให้ที่ทางของเราใน Tirisfal มั่นคงขึ้น\n\nข้าคิดว่าอาจต้องใช้เวลาอีกนานกว่าที่ Forsaken และฮอร์ดจะยอมรับเราอย่างเต็มที่ อาจเป็นปี... หรืออาจถึงหลายสิบปี แต่สิ่งที่ดีที่สุดที่เราทำได้คือพยายามพิสูจน์ตัวเองต่อไป",
+        "9a4d3b71110e768912a8": "พวก Tarnished กำลังทำลายไมตรีเพียงน้อยนิดที่เรามีต่อชาว Forsaken คนอื่น แม้ข้าจะเจ็บปวดเพียงใดที่ต้องไขว้ดาบกับอดีตพี่น้องร่วมอุดมการณ์ของเรา แต่เราต้องหยุดพวกเขา หากต้องการให้คณะของเราที่เพิ่งก่อตั้งอยู่รอด"
+      },
+      "objectiveLines": [
+        {
+          "index": 2,
+          "text": "Tarnished Drudge: {current}/{required}",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "Tarnished Zealot: {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "สังหาร Tarnished Drudge 8 ตน และ Tarnished Zealot 6 ตน แล้วเก็บศีรษะของ Commander Rudolph Gelhardt ใน Tirisfal Glades",
+      "title": "เหล่า Tarnished",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.37ed3069efd078d00661": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.50f645bed63ce1dc32f9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9a4d3b71110e768912a8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1308,7 +1444,7 @@
       "dialogue": {
         "37ed3069efd078d00661": "並非所有復活的聖騎士都能很好地適應我們的新身分，正如你自己可能已經看到的那樣。有些人延續了生前的偏見，並繼續對他們的被遺忘者同胞施加暴力。\r\n\r\n目前的狀況是，我們不受我們同胞的信任，他們牢牢記著活人以聖光之名所施加的迫害，而這些攻擊更是毫無幫助。一些晦暗的聖騎士已經在西南方的暗影谷定居。除掉他們，並把他們首領的人頭帶來給我。",
         "50f645bed63ce1dc32f9": "做得好，$N。每當一名失光者襲擊並殺害被遺忘者時，我們的反對者就更容易煽動對聖騎士的不信任。消滅他們有助於推進我們的事業，鞏固我們在提里斯法的地位。\n\n我懷疑被遺忘者和部落完全接納我們還需要很長時間。可能要數年……甚至數十年，但我們能做的就是繼續證明自己。",
-        "9a4d3b71110e768912a8": "失光者威脅著其他被遺忘者對我們僅有的善意。雖然與昔日兄弟姐妹刀劍相向令我痛心，但若要讓我們新生的組織存續，就必須阻止他們。"
+        "9a4d3b71110e768912a8": "晦暗者正威脅著我們與其他被遺忘者之間的微薄善意。儘管我不願意與以前的兄弟姊妹刀劍相向，但是，如果我們這個剛起步的組織想要延續下去，就必須阻止他們。"
       },
       "objectiveLines": [
         {
@@ -1342,9 +1478,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9a4d3b71110e768912a8": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioHorde_zhTW@20261130T165519Z",
+            "sourceSha256": "fe11ecbf255a333bce6b436dc690aac172dfdb239d850922aabb7882df950904"
           },
           "objectiveLines.2": {
             "origin": "community",

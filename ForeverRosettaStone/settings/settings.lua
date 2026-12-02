@@ -399,14 +399,20 @@ local labelAlphabets = {
     zhCN = "simplifiedchinese", zhTW = "traditionalchinese", koKR = "korean",
     ruRU = "russian", ukUA = "russian",
 }
+local languageLabelFonts = {
+    csCZ = ForeverRosettaStoneExtendedLatinLabelFont,
+    ltLT = ForeverRosettaStoneExtendedLatinLabelFont,
+    roRO = ForeverRosettaStoneExtendedLatinLabelFont,
+    thTH = ForeverRosettaStoneThaiLabelFont,
+}
 
 local function SetLanguageLabelFont(text, locale, family)
-    local alphabet = labelAlphabets[locale]
-    if not alphabet and Addon:UsesLocalizedFont(locale) then
-        text:SetFontObject(ForeverRosettaStoneExtendedLatinLabelFont)
+    local font = languageLabelFonts[locale]
+    if font then
+        text:SetFontObject(font)
         return
     end
-    alphabet = alphabet or "roman"
+    local alphabet = labelAlphabets[locale] or "roman"
     local member = family and family.GetFontObjectForAlphabet and family:GetFontObjectForAlphabet(alphabet)
     if member then
         text:SetFontObject(member)
@@ -455,15 +461,21 @@ local function ItemSample(db, locale)
     return db:GetItemName(19019, locale), db:GetGlobalStringByKey("INVTYPE_WEAPON", locale), "ffff8000"
 end
 
+local function HearthstoneSample(db, locale)
+    return db:GetItemName(6948, locale), db:GetGlobalStringByKey("ITEM_BIND_ON_PICKUP", locale)
+end
+
 local areaSample = NameSample("GetAreaName", 9)
 local samples = {
     spellTooltip = SpellSample(1953, "description"), talentTooltip = SpellSample(12043, "description"),
     auraTooltip = SpellSample(130, "auraDescription"), petTooltip = SpellSample(4055, "description"),
     mountTooltip = SpellSample(458, "description"), itemTooltip = ItemSample, appearanceTooltip = ItemSample,
     npcTooltip = function(db, locale) return db:GetNpcName(1247, locale), db:GetNpcSubName(1247, locale) end,
-    characterStatTooltip = function(_, locale)
+    characterStatTooltip = function(db, locale)
         local labels = Addon.characterStatFormats[locale]
-        if labels then return labels.STAT_ARMOR, labels.STAT_ARMOR_TOOLTIP and labels.STAT_ARMOR_TOOLTIP:format(15) end
+        local title = labels and labels.STAT_ARMOR or db:GetGlobalStringByKey("STAT_ARMOR", locale)
+        local tooltip = labels and labels.STAT_ARMOR_TOOLTIP or db:GetGlobalStringByKey("STAT_ARMOR_TOOLTIP", locale)
+        return title, tooltip and tooltip:format(15)
     end,
     recipeTrackerTooltip = function(db, locale)
         local reagent = db:GetItemName(2996, locale)
@@ -508,6 +520,7 @@ function Addon:GetOptionPreview(id, value)
     local sample = samples[id]
     if not sample then return end
     local locale = id == "locale" and value or Addon:GetTargetLocale()
+    if id == "locale" and not ItemSample(ForeverRosettaStoneDB, locale) then sample = HearthstoneSample end
     local mode = Addon:GetTooltipPresentation() or "below"
     if id == "tooltipPresentation" then mode = value end
     if id == "npcTooltipPosition" then mode = "separate" end

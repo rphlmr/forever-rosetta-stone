@@ -53,8 +53,8 @@ def run_matrix(sources, targets, profiles):
     lua = harness.lua
     lua.execute(b"""
         UnitName = function() return PilotName end
-        UnitClass = function() return 'NativeWarrior', 'WARRIOR' end
-        UnitRace = function() return 'NativeHuman', 'Human' end
+        UnitClass = function() return 'NativeWarrior', 'WARRIOR', 1 end
+        UnitRace = function() return 'NativeHuman', 'Human', 1 end
     """)
     for source in sources:
         for target in targets:

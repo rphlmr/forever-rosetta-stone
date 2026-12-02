@@ -666,7 +666,7 @@
     "koKR": {
       "description": "고등 마법원 사람이라는 게 딱 보이는군요. 명가 혈통을 지닌 이들은 눈빛에 희미한 반짝임이 있어서 금방 티가 납니다. 본격적으로 이곳 일을 맡기 전에 우리 마을의 고등 마법원 장로 라시릴 선랜스 님에게 먼저 인사하세요. 여기 본관 안에서 저를 지나 모퉁이만 돌면 있습니다.\r\n\r\n아, 코리엘라 캄브리즈에게도 들러 보세요. 이곳 여관을 운영하는 사람이니 묵을 곳이나 보급품이 필요하면 챙겨 줄 겁니다.",
       "dialogue": {
-        "418bebc233dfec8dc601": "라시릴에게 들렀나? 좋아. 요즘 고위 교단과 바람조형사 사이에 긴장이 심하지만, 여기 셴다르에서는 서로 예의를 지키지. 적어도 마을 안에서는 말이야. 야생에서 일어나는 일은 야생에 남는 법이지.\n\n이제 그 일도 끝났으니, 자네는 손으로 할 일을 찾는 사람처럼 보이는군. 일할 생각이 있다면 처리할 일이 몇 가지 있어.",
+        "418bebc233dfec8dc601": "라시릴 님에게 인사는 했습니까? 좋습니다. 요즘 고등 마법원과 바람구체자 사이에 긴장이 감돌지만, 이곳 셴다르에서는 그래도 예의를 지키고 있습니다. 적어도 마을에서는 말이죠. 황야에서 일어나는 일은 황야에서 끝나야 하는 법이니까요.\n\n일도 끝났으니 말인데, 마침 손이 근질근질해 보이는군요. 일을 좀 해 보실 생각이 있다면 맡길 게 몇 가지 있습니다.",
         "aa6d09f1b6cc6cda229e": "별것 없는 곳이지만, 여기가 집이야.",
         "f8884b393b612a14e852": "고등 마법원 사람이라는 게 딱 보이는군요. 명가 혈통을 지닌 이들은 눈빛에 희미한 반짝임이 있어서 금방 티가 납니다. 본격적으로 이곳 일을 맡기 전에 우리 마을의 고등 마법원 장로 라시릴 선랜스 님에게 먼저 인사하세요. 여기 본관 안에서 저를 지나 모퉁이만 돌면 있습니다.\r\n\r\n아, 코리엘라 캄브리즈에게도 들러 보세요. 이곳 여관을 운영하는 사람이니 묵을 곳이나 보급품이 필요하면 챙겨 줄 겁니다."
       },
@@ -692,9 +692,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.418bebc233dfec8dc601": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.aa6d09f1b6cc6cda229e": {
             "origin": "ai",
@@ -943,6 +945,72 @@
         }
       }
     },
+    "roRO": {
+      "description": "Ai înfățișarea cuiva din «Înaltul Ordin». Cei cu strămoși din rândul Nobililor au mereu o ușoară sclipire în ochi care îi dă de gol. Înainte să te pun cu adevărat la treabă pe aici, ar trebui să vorbești cu Rathiril Sunlance, bătrânul Înaltului Ordin care locuiește la noi. Îl găsești aici, în clădirea principală, chiar după colț.\r\n\r\nA, și vorbește și cu Coriella Calmbreeze. Ea conduce hanul de aici și îți poate oferi cazare și provizii, dacă ai nevoie.",
+      "dialogue": {
+        "418bebc233dfec8dc601": "Ai vorbit cu Rathiril, deci? Grozav. Sunt multe tensiuni între Înaltul Ordin și Modelatorii Vântului în zilele astea, dar aici, în Shen'dar, se poartă civilizat unii cu alții. Ei bine, cel puțin în sat. Ce se întâmplă în sălbăticie rămâne în sălbăticie.\n\nAcum că ai terminat, pari genul căruia i-ar prinde bine să-și găsească ceva de lucru. Am câteva treburi de făcut, dacă ai chef să muncești puțin.",
+        "aa6d09f1b6cc6cda229e": "Locul ăsta nu-i cine știe ce, dar e acasă.",
+        "f8884b393b612a14e852": "Ai înfățișarea cuiva din «Înaltul Ordin». Cei cu strămoși din rândul Nobililor au mereu o ușoară sclipire în ochi care îi dă de gol. Înainte să te pun cu adevărat la treabă pe aici, ar trebui să vorbești cu Rathiril Sunlance, bătrânul Înaltului Ordin care locuiește la noi. Îl găsești aici, în clădirea principală, chiar după colț.\n\nA, și vorbește și cu Coriella Calmbreeze. Ea conduce hanul de aici și îți poate oferi cazare și provizii, dacă ai nevoie."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Vorbește cu Rathiril Sunlance",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Vorbește cu hangiul",
+          "type": "monster"
+        }
+      ],
+      "summary": "Vorbește cu Rathiril Sunlance și Coriella Calmbreeze în Satul Shen'dar.",
+      "title": "Bun venit în Satul Shen'dar",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.418bebc233dfec8dc601": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.aa6d09f1b6cc6cda229e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f8884b393b612a14e852": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "На вид ты будто бы из Высшего ордена. Тех, чьи предки были высокорожденными, всегда выдает едва уловимый блеск в глазах. Прежде чем я загружу тебя работой, тебе стоит поговорить со старейшиной Высшего ордена, живущим здесь, – Ратирилом Солнечное Копье. Ты найдешь его в главном здании, прямо за углом.\r\n\r\nАх да, к Кориэлле Спокойный Бриз тоже загляни – это хозяйка местной таверны, где можно получить кров и припасы.",
       "dialogue": {
@@ -1079,6 +1147,72 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "cfc366ba252f7073906e80fe25c10c092d04ca23f6544fa92735f818b862537d"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เจ้าดูมีเค้าของพวก \"High Order\" นะ ผู้มีเชื้อสาย Highborne มักมีประกายเล็กๆ ในดวงตาที่บอกให้รู้ ก่อนที่ข้าจะให้เจ้าทำงานที่นี่จริงๆ เจ้าควรไปพบ Rathiril Sunlance ผู้อาวุโสแห่ง High Order ที่อาศัยอยู่กับเรา เจ้าจะพบเขาได้ในเรือนพักหลักนี่เอง แค่เดินอ้อมมุมไปจากข้า\r\n\r\nอ้อ แล้วก็ไปพบ Coriella Calmbreeze ด้วย นางดูแลโรงเตี๊ยมของที่นี่ และจัดหาที่พักกับเสบียงให้เจ้าได้หากต้องการ",
+      "dialogue": {
+        "418bebc233dfec8dc601": "ไปพบ Rathiril มาแล้วสินะ? เยี่ยม ช่วงนี้ High Order กับ Windshapers ตึงเครียดกันมาก แต่พวกเขาก็ยังวางตัวสุภาพต่อกันที่ Shen'dar อย่างน้อยก็ในหมู่บ้านล่ะนะ เรื่องที่เกิดขึ้นในป่าก็อยู่ในป่า\n\nเอาละ ในเมื่อเสร็จเรื่องนั้นแล้ว เจ้าดูเหมือนคนที่กำลังหางานทำให้มือไม่ว่าง ข้ามีงานอยู่สองสามอย่าง ถ้าเจ้าสนใจจะช่วย?",
+        "aa6d09f1b6cc6cda229e": "ที่นี่อาจไม่มีอะไรมาก แต่ก็เป็นบ้านของเรา",
+        "f8884b393b612a14e852": "เจ้าดูมีเค้าของพวก \"High Order\" นะ ผู้มีเชื้อสาย Highborne มักมีประกายเล็กๆ ในดวงตาที่บอกให้รู้ ก่อนที่ข้าจะให้เจ้าทำงานที่นี่จริงๆ เจ้าควรไปพบ Rathiril Sunlance ผู้อาวุโสแห่ง High Order ที่อาศัยอยู่กับเรา เจ้าจะพบเขาได้ในเรือนพักหลักนี่เอง แค่เดินอ้อมมุมไปจากข้า\n\nอ้อ แล้วก็ไปพบ Coriella Calmbreeze ด้วย นางดูแลโรงเตี๊ยมของที่นี่ และจัดหาที่พักกับเสบียงให้เจ้าได้หากต้องการ"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} พูดคุยกับ Rathiril Sunlance",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} พูดคุยกับเจ้าของโรงเตี๊ยม",
+          "type": "monster"
+        }
+      ],
+      "summary": "พบกับ Rathiril Sunlance และ Coriella Calmbreeze ใน Shen'dar Village",
+      "title": "ยินดีต้อนรับสู่ Shen'dar Village",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.418bebc233dfec8dc601": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.aa6d09f1b6cc6cda229e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f8884b393b612a14e852": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1230,7 +1364,7 @@
     "zhCN": {
       "description": "你身上有那种“高阶会”的做派。拥有上层精灵血统的人，眼神里总闪着特有的光芒，一眼就能认出来。在我正式给你派活儿前，你最好先去拜访一下驻扎在这儿的高阶会长老——拉西里尔·日矛。你可以在主旅馆找到他，就在我这儿转角处。\r\n\r\n哦，顺便也去见见科里埃拉·平风，她开着当地的旅店，要是你需要食宿和补给，找她准没错。",
       "dialogue": {
-        "418bebc233dfec8dc601": "已经去见过拉希里尔了？很好。高阶教团和塑风者最近关系紧张，但他们在森达尔还算客气。至少在村子里是这样。荒野里发生的事就留在荒野里。\n\n既然办完了，你看起来像是想找点事情做。如果愿意干点活，我有几件事需要处理。",
+        "418bebc233dfec8dc601": "和拉西里尔打过招呼了？很好。最近高阶会和塑风者关系紧张，不过在申达尔，双方还算相安无事。至少村里是这样，野外的事就留在野外解决。\n\n既然那边都安排好了，你是不是也想找点活儿干？我这里正好有几件事需要人手，愿意帮忙吗？",
         "aa6d09f1b6cc6cda229e": "这地方不怎么样，但它是家。",
         "f8884b393b612a14e852": "你身上有那种“高阶会”的做派。拥有上层精灵血统的人，眼神里总闪着特有的光芒，一眼就能认出来。在我正式给你派活儿前，你最好先去拜访一下驻扎在这儿的高阶会长老——拉西里尔·日矛。你可以在主旅馆找到他，就在我这儿转角处。\r\n\r\n哦，顺便也去见见科里埃拉·平风，她开着当地的旅店，要是你需要食宿和补给，找她准没错。"
       },
@@ -1256,9 +1390,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.418bebc233dfec8dc601": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhCN@20261130T164833Z",
+            "sourceSha256": "5476f4406d95319a93b2e814444ac5d172d95306f543dc74267a84fce9d09bdc"
           },
           "dialogue.aa6d09f1b6cc6cda229e": {
             "origin": "ai",
@@ -1301,7 +1437,7 @@
     "zhTW": {
       "description": "你給人一種「高天盟」的感覺。那些帶有精靈貴族血統的人。眼中都會帶有一點微微閃光。在我派遣工作給你之前，你得先去找高天盟長者拉斯里爾‧日矛。你可以過附近的轉角，到主屋找到他。\r\n\r\n噢，你還要去找珂瑞菈‧靜風，這裡的旅店是她開的。如果你需要的話，她能提供住宿和補給品。",
       "dialogue": {
-        "418bebc233dfec8dc601": "已經去見過拉希里爾了？很好。高階教團和塑風者最近關係緊張，但他們在森達爾還算客氣。至少在村子裡是這樣。荒野裡發生的事就留在荒野裡。\n\n既然辦完了，你看起來像是想找點事情做。如果願意幹點活，我有幾件事需要處理。",
+        "418bebc233dfec8dc601": "你有去找拉斯里爾了嗎？很好。最近高天盟和塑風者之間的關係很緊張，不過在申德村這裡，他們還算和平。好吧，至少在村莊裡是這樣沒錯。在荒野發生什麼事就沒人知道了。\n\n情勢說完了，而你看起來是能幹粗活的人。我有些任務需要完成，你願意幫個忙嗎？",
         "aa6d09f1b6cc6cda229e": "這地方不怎麼樣，但它是家。",
         "f8884b393b612a14e852": "你給人一種「高天盟」的感覺。那些帶有精靈貴族血統的人。眼中都會帶有一點微微閃光。在我派遣工作給你之前，你得先去找高天盟長者拉斯里爾‧日矛。你可以過附近的轉角，到主屋找到他。\r\n\r\n噢，你還要去找珂瑞菈‧靜風，這裡的旅店是她開的。如果你需要的話，她能提供住宿和補給品。"
       },
@@ -1327,9 +1463,11 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.418bebc233dfec8dc601": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.aa6d09f1b6cc6cda229e": {
             "origin": "ai",

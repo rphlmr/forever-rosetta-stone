@@ -172,8 +172,8 @@ end
 function Addon:FormatQuestText(text, questID, targetLocale, allowSentenceSelectors)
     if type(text) ~= "string" or not text:find("%S") then return nil end
 
-    local nativeRace, raceToken = UnitRace("player")
-    local nativeClass, classToken = UnitClass("player")
+    local nativeRace, raceToken, raceID = UnitRace("player")
+    local nativeClass, classToken, classID = UnitClass("player")
     local locale = targetLocale or self:GetTargetLocale()
     local sex = UnitSex and UnitSex("player")
     local replacements = {
@@ -190,7 +190,16 @@ function Addon:FormatQuestText(text, questID, targetLocale, allowSentenceSelecto
     local objectives = text:find("%$%d+oa") and questID and C_QuestLog and C_QuestLog.GetQuestObjectives
         and C_QuestLog.GetQuestObjectives(questID)
     local incomplete = false
-    local function replace(value)
+    local function replace(key)
+        local value = replacements[key]
+        if not value then
+            if key == "race" and raceID then
+                value = ForeverRosettaStoneDB:GetRaceName(raceID, locale, sex)
+            elseif key == "class" and classID then
+                value = ForeverRosettaStoneDB:GetClassName(classID, locale)
+            end
+            replacements[key] = value
+        end
         if value == nil then incomplete = true end
         return value
     end
@@ -198,9 +207,9 @@ function Addon:FormatQuestText(text, questID, targetLocale, allowSentenceSelecto
     local genderSelector = allowSentenceSelectors and "%$[Gg]([^:;$\n]+):([^:;$\n]+);"
         or "%$[Gg]([^:;$\n%.!?]+):([^:;$\n%.!?]+);"
     -- Client token names are ASCII. The next byte may begin a localized character.
-    local formatted = text:gsub("%$[Nn]%f[^A-Za-z]", function() return replace(replacements.name) end)
-        :gsub("%$[Rr]%f[^A-Za-z]", function() return replace(replacements.race) end)
-        :gsub("%$[Cc]%f[^A-Za-z]", function() return replace(replacements.class) end)
+    local formatted = text:gsub("%$[Nn]%f[^A-Za-z]", function() return replace("name") end)
+        :gsub("%$[Rr]%f[^A-Za-z]", function() return replace("race") end)
+        :gsub("%$[Cc]%f[^A-Za-z]", function() return replace("class") end)
         :gsub(genderSelector, function(male, female)
             if sex == 2 then return male end
             if sex == 3 then return female end
@@ -211,11 +220,11 @@ function Addon:FormatQuestText(text, questID, targetLocale, allowSentenceSelecto
             -- Lua's locale-sensitive lower() can corrupt UTF-8 bytes.
             local key = token:gsub("[A-Z]", string.lower)
             key = playerPlaceholderAliases[key] or key
-            if key == "name" or key == "race" or key == "class" then return replace(replacements[key]) end
+            if key == "name" or key == "race" or key == "class" then return replace(key) end
         end)
         :gsub("{([A-Za-z]+)}", function(token)
             local key = token:lower()
-            if key == "name" or key == "race" or key == "class" then return replace(replacements[key]) end
+            if key == "name" or key == "race" or key == "class" then return replace(key) end
         end)
         :gsub("%$(%d+)oa", function(index)
             local objective = objectives and objectives[tonumber(index)]
@@ -327,6 +336,8 @@ local questLabels = {
     plPL = { description = "Opis", rewards = "Nagrody", complete = "Ukończono", receive = "Otrzymasz:" },
     trTR = { description = "Açıklama", rewards = "Ödüller", complete = "Tamamlandı", receive = "Alacağın ödüller:" },
     svSE = { description = "Beskrivning", rewards = "Belöningar", complete = "Slutfört", receive = "Du får:" },
+    roRO = { description = "Descriere", rewards = "Recompense", complete = "Finalizată", receive = "Vei primi:" },
+    thTH = { description = "รายละเอียด", rewards = "รางวัล", complete = "สำเร็จ", receive = "คุณจะได้รับ:" },
     daDK = { description = "Beskrivelse", rewards = "Belønninger", complete = "Fuldført", receive = "Du modtager:" },
     hrHR = { description = "Opis", rewards = "Nagrade", complete = "Dovršeno", receive = "Dobit ćeš:" },
     ltLT = { description = "Aprašymas", rewards = "Atlygiai", complete = "Atlikta", receive = "Gausi:" },
@@ -336,7 +347,8 @@ local questLabels = {
 }
 
 function Addon:GetQuestLabel(key)
-    return questLabels[self:GetTargetLocale()][key]
+    local labels = questLabels[self:GetTargetLocale()] or questLabels[GetLocale()] or questLabels.enUS
+    return labels[key]
 end
 
 local function NormalizeQuestLine(text)

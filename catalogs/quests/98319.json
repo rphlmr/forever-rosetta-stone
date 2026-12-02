@@ -572,7 +572,7 @@
     "koKR": {
       "description": "트롤만으로도 골치 아픈데 산에는 웬디고까지 득실거립니다! 원래 자기 동굴에서만 지내는 녀석들인데, 요즘 토끼처럼 불어나고 있습니다. 이젠 북쪽 은빛 동굴까지 가득 채웠지요.\r\n\r\n화이트비어드의 보고서를 받으려면 제 동료 코넬리우스를 찾아야 합니다. 근데 이 돌대가리가 너무 신난 나머지 앞뒤도 안 보고 뛰어들었단 말이죠. 용감하긴 하지만 어리석었어요.\r\n\r\n동굴로 들어가서 어디 있는지 찾아봐 주십시오. 가는 김에 짐승 몇 마리를 처치해도 좋습니다.",
       "dialogue": {
-        "87388343ae6039a11287": "트롤 문제도 골치 아픈데 산에는 웬디고가 득실거리네! 보통 자기 동굴에 머물지만 토끼처럼 퍼져 나가는 것 같아. 이제 북쪽의 회색굴까지 가득 찼네.\n\n흰수염의 보고서를 얻으려면 내 동료 코르넬리우스를 찾아야 해. 그 멍청이가 너무 흥분해서 앞뒤 가리지 않고 뛰어들었거든. 용감하지만 바보 같지.\n\n동굴에 들어가 그가 어디 있는지 찾아보게. 가는 길에 짐승들도 좀 처치해 주고.",
+        "87388343ae6039a11287": "트롤만으로도 골치 아픈데 산에는 웬디고까지 득실거립니다! 원래 자기 동굴에서만 지내는 녀석들인데, 요즘 토끼처럼 불어나고 있습니다. 이젠 북쪽 은빛 동굴까지 가득 채웠지요.\n\n화이트비어드의 보고서를 받으려면 제 동료 코넬리우스를 찾아야 합니다. 근데 이 돌대가리가 너무 신난 나머지 앞뒤도 안 보고 뛰어들었단 말이죠. 용감하긴 하지만 어리석었어요.\n\n동굴로 들어가서 어디 있는지 찾아봐 주십시오. 가는 김에 짐승 몇 마리를 처치해도 좋습니다.",
         "e32d00c0fa6fb7f205e3": "소식 있나? 코르넬리우스에게 회색굴에 혼자 들어가지 말라고 했지만, 원래 고집이 센 녀석이야.",
         "f04b836775c177cf201e": "아, 이 바보...\n\n도와줘서 고맙네, $N. 이제 보고서를 얻었군."
       },
@@ -593,9 +593,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.87388343ae6039a11287": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.e32d00c0fa6fb7f205e3": {
             "origin": "ai",
@@ -801,6 +803,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "De parcă nu ne-ar fi ajuns necazurile cu trolii, munții sunt plini ochi de wendigo! De obicei stau în peșterile lor, dar par să se înmulțească precum iepurii. Acum au umplut Grizzled Den, la nord de aici.\r\n\r\nDacă vrem raportul lui Whitebeard, trebuie să-l găsim pe partenerul meu, Cornelius. Nătărăul s-a avântat cam tare și a năvălit înăuntru fără să stea pe gânduri. Curajos, dar prost.\r\n\r\nIntră în peșteră și vezi unde e. Și nu te sfii să răpui câteva fiare pe drum.",
+      "dialogue": {
+        "87388343ae6039a11287": "De parcă nu ne-ar fi ajuns necazurile cu trolii, munții sunt plini ochi de wendigo! De obicei stau în peșterile lor, dar par să se înmulțească precum iepurii. Acum au umplut Grizzled Den, la nord de aici.\n\nDacă vrem raportul lui Whitebeard, trebuie să-l găsim pe partenerul meu, Cornelius. Nătărăul s-a avântat cam tare și a năvălit înăuntru fără să stea pe gânduri. Curajos, dar prost.\n\nIntră în peșteră și vezi unde e. Și nu te sfii să răpui câteva fiare pe drum.",
+        "e32d00c0fa6fb7f205e3": "Vreo veste? I-am spus lui Cornelius să nu intre singur în Grizzled Den, dar a fost mereu încăpățânat.",
+        "f04b836775c177cf201e": "Of, nebunul...\n\nMulțumesc pentru ajutor, $N. Se pare că avem raportul."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "Montaniardul Cornelius găsit",
+          "type": "event"
+        }
+      ],
+      "summary": "Găsește-l pe montaniardul Cornelius în Grizzled Den pentru montaniarda Gretchen.",
+      "title": "Asigură muntele",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.87388343ae6039a11287": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e32d00c0fa6fb7f205e3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f04b836775c177cf201e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "С троллями и так проблем не оберешься, а тут еще и горы кишат вендиго! Обычно они не покидают свои пещеры, но в последнее время, видно, расплодились как кролики и заполонили Серую берлогу к северу отсюда.\r\n\r\nЕсли хотим предоставить Белобороду отчет, то придется нам разыскать моего напарника Корнелия. Этот болван переволновался и сломя голову ринулся в бой. Храбро, но глупо.\r\n\r\nИди в пещеру и поищи его. А заодно можешь уничтожить несколько чудовищ.",
       "dialogue": {
@@ -915,6 +973,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "4a414ae37b4177dcf081ad38e3337d5c32cacac78624b48a2849f61383753b06"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "แค่มีปัญหากับพวกโทรลล์ก็แย่พอแล้ว แต่บนภูเขายังเต็มไปด้วยเวนดิโกอีก! ปกติพวกมันอยู่แต่ในถ้ำของตัวเอง แต่ดูเหมือนพวกมันจะแพร่พันธุ์เร็วเหมือนกระต่าย ตอนนี้พวกมันเต็ม Grizzled Den ทางเหนือของที่นี่ไปหมดแล้ว\r\n\r\nถ้าเราอยากได้รายงานของ Whitebeard เราต้องตามหา Cornelius คู่หูของข้าก่อน เจ้าโง่นั่นตื่นเต้นเกินเหตุแล้วพุ่งเข้าไปโดยไม่คิด กล้าหาญ แต่โง่\r\n\r\nเข้าไปในถ้ำแล้วดูว่าเขาอยู่ที่ไหน ระหว่างนั้นจะจัดการสัตว์ร้ายพวกนั้นไปด้วยก็ได้",
+      "dialogue": {
+        "87388343ae6039a11287": "แค่มีปัญหากับพวกโทรลล์ก็แย่พอแล้ว แต่บนภูเขายังเต็มไปด้วยเวนดิโกอีก! ปกติพวกมันอยู่แต่ในถ้ำของตัวเอง แต่ดูเหมือนพวกมันจะแพร่พันธุ์เร็วเหมือนกระต่าย ตอนนี้พวกมันเต็ม Grizzled Den ทางเหนือของที่นี่ไปหมดแล้ว\n\nถ้าเราอยากได้รายงานของ Whitebeard เราต้องตามหา Cornelius คู่หูของข้าก่อน เจ้าโง่นั่นตื่นเต้นเกินเหตุแล้วพุ่งเข้าไปโดยไม่คิด กล้าหาญ แต่โง่\n\nเข้าไปในถ้ำแล้วดูว่าเขาอยู่ที่ไหน ระหว่างนั้นจะจัดการสัตว์ร้ายพวกนั้นไปด้วยก็ได้",
+        "e32d00c0fa6fb7f205e3": "มีข่าวอะไรบ้างไหม? ข้าบอก Cornelius แล้วว่าอย่าเข้าไปใน Grizzled Den คนเดียว แต่เขาดื้อดึงมาแต่ไหนแต่ไร",
+        "f04b836775c177cf201e": "โธ่ เจ้าโง่เอ๊ย...\n\nขอบใจที่ช่วยนะ $N ดูเหมือนเราจะได้รายงานแล้ว"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "พบ Mountaineer Cornelius แล้ว",
+          "type": "event"
+        }
+      ],
+      "summary": "ตามหา Mountaineer Cornelius ใน Grizzled Den ให้ Mountaineer Gretchen",
+      "title": "รักษาความปลอดภัยบนภูเขา",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.87388343ae6039a11287": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e32d00c0fa6fb7f205e3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f04b836775c177cf201e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1102,7 +1216,7 @@
     "zhTW": {
       "description": "有食人妖問題就夠糟了，但山裡居然還塞滿了雪怪！牠們平時都呆在自己的洞穴裡，現在卻像兔子一樣大量繁殖。牠們已經佔領了這裡北邊的灰色洞穴。\r\n\r\n如果我們想要白鬚的報告，就得找到我的夥伴科尼留斯。這個木頭腦袋太衝動，就這麼一頭衝進去了。勇敢，但很蠢。\r\n\r\n進到洞穴裡看看他在哪裡。順便解決掉一些野獸。",
       "dialogue": {
-        "87388343ae6039a11287": "光是巨魔的問題就夠糟了，山裡還到處都是雪怪！牠們通常待在自己的洞穴裡，現在卻像兔子一樣四處擴散，連北方的灰鬃洞穴都被佔滿了。\n\n想拿到白鬚的報告，我們得先找到我的搭檔科尼利厄斯。那笨蛋太興奮，直接衝了進去。勇敢，但愚蠢。\n\n進洞穴看看他在哪裡，也可以順手解決一些野獸。",
+        "87388343ae6039a11287": "有食人妖問題就夠糟了，但山裡居然還塞滿了雪怪！牠們平時都呆在自己的洞穴裡，現在卻像兔子一樣大量繁殖。牠們已經佔領了這裡北邊的灰色洞穴。\n\n如果我們想要白鬚的報告，就得找到我的夥伴科尼留斯。這個木頭腦袋太衝動，就這麼一頭衝進去了。勇敢，但很蠢。\n\n進到洞穴裡看看他在哪裡。順便解決掉一些野獸。",
         "e32d00c0fa6fb7f205e3": "有消息嗎？我告訴過科尼利厄斯別獨自進入灰鬃洞穴，但他一直很固執。",
         "f04b836775c177cf201e": "唉，那個傻瓜……\n\n謝謝你的幫助，$N。看來我們拿到報告了。"
       },
@@ -1123,9 +1237,11 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.87388343ae6039a11287": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.e32d00c0fa6fb7f205e3": {
             "origin": "ai",

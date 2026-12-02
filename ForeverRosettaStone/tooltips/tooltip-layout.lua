@@ -19,28 +19,28 @@ local translationLabels = {
 
 -- Names follow the client language; the selected FRS locale only chooses the target.
 local languageOrder = { "enUS", "frFR", "deDE", "esES", "esMX", "itIT", "ptBR", "ruRU", "koKR",
-    "zhCN", "zhTW", "csCZ", "daDK", "hrHR", "plPL", "svSE", "trTR", "ukUA" }
+    "zhCN", "zhTW", "csCZ", "daDK", "hrHR", "plPL", "svSE", "trTR", "ukUA", "thTH", "roRO" }
 local localizedLanguageNames = {
     enUS = { "English", "French", "German", "Spanish", "Spanish (Mexico)", "Italian", "Portuguese", "Russian",
-        "Korean", "Chinese (Simplified)", "Chinese (Traditional)", "Czech", "Danish", "Croatian", "Polish", "Swedish", "Turkish", "Ukrainian" },
+        "Korean", "Chinese (Simplified)", "Chinese (Traditional)", "Czech", "Danish", "Croatian", "Polish", "Swedish", "Turkish", "Ukrainian", "Thai", "Romanian" },
     frFR = { "anglais", "français", "allemand", "espagnol", "espagnol (Mexique)", "italien", "portugais", "russe",
-        "coréen", "chinois simplifié", "chinois traditionnel", "tchèque", "danois", "croate", "polonais", "suédois", "turc", "ukrainien" },
+        "coréen", "chinois simplifié", "chinois traditionnel", "tchèque", "danois", "croate", "polonais", "suédois", "turc", "ukrainien", "thaï", "roumain" },
     deDE = { "Englisch", "Französisch", "Deutsch", "Spanisch", "Spanisch (Mexiko)", "Italienisch", "Portugiesisch", "Russisch",
-        "Koreanisch", "Chinesisch (vereinfacht)", "Chinesisch (traditionell)", "Tschechisch", "Dänisch", "Kroatisch", "Polnisch", "Schwedisch", "Türkisch", "Ukrainisch" },
+        "Koreanisch", "Chinesisch (vereinfacht)", "Chinesisch (traditionell)", "Tschechisch", "Dänisch", "Kroatisch", "Polnisch", "Schwedisch", "Türkisch", "Ukrainisch", "Thailändisch", "Rumänisch" },
     esES = { "inglés", "francés", "alemán", "español", "español (México)", "italiano", "portugués", "ruso",
-        "coreano", "chino simplificado", "chino tradicional", "checo", "danés", "croata", "polaco", "sueco", "turco", "ucraniano" },
+        "coreano", "chino simplificado", "chino tradicional", "checo", "danés", "croata", "polaco", "sueco", "turco", "ucraniano", "tailandés", "rumano" },
     itIT = { "inglese", "francese", "tedesco", "spagnolo", "spagnolo (Messico)", "italiano", "portoghese", "russo",
-        "coreano", "cinese semplificato", "cinese tradizionale", "ceco", "danese", "croato", "polacco", "svedese", "turco", "ucraino" },
+        "coreano", "cinese semplificato", "cinese tradizionale", "ceco", "danese", "croato", "polacco", "svedese", "turco", "ucraino", "thailandese", "rumeno" },
     ptBR = { "inglês", "francês", "alemão", "espanhol", "espanhol (México)", "italiano", "português", "russo",
-        "coreano", "chinês simplificado", "chinês tradicional", "tcheco", "dinamarquês", "croata", "polonês", "sueco", "turco", "ucraniano" },
+        "coreano", "chinês simplificado", "chinês tradicional", "tcheco", "dinamarquês", "croata", "polonês", "sueco", "turco", "ucraniano", "tailandês", "romeno" },
     ruRU = { "английский", "французский", "немецкий", "испанский", "испанский (Мексика)", "итальянский", "португальский", "русский",
-        "корейский", "китайский (упрощённый)", "китайский (традиционный)", "чешский", "датский", "хорватский", "польский", "шведский", "турецкий", "украинский" },
+        "корейский", "китайский (упрощённый)", "китайский (традиционный)", "чешский", "датский", "хорватский", "польский", "шведский", "турецкий", "украинский", "тайский", "румынский" },
     koKR = { "영어", "프랑스어", "독일어", "스페인어", "스페인어 (멕시코)", "이탈리아어", "포르투갈어", "러시아어",
-        "한국어", "중국어 간체", "중국어 번체", "체코어", "덴마크어", "크로아티아어", "폴란드어", "스웨덴어", "튀르키예어", "우크라이나어" },
+        "한국어", "중국어 간체", "중국어 번체", "체코어", "덴마크어", "크로아티아어", "폴란드어", "스웨덴어", "튀르키예어", "우크라이나어", "태국어", "루마니아어" },
     zhCN = { "英语", "法语", "德语", "西班牙语", "西班牙语（墨西哥）", "意大利语", "葡萄牙语", "俄语",
-        "韩语", "简体中文", "繁体中文", "捷克语", "丹麦语", "克罗地亚语", "波兰语", "瑞典语", "土耳其语", "乌克兰语" },
+        "韩语", "简体中文", "繁体中文", "捷克语", "丹麦语", "克罗地亚语", "波兰语", "瑞典语", "土耳其语", "乌克兰语", "泰语", "罗马尼亚语" },
     zhTW = { "英語", "法語", "德語", "西班牙語", "西班牙語（墨西哥）", "義大利語", "葡萄牙語", "俄語",
-        "韓語", "簡體中文", "繁體中文", "捷克語", "丹麥語", "克羅埃西亞語", "波蘭語", "瑞典語", "土耳其語", "烏克蘭語" },
+        "韓語", "簡體中文", "繁體中文", "捷克語", "丹麥語", "克羅埃西亞語", "波蘭語", "瑞典語", "土耳其語", "烏克蘭語", "泰語", "羅馬尼亞語" },
 }
 localizedLanguageNames.esMX = localizedLanguageNames.esES
 localizedLanguageNames.enGB = localizedLanguageNames.enUS

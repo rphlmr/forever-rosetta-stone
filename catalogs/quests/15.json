@@ -804,6 +804,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "{name}, cercetașii mei îmi spun că infestarea cu kobozi este mai mare decât credeam.  Un grup de muncitori kobozi și-a așezat tabăra lângă mina Echo Ridge, la nord.\n\nDu-te la mină și scapă de ei.  Știm că sunt cel puțin 10.  Ucide-i, vezi dacă mai sunt și alții, apoi întoarce-te și raportează-mi.",
+      "dialogue": {
+        "218c3b50cdebdc316dd4": "$N, cercetașii mei îmi spun că infestarea cu kobozi este mai mare decât credeam.  Un grup de muncitori kobozi și-a așezat tabăra lângă mina Echo Ridge, la nord.$B$BDu-te la mină și scapă de ei.  Știm că sunt cel puțin 10.  Ucide-i, vezi dacă mai sunt și alții, apoi întoarce-te și raportează-mi.",
+        "a094d0d31463599fb4cc": "Ai fost la mine?  Ești gata să raportezi?",
+        "b7195fc398e8b320ae29": "Nu-mi place să aud că sunt atâția kobozi în mina noastră.  Nu poate ieși nimic bun din asta.  Poftim, ia asta drept plată și, când ești gata, vorbește din nou cu mine.  Aș vrea să te întorci încă o dată la mine..."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} muncitori kobozi uciși",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ucide 10 muncitori kobozi, apoi întoarce-te la mareșalul McBride și raportează-i.",
+      "title": "Cercetează Echo Ridge",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.218c3b50cdebdc316dd4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a094d0d31463599fb4cc": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b7195fc398e8b320ae29": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "{name}, мои разведчики доносят, что в эти края проникло гораздо больше кобольдов, чем мы рассчитывали. Группа кобольдов-рабочих разбила лагерь близ Рудника Горного Эха к северу отсюда.\n\nОтправляйся к шахте и уничтожь их. Насколько нам известно, кобольдов там много... Убей-ка десяток, посмотри, сколько  еще осталось, и доложи мне.",
       "dialogue": {
@@ -921,6 +977,62 @@
             "sourceLocale": "enUS",
             "sourceRevision": "0.10.1",
             "sourceTextSha256": "b53ab2288589910a7d4d1d9f5d580aed83d61098406ef5abae3ce8c78025e3e9"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "{name} หน่วยสอดแนมของข้าบอกว่าพวกโคโบลด์ระบาดหนักกว่าที่เราคิด กลุ่มคนงานโคโบลด์ตั้งค่ายอยู่ใกล้เหมือง Echo Ridge ทางเหนือ\n\nไปที่เหมืองแล้วจัดการพวกมัน เรารู้ว่ามีอย่างน้อย 10 ตัว สังหารพวกมัน ดูว่ายังมีอีกหรือไม่ แล้วกลับมารายงานข้า",
+      "dialogue": {
+        "218c3b50cdebdc316dd4": "$N หน่วยสอดแนมของข้าบอกว่าพวกโคโบลด์ระบาดหนักกว่าที่เราคิด กลุ่มคนงานโคโบลด์ตั้งค่ายอยู่ใกล้เหมือง Echo Ridge ทางเหนือ$B$Bไปที่เหมืองแล้วจัดการพวกมัน เรารู้ว่ามีอย่างน้อย 10 ตัว สังหารพวกมัน ดูว่ายังมีอีกหรือไม่ แล้วกลับมารายงานข้า",
+        "a094d0d31463599fb4cc": "เจ้าไปที่เหมืองมาหรือยัง? พร้อมจะรายงานหรือไม่?",
+        "b7195fc398e8b320ae29": "ข้าไม่ชอบเลยที่ได้ยินว่ามีพวกโคโบลด์มากมายในเหมืองของเรา เรื่องนี้ไม่มีทางลงเอยด้วยดี เอ้า รับนี่ไว้เป็นค่าตอบแทน แล้วเมื่อเจ้าพร้อมก็มาคุยกับข้าอีกครั้ง ข้าอยากให้เจ้ากลับไปที่เหมืองอีกสักครั้ง..."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "สังหาร Kobold Worker {current}/{required} ตัว",
+          "type": "monster"
+        }
+      ],
+      "summary": "สังหาร Kobold Worker 10 ตัว แล้วกลับไปรายงาน Marshal McBride",
+      "title": "สืบหาเรื่องราวที่ Echo Ridge",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.218c3b50cdebdc316dd4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a094d0d31463599fb4cc": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b7195fc398e8b320ae29": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

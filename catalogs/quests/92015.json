@@ -2,7 +2,7 @@
   "areaId": 616,
   "locales": {
     "csCZ": {
-      "description": "Říkáš, že chceš pomoct? Dobře, mám pro tebe úkol.\n\nUž tě někdy v parném dni postříkal skunk? Nic horšího není, to ti povídám. Ty potvory zamoří všechno na dosah plivnutí tím nejodpornějším a nejvytrvalejším smradem!\n\nZa mými bednami s vybavením se zabydlela skunčí rodinka. Pomoz mi je jemně vystrnadit z našeho tábora a pak se uvidí, jestli se s tebou o něco z toho vybavení podělím, až se k němu dostaneme...\n\nNemůžu to dost zdůraznit: neútoč na ně – OPRAVDU tě postříkají!",
+      "description": "Říkáš, že chceš pomoct? Dobře, mám pro tebe úkol.\n\nUž tě někdy v parném dni postříkal skunk? Nic horšího není, to ti povídám. Ty potvory zamoří všechno na dosah plivnutí tím nejodpornějším a nejvytrvalejším smradem!\n\nZa mými bednami s vybavením se zabydlela skunčí rodinka. Pomoz mi je jemně vystrnadit z našeho tábora a pak se uvidí, jestli se s tebou o něco z toho vybavení podělím, až se k němu dostaneme...\n\nNemůžu to dost zdůraznit: neútoč na ně, OPRAVDU tě postříkají!",
       "objectiveLines": [
         {
           "index": 1,
@@ -18,7 +18,7 @@
             "origin": "community",
             "source": "czechForever",
             "sourceLocale": "csCZ",
-            "sourceRevision": "0.7.3"
+            "sourceRevision": "0.8.6"
           },
           "objectiveLines.1": {
             "origin": "ai",
@@ -497,6 +497,42 @@
         }
       }
     },
+    "roRO": {
+      "description": "Zici că vrei să ajuți? Bine, am o treabă pentru tine.\r\n\r\nTe-a stropit vreodată un sconcs într-o zi fierbinte? Nu-i nimic mai rău, îți spun eu. Afurisitele astea acoperă tot ce-i în preajmă cu o duhoare cumplită care nu mai dispare!\r\n\r\nO familie de sconcși a început să-și facă culcuș în spatele lăzilor mele cu echipament. Ajută-mă să-i alungăm cu blândețe din perimetrul nostru și mă voi gândi să împart cu tine o parte din echipament, odată ce putem ajunge la el...\r\n\r\nNu pot sublinia asta îndeajuns: nu-i ataca - te VOR stropi!",
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} sconcși alungați",
+          "type": "monster"
+        }
+      ],
+      "summary": "Fă sconcșii să plece din zona echipamentului lui Johun fără să-i ucizi.",
+      "title": "Sconcși de alungat",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Так ты хочешь помочь? Ладно, есть у меня одно задание.\r\n\r\nТебя никогда скунсы не обдавали своим мускусом в жаркий денек? Уж поверь, хуже ничего не бывает. Из-за этих подлецов все вокруг пропитывается отвратительным зловонием!\r\n\r\nСемейство скунсов обосновалось за моими ящиками со снаряжением. Помоги мне аккуратно спровадить их, и я, возможно, поделюсь с тобой частью экипировки, как только мы до нее доберемся...\r\n\r\nЗаруби себе на носу: нападать на них нельзя – они тебя ОБРЫЗГАЮТ!",
       "objectiveLines": [
@@ -570,6 +606,42 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "0518290190e9cb0e10fd2a92cbebd88c548c74abedb7bd9a8f4e6d771396688d"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เจ้าบอกว่าอยากช่วยงั้นรึ? เอาล่ะ ข้ามีงานให้ทำ\r\n\r\nเคยโดนสกังก์ฉีดใส่ในวันอากาศร้อนไหม? ข้าบอกเลยว่าไม่มีอะไรแย่ไปกว่านั้นแล้ว ไอ้ตัวแสบนั่นทำให้ทุกอย่างในระยะใกล้เหม็นคลุ้งด้วยกลิ่นร้ายกาจที่ติดทนอยู่นาน!\r\n\r\nสกังก์ครอบครัวหนึ่งเริ่มมาอาศัยอยู่หลังลังอุปกรณ์ของข้า ช่วยไล่พวกมันออกไปจากเขตของเราอย่างนุ่มนวล แล้วข้าจะพิจารณาแบ่งอุปกรณ์พวกนี้ให้เจ้าบ้าง เมื่อเราเข้าไปถึงมันได้...\r\n\r\nข้าขอย้ำให้ดี: อย่าโจมตีพวกมัน ไม่อย่างนั้นพวกมันจะฉีดใส่เจ้าแน่!",
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "ขับไล่สกังก์ {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "ทำให้สกังก์ออกจากบริเวณรอบอุปกรณ์ของ Johun โดยไม่ฆ่าพวกมัน",
+      "title": "สกังก์ขวางทาง",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

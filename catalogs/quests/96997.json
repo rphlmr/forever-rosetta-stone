@@ -1055,7 +1055,7 @@
           "type": "monster"
         }
       ],
-      "summary": "Inspect the undead riding horses to choose your first mount.",
+      "summary": "Inspecione os cavalos mortos-vivos para escolher sua primeira montaria.",
       "title": "Um corcel fiel até na morte",
       "translationMetadata": {
         "fields": {
@@ -1101,13 +1101,93 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "enUS",
-            "sourceRevision": "a444a6418113ae0fce5d30c897674132e756ba1d"
+            "sourceLocale": "ptBR",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "ptBR"
+          }
+        }
+      }
+    },
+    "roRO": {
+      "description": "Salutări, {class}. Cred că pot ghici ce te-a adus astăzi la grajdurile mele.\r\n\r\nDacă îți cauți o montură, ai venit unde trebuie. Totuși, trebuie să știi că nu oricine are curajul să călărească un armăsar strigoi.\r\n\r\nAșadar, ai o alegere importantă de făcut. Tu și armăsarul tău strigoi veți călători împreună prin lume, la bine și la rău. Nu te teme, orice alegere vei face va fi cea potrivită.\r\n\r\nDu-te să cercetezi caii strigoi și întoarce-te la mine după ce te-ai hotărât.",
+      "dialogue": {
+        "317990fb04ae10819751": "Excelent, $c. Văd că ai făcut o alegere.\n\nDeși multe făpturi mor și se ofilesc, acest armăsar nelegiuit nu trebuie să se oprească pentru odihnă sau hrană. Chiar și așa, ai grijă de el prin lumea largă și, cu puțin noroc, va avea și el grijă de tine.\n\nDeși este mort, legătura dintre voi este cât se poate de reală. Chiar și în nemoarte, trebuie să ne găsim cu toții un scop.\n\nÎți doresc numai bine în aventurile tale. Doamna Întunecată să vegheze asupra voastră, a amândurora.",
+        "480b7c9eb2589cd96248": "Salutări, $c. Trebuie să recunosc că sunt surprins să văd pe cineva din ordinul tău aici, la grajdurile mele.\n\nDacă îți cauți o montură, ai venit unde trebuie, deși s-ar putea să nu se ridice la înălțimea armăsarilor de luptă cu care ești obișnuit.\n\nOricum ar fi, te îndemn să te uiți peste armăsarii noștri, dacă îți dorești unul. Sunt printre cei mai buni din aceste ținuturi și, chiar dacă radiezi putere sacră, ar trebui să te poarte cu aceeași credință și fără probleme.\n\nDu-te să cercetezi caii $r, să vezi dacă vreunul îți este pe plac, și întoarce-te la mine după ce te-ai hotărât."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Cal scheletic roșu",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Cal scheletic maro",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Cal scheletic albastru",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} Cal scheletic negru",
+          "type": "monster"
+        }
+      ],
+      "summary": "Cercetează caii de călărie strigoi pentru a-ți alege prima montură.",
+      "title": "Armăsar în moarte, ca și în viață",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.317990fb04ae10819751": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.480b7c9eb2589cd96248": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1278,6 +1358,86 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "067ff0f535d4ec7de8f279e68af43e2fad4e0a868f47e569e49bf23ef4da1b1f"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ยินดีต้อนรับ {class} ข้าพอจะเดาได้ว่าเหตุใดวันนี้เจ้าจึงมาที่คอกม้าของข้า\r\n\r\nหากเจ้ากำลังมองหาพาหนะ เจ้าก็มาถูกที่แล้ว แต่ขอเตือนไว้ก่อนว่าการขี่ม้าอันเดดนั้นไม่เหมาะกับคนขวัญอ่อน\r\n\r\nดังนั้นเจ้าจึงต้องตัดสินใจเรื่องสำคัญ เจ้ากับม้าอันเดดของเจ้าจะเดินทางไปทั่วโลกด้วยกัน ไม่ว่าจะสุขหรือทุกข์ อย่ากังวลไปเลย ไม่ว่าเจ้าจะเลือกตัวใดก็ย่อมเป็นตัวเลือกที่ถูกต้อง\r\n\r\nไปดูม้าอันเดดเหล่านั้น แล้วกลับมาหาข้าเมื่อเจ้าตัดสินใจได้แล้ว",
+      "dialogue": {
+        "317990fb04ae10819751": "ยอดเยี่ยม $c ข้าเห็นว่าเจ้าเลือกได้แล้ว\n\nแม้สัตว์มากมายจะต้องตายและเหี่ยวเฉาไป แต่ม้าอัปมงคลตัวนี้ไม่จำเป็นต้องหยุดพักหรือกินอาหาร ถึงอย่างนั้นก็จงดูแลมันให้ดีเมื่อออกไปในโลกกว้าง และหวังว่ามันจะดูแลเจ้าตอบแทน\n\nแม้มันจะตายไปแล้ว แต่สายสัมพันธ์ระหว่างเจ้าทั้งสองนั้นเป็นของจริง แม้อยู่ในสภาพอันเดด เราทุกคนก็ยังต้องค้นหาจุดหมายของตน\n\nขอให้เจ้าโชคดีกับการผจญภัย ขอ Dark Lady คุ้มครองเจ้าทั้งสอง",
+        "480b7c9eb2589cd96248": "ยินดีต้อนรับ $c ข้าต้องยอมรับว่าประหลาดใจที่เห็นคนจากคณะของเจ้ามาที่คอกม้าของข้า\n\nหากเจ้ากำลังมองหาพาหนะ เจ้าก็มาถูกที่แล้ว แม้พวกมันอาจเทียบไม่ได้กับอาชาศึกที่เจ้าคุ้นเคย\n\nอย่างไรก็ตาม หากเจ้าต้องการสักตัว ข้าอยากให้เจ้าลองดูม้าของเรา พวกมันเป็นม้าชั้นเลิศที่สุดกลุ่มหนึ่งในดินแดนนี้ และแม้เจ้าจะเปล่งพลังศักดิ์สิทธิ์ออกมา พวกมันก็น่าจะยอมให้เจ้าขี่อย่างซื่อสัตย์โดยไม่มีปัญหา\n\nไปดูม้า $r ว่ามีตัวใดถูกใจเจ้าหรือไม่ แล้วกลับมาหาข้าเมื่อเจ้าตัดสินใจได้แล้ว"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ม้าโครงกระดูกสีแดง",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} ม้าโครงกระดูกสีน้ำตาล",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} ม้าโครงกระดูกสีน้ำเงิน",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} ม้าโครงกระดูกสีดำ",
+          "type": "monster"
+        }
+      ],
+      "summary": "ตรวจดูม้าขี่อันเดดเพื่อเลือกพาหนะตัวแรกของเจ้า",
+      "title": "อาชาในยามตายเช่นเดียวกับยามมีชีวิต",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.317990fb04ae10819751": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.480b7c9eb2589cd96248": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

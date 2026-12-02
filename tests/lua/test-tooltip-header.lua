@@ -8,6 +8,13 @@ local source = Addon:CreateCompanionTooltip(nil, UIParent)
 local translated = Addon:CreateCompanionTooltip(nil, UIParent)
 source.accurateLines, translated.accurateLines = true, true
 local label = Addon:GetTooltipTranslationLabel()
+do
+    local getLocale, getTargetLocale = GetLocale, Addon.GetTargetLocale
+    GetLocale = function() return "frFR" end
+    Addon.GetTargetLocale = function() return "thTH" end
+    equal(Addon:GetTranslationLanguageLabel(), "Traduit en thaï", "Thai headers use the client's script")
+    GetLocale, Addon.GetTargetLocale = getLocale, getTargetLocale
+end
 local function hasLabel(tip)
     for index = 1, tip:NumLines() do
         if tip:GetLeftLine(index):GetText() == label then return true end

@@ -142,3 +142,7 @@ text with their retained origin and notices.
 Noto Sans Regular v2.015 is distributed under the SIL Open Font License 1.1.
 [Upstream release](https://github.com/notofonts/latin-greek-cyrillic/releases/tag/NotoSans-v2.015).
 The unmodified font and its license are in `media/fonts/`.
+
+Sarabun Regular is distributed under the SIL Open Font License 1.1.
+[Google Fonts source](https://github.com/google/fonts/tree/3be84ecb1cb6f259e6766badc72d86fcb28f5232/ofl/sarabun).
+The unmodified font and its license are in `media/fonts/`.

@@ -59,6 +59,8 @@ def get_format(harness, locale, key):
         all_formats = addon.tooltipFormatsByLocale
         formats = all_formats and all_formats[locale.encode()]
     value = formats and formats[key.encode()]
+    if not value:
+        value, _ = harness.db.GetGlobalStringByKey(harness.db, key.encode(), locale.encode())
     return harness.from_lua(value) if value else None
 
 

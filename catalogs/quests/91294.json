@@ -754,7 +754,7 @@
       "description": "멀록의 공세로 인한 급한 불은 껐으니 이제 우리 성채를 한번 둘러보게. 아직 변변하지는 않지만 이곳이 우리 집일세.\r\n\r\n구경을 마치면 우리 지도자인 다니타 모르를 찾아가게. 자네가 자리를 잡도록 도와줄 걸세.\r\n\r\n만나서 정말 반가웠네, {name}. 빛이 자네의 길을 인도하기를.",
       "dialogue": {
         "4a3f6400805e061345b0": "멀록의 당장 급한 위협은 통제되었으니 우리 거점을 둘러보시길 권합니다. 아직은 보잘것없지만 우리의 보금자리입니다.\n\n둘러본 뒤에는 지도자인 다니타 모르를 찾아가세요. 정착하는 데 도움을 줄 겁니다.\n\n만나서 정말 반가웠습니다, $N. 빛이 당신을 인도하길.",
-        "584b9fd6748b095cf6a3": "브레튼이 이곳으로 보냈군요? 훌륭합니다.\n\n저는 다니타 모르입니다. 이 요새에서 지휘관에 가장 가까운 사람이지요. 여전히 빛에 충성하는 이들과 함께하고 싶다면 잘 찾아오셨습니다.\n\n완전히 자리를 잡으려면 할 일이 많습니다. 도와주신다면 정말 감사하겠습니다.",
+        "584b9fd6748b095cf6a3": "브레튼이 당신을 이리 보냈소? 잘됐군.\n\n나는 다니타 모르요. 사실상 이 성채의 지휘관으로 있지. 아직 빛에 충실한 이들과 뜻을 함께하고자 왔다면 제대로 찾아온 거요.\n\n우리가 온전히 자리를 잡으려면 할 일이 산더미라오. 힘을 보태 준다면 더없이 고맙겠소.",
         "5c064e85f6c16b808726": "반다리온 성채에 오신 것을 환영합니다, $c. 새로운 얼굴을 보니 언제나 반갑군요."
       },
       "objectiveLines": [
@@ -789,9 +789,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.584b9fd6748b095cf6a3": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioHorde_koKR@20261201T225145Z",
+            "sourceSha256": "61a7b51255a669f0cd6c51666db0c488b9cde8ffee3c432ab81068364c93d002"
           },
           "dialogue.5c064e85f6c16b808726": {
             "origin": "ai",
@@ -1068,11 +1070,87 @@
         }
       }
     },
+    "roRO": {
+      "description": "Acum că amenințarea imediată a atacurilor murlocilor este sub control, te-aș îndemna să faci un tur al fortăreței noastre. Nu e mare lucru deocamdată, dar e casa noastră.\r\n\r\nDupă ce termini de explorat, caut-o pe Danitha Morr, conducătoarea noastră. Ea te poate ajuta să te acomodezi.\r\n\r\nMă bucur foarte mult că te-am cunoscut, {name}. Fie ca Lumina să te călăuzească.",
+      "dialogue": {
+        "4a3f6400805e061345b0": "Acum că amenințarea imediată a atacurilor murlocilor este sub control, te-aș îndemna să faci un tur al fortăreței noastre. Nu e mare lucru deocamdată, dar e casa noastră.\n\nDupă ce termini de explorat, caut-o pe Danitha Morr, conducătoarea noastră. Ea te poate ajuta să te acomodezi.\n\nMă bucur foarte mult că te-am cunoscut, $N. Fie ca Lumina să te călăuzească.",
+        "584b9fd6748b095cf6a3": "Breton te-a trimis aici, nu-i așa? Excelent.\n\nNumele meu este Danitha Morr și eu sunt, în lipsa unui titlu mai bun, comandanta acestei fortărețe. Dacă ai venit în căutarea tovărășiei celor care încă îi rămân credincioși Luminii, ai ajuns unde trebuie.\n\nMai avem mult de lucru aici până să ne putem stabili pe deplin și ți-am fi foarte recunoscători dacă ai vrea să ne ajuți.",
+        "5c064e85f6c16b808726": "Bine ai venit în Fortăreața Bandarion, $c. E întotdeauna bine să vezi un chip nou."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Vorbește cu Hilda Zdrobitoarea",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Vorbește cu Jorin Croge",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Vorbește cu Ander Solliden",
+          "type": "monster"
+        }
+      ],
+      "summary": "Vorbește cu locuitorii Fortăreței Bandarion.",
+      "title": "Turul fortăreței",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.4a3f6400805e061345b0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.584b9fd6748b095cf6a3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.5c064e85f6c16b808726": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Теперь, когда угроза нападения мурлоков устранена, советую тебе осмотреть нашу крепость. Выглядит не очень впечатляюще, но это наш дом.\r\n\r\nКак обойдешь ее, найди Даниту Морр, нашего лидера. Она поможет тебе обустроиться.\r\n\r\nЯ очень рад, что мы с тобой познакомились, {name}. Да направит тебя Свет.",
       "dialogue": {
         "4a3f6400805e061345b0": "Теперь, когда непосредственная угроза нападений мурлоков под контролем, советую осмотреть нашу крепость. Пока она невелика, но это наш дом.\n\nКогда закончишь, найди нашу предводительницу Даниту Морр. Она поможет тебе освоиться.\n\nРада знакомству, $N. Да ведёт тебя Свет.",
-        "584b9fd6748b095cf6a3": "Бретон послал тебя сюда? Отлично.\n\nМеня зовут Данита Морр, и я здесь ближе всего к должности командира крепости. Если ищешь товарищей среди тех, кто всё ещё верен Свету, ты по адресу.\n\nНам предстоит много работы, прежде чем мы окончательно обустроимся, и мы были бы очень признательны за помощь.",
+        "584b9fd6748b095cf6a3": "Тебя прислал Бретон? Отлично.\n\nМеня зовут Данита Морр, и я вроде как командир этой крепости. Если ты здесь, чтобы примкнуть к тем, кто сохранил верность Свету, то ты как раз по адресу.\n\nНам предстоит много работы, чтобы здесь как следует закрепиться, и мы будем очень благодарны за помощь.",
         "5c064e85f6c16b808726": "Добро пожаловать в крепость Бандарион, $c. Всегда приятно увидеть новое лицо."
       },
       "objectiveLines": [
@@ -1107,9 +1185,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.584b9fd6748b095cf6a3": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "ruRU",
+            "sourceRevision": "SpokenQuestsAudioHorde_ruRU@20261130T123700Z",
+            "sourceSha256": "895e391c831a57eb418b3b4a0e1c9facd113731f7ef6ed8d1068f4734cdcbabc"
           },
           "dialogue.5c064e85f6c16b808726": {
             "origin": "ai",
@@ -1222,6 +1302,82 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "470cfce1dd00881744d413d96e810601b4c3b709b92dbbdaef1f4974a4d56ea1"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เมื่อภัยคุกคามเฉพาะหน้าจากการโจมตีของพวกเมอร์ล็อกอยู่ภายใต้การควบคุมแล้ว ข้าอยากให้เจ้าลองเดินชมป้อมปราการของเรา ตอนนี้มันยังไม่ได้ใหญ่โตนัก แต่ก็เป็นบ้านของเรา\r\n\r\nเมื่อสำรวจเสร็จแล้ว ไปพบ Danitha Morr ผู้นำของเรา นางจะช่วยให้เจ้าปรับตัวเข้ากับที่นี่ได้\r\n\r\nข้าดีใจมากที่ได้พบเจ้า {name} ขอให้แสงสว่างนำทางเจ้า",
+      "dialogue": {
+        "4a3f6400805e061345b0": "เมื่อภัยคุกคามเฉพาะหน้าจากการโจมตีของพวกเมอร์ล็อกอยู่ภายใต้การควบคุมแล้ว ข้าอยากให้เจ้าลองเดินชมป้อมปราการของเรา ตอนนี้มันยังไม่ได้ใหญ่โตนัก แต่ก็เป็นบ้านของเรา\n\nเมื่อสำรวจเสร็จแล้ว ไปพบ Danitha Morr ผู้นำของเรา นางจะช่วยให้เจ้าปรับตัวเข้ากับที่นี่ได้\n\nข้าดีใจมากที่ได้พบเจ้า $N ขอให้แสงสว่างนำทางเจ้า",
+        "584b9fd6748b095cf6a3": "Breton ส่งเจ้ามาที่นี่สินะ? เยี่ยมเลย\n\nข้าชื่อ Danitha Morr และเป็นผู้ที่ใกล้เคียงกับผู้บัญชาการของป้อมนี้ที่สุดแล้ว หากเจ้ามองหามิตรภาพในหมู่ผู้ที่ยังคงภักดีต่อแสงสว่าง เจ้าก็มาถูกที่แล้ว\n\nเรายังมีงานอีกมากที่ต้องทำก่อนจะตั้งหลักที่นี่ได้อย่างมั่นคง และเราจะซาบซึ้งอย่างยิ่งหากเจ้ายินดีช่วยเหลือ",
+        "5c064e85f6c16b808726": "ยินดีต้อนรับสู่ Bandarion Keep, $c ดีเสมอที่ได้เห็นหน้าใหม่ๆ"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} พูดคุยกับ Hilda the Breaker",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} พูดคุยกับ Jorin Croge",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} พูดคุยกับ Ander Solliden",
+          "type": "monster"
+        }
+      ],
+      "summary": "พูดคุยกับผู้อยู่อาศัยใน Bandarion Keep",
+      "title": "เดินชมบริเวณป้อม",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.4a3f6400805e061345b0": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.584b9fd6748b095cf6a3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.5c064e85f6c16b808726": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

@@ -575,7 +575,7 @@
     "koKR": {
       "description": "좋습니다. 이 코볼트 추적 도구를 가져가십시오. 맥브라이드 치안대장이 말한 코볼트를 추적할 수 있을 겁니다.\r\n\r\n발자국을 따라가서 알아낸 정보를 골드샤이어의 더그한 치안대장에게 전달하십시오.\r\n\r\n이 해충 같은 놈들이 노스샤이어 밖에서 무언가를 꾸미고 있다는 느낌이 듭니다. 더그한 치안대장의 도움이 필요할 겁니다.",
       "dialogue": {
-        "d367dcac40205b16ef1e": "코볼트들이 어디로 향하는지 알아냈나?",
+        "d367dcac40205b16ef1e": "코볼트들이 어디로 가는지 알아냈습니까?",
         "f5551dd93dd14781af33": "좋습니다. 이 코볼트 추적 도구를 가져가십시오. 맥브라이드 치안대장이 말한 코볼트를 추적할 수 있을 겁니다.\r\n\r\n발자국을 따라가서 알아낸 정보를 골드샤이어의 더그한 치안대장에게 전달하십시오.\r\n\r\n이 해충 같은 놈들이 노스샤이어 밖에서 무언가를 꾸미고 있다는 느낌이 듭니다. 더그한 치안대장의 도움이 필요할 겁니다.",
         "ff8a8f1e8eb120b789f8": "이게 뭔가, $N? 코볼트를 추적하고 있다고?\n\n물론 깊은굴 광산으로 향하겠지! 거긴 코볼트로 득실거리니까.\n\n수고했네, 아마도. 그 문제를 처리할 사람이 필요하겠군."
       },
@@ -596,9 +596,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.d367dcac40205b16ef1e": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.f5551dd93dd14781af33": {
             "origin": "original",
@@ -809,6 +811,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Bine. Ia trusa asta de urmărire a kobolzilor. Cu ea îl vei putea urmări pe koboldul care îl îngrijorează pe mareșalul McBride.\r\n\r\nUrmează-i pașii și du ce găsești la mareșalul Dughan în Goldshire.\r\n\r\nAm eu o presimțire că lighioanele astea pun ceva la cale în afara Northshire. Așa că vei avea nevoie de ajutorul lui Dughan.",
+      "dialogue": {
+        "d367dcac40205b16ef1e": "Ai aflat încotro se îndreaptă kobolzii?",
+        "f5551dd93dd14781af33": "Bine. Ia trusa asta de urmărire a kobolzilor. Cu ea îl vei putea urmări pe koboldul care îl îngrijorează pe mareșalul McBride.\n\nUrmează-i pașii și du ce găsești la mareșalul Dughan în Goldshire.\n\nAm eu o presimțire că lighioanele astea pun ceva la cale în afara Northshire. Așa că vei avea nevoie de ajutorul lui Dughan.",
+        "ff8a8f1e8eb120b789f8": "Ce-i asta, $N? Urmărești kobolzi?\n\nPăi, desigur că se îndreaptă spre mina Fargodeep! Locul ăla e plin de kobolzi.\n\nTreabă bună, presupun. O să am nevoie de cineva care să se ocupe de problema asta."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Urme de kobold urmărite",
+          "type": "object"
+        }
+      ],
+      "summary": "Urmărește urmele koboldului și prezintă-i mareșalului Dughan din Goldshire ce ai descoperit și Trusa de urmărire a kobolzilor.",
+      "title": "Șșș! Vânăm kobolzi",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d367dcac40205b16ef1e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f5551dd93dd14781af33": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ff8a8f1e8eb120b789f8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Что ж. Возьми набор для выслеживания кобольдов. Он позволит тебе отыскать кобольда, который интересует маршала Макбрайда.\r\n\r\nИди по следам и принеси то, что найдешь, маршалу Дугхану в Златоземье.\r\n\r\nНутром чую, эти вредители что-то затевают за пределами Североземья, так что тебе понадобится помощь Дугхана.",
       "dialogue": {
@@ -925,6 +983,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "4cfd782e1911d303c8309c8680b966933f3c653219f10c4e22f1508875ee76c7"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เอาล่ะ รับชุดติดตามโคโบลด์นี่ไป มันจะช่วยให้เจ้าตามรอยโคโบลด์ที่ Marshal McBride เป็นห่วงได้\r\n\r\nตามรอยไปแล้วนำสิ่งที่เจ้าพบไปให้ Marshal Dughan ใน Goldshire\r\n\r\nข้ารู้สึกว่าเจ้าพวกตัวแสบนี่กำลังวางแผนอะไรบางอย่างนอก Northshire เจ้าจึงต้องพึ่งความช่วยเหลือจาก Dughan",
+      "dialogue": {
+        "d367dcac40205b16ef1e": "เจ้ารู้หรือยังว่าพวกโคโบลด์กำลังมุ่งหน้าไปไหน?",
+        "f5551dd93dd14781af33": "เอาล่ะ รับชุดติดตามโคโบลด์นี่ไป มันจะช่วยให้เจ้าตามรอยโคโบลด์ที่ Marshal McBride เป็นห่วงได้\n\nตามรอยไปแล้วนำสิ่งที่เจ้าพบไปให้ Marshal Dughan ใน Goldshire\n\nข้ารู้สึกว่าเจ้าพวกตัวแสบนี่กำลังวางแผนอะไรบางอย่างนอก Northshire เจ้าจึงต้องพึ่งความช่วยเหลือจาก Dughan",
+        "ff8a8f1e8eb120b789f8": "อะไรกัน $N? ตามรอยโคโบลด์งั้นหรือ?\n\nแน่นอนว่าพวกมันมุ่งหน้าไปเหมือง Fargodeep! ที่นั่นเต็มไปด้วยโคโบลด์\n\nทำได้ดีละมั้ง ข้าคงต้องหาใครสักคนไปจัดการปัญหานั้น"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ตามรอยโคโบลด์แล้ว",
+          "type": "object"
+        }
+      ],
+      "summary": "ตามรอยโคโบลด์และรายงานสิ่งที่พบพร้อมนำชุดติดตามโคโบลด์ไปให้ Marshal Dughan ใน Goldshire",
+      "title": "จุ๊ๆ! เรากำลังล่าโคโบลด์",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d367dcac40205b16ef1e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.f5551dd93dd14781af33": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ff8a8f1e8eb120b789f8": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1116,7 +1230,7 @@
     "zhTW": {
       "description": "好吧。帶著這個狗頭人追蹤工具組。透過它，你就能追蹤讓治安官瑪克布萊德擔心的那個狗頭人。\r\n\r\n沿著足跡追蹤，把你的發現告訴閃金鎮的治安官杜漢。\r\n\r\n我的直覺告訴我，這些惡棍正在北郡之外製造麻煩。所以你一定需要杜漢的幫忙。",
       "dialogue": {
-        "d367dcac40205b16ef1e": "你查出狗頭人要去哪裡了嗎？",
+        "d367dcac40205b16ef1e": "你弄清楚那些狗頭人跑去哪了嗎？",
         "f5551dd93dd14781af33": "好吧。帶著這個狗頭人追蹤工具組。透過它，你就能追蹤讓治安官瑪克布萊德擔心的那個狗頭人。\r\n\r\n沿著足跡追蹤，把你的發現告訴閃金鎮的治安官杜漢。\r\n\r\n我的直覺告訴我，這些惡棍正在北郡之外製造麻煩。所以你一定需要杜漢的幫忙。",
         "ff8a8f1e8eb120b789f8": "這是怎麼回事，$N？你在追蹤狗頭人？\n\n他們當然是往法戈第礦坑去！那地方到處都是狗頭人。\n\n幹得好吧。我需要有人去處理這個問題。"
       },
@@ -1137,9 +1251,11 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.d367dcac40205b16ef1e": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.f5551dd93dd14781af33": {
             "origin": "original",

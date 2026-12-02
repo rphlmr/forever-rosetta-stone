@@ -211,7 +211,7 @@
           "type": "monster"
         }
       ],
-      "summary": "El comandante Mar'alith del Fuerte Cenarion de Silithus quiere que encuentres a su amada Natalia. Parece que podría estar en Colmen'Regal, hacia el sur.\n\nNo olvides ir a ver a los enanos del campamento Barbabronce antes de ir a la colmena; puede que tengan otras tareas o consejos que darte.\n\nY recuerda lo que dijo el comandante: \"Haz lo que tengas que hacer.\"",
+      "summary": "El comandante Mar'alith del Fuerte Cenarion de Silithus quiere que encuentres a su amada Natalia. Parece que podría estar en Colmen'Regal, hacia el sur.\n\nNo olvides ir a ver a los enanos del campamento Barbabronce antes de ir a la colmena; puede que tengan otras tareas o consejos que darte.\n\nY, {name}, recuerda lo que dijo el comandante: \"Haz lo que tengas que hacer.\"",
       "title": "En las fauces de la locura",
       "translationMetadata": {
         "fields": {
@@ -235,7 +235,8 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "esES"
+            "sourceLocale": "esES",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
@@ -613,6 +614,50 @@
         }
       }
     },
+    "roRO": {
+      "description": "Am nevoie să te aventurezi în Hive'Regal și să afli ce s-a ales de preaiubita mea Natalia, {name}. Nu va fi o sarcină ușoară de îndeplinit de unul singur. Îți recomand să iei câțiva prieteni cu tine. Înainte de a te arunca în gura nebuniei, întoarce-te și vorbește cu piticii aceia. Poate îți pot da câteva sfaturi despre cum să înfrunți silitizii care trăiesc în acel stup.\n\nȘi, {name}, dacă e într-adevăr la fel de nebună precum se spune... fă ce trebuie.\n\n<Comandantul Mar'alith îți întoarce spatele.>\r\n",
+      "dialogue": {
+        "c4b569258c48a6127906": "<Comandantul Mar'alith își duce mâna la piept.>$B$BC'Thun? CE înseamnă toate astea? Ce este C'Thun? Cum a putut această bestie să o transforme pe dulcea mea Natalia în monstrul pe care l-ai descris?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Soarta doamnei Natalia Mar'alith",
+          "type": "monster"
+        }
+      ],
+      "summary": "Comandantul Mar'alith de la Fortăreața Cenarion din Silithus vrea să o găsești pe iubita lui Natalia. Informațiile pe care le-ai adunat indică Hive'Regal, în sud, ca locul unde ai putea să o găsești pe doamna Natalia Mar'alith.\n\nNu uita să-i vizitezi pe piticii din tabăra lui Bronzebeard înainte să te aventurezi în stup. S-ar putea să mai aibă de lucru pentru tine și să-ți dea câteva sfaturi.\n\nȘi, {name}, amintește-ți cuvintele comandantului: \"Fă ce trebuie...\"",
+      "title": "În gura nebuniei",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c4b569258c48a6127906": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Прошу тебя, {name}, отправляйся в Улей Регал и узнай, что сталось с моей возлюбленной Наталией. Это будет очень непросто, так что собери друзей. Прежде чем нырять в бездну безумия, вернись и поговори с дворфами. Быть может, они подскажут тебе, как разобраться с силитидами из улья.\n\nИ последнее, {name}. Если она в самом деле безумна, как говорят... сделай, что должно.\n\n*Командир Мар'алит отворачивается в сторону.*",
       "dialogue": {
@@ -702,6 +747,50 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "c5e91126650e1d52d0ad11fd0f630a044eb581cdf19c8f63c1d85e0bd1e53e85"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ข้าต้องการให้เจ้าเสี่ยงเข้าไปใน Hive'Regal และค้นหาว่าเกิดอะไรขึ้นกับ Natalia สุดที่รักของข้า {name} งานนี้ไม่ง่ายเลยหากเจ้าจะไปคนเดียว ข้าแนะนำให้เจ้าพาเพื่อนไปด้วย ก่อนที่เจ้าจะถลำเข้าสู่ปากแห่งความวิกลจริต อย่าลืมกลับไปคุยกับพวกคนแคระ พวกเขาอาจมีคำแนะนำเกี่ยวกับการรับมือกับซิลิธิดที่อาศัยอยู่ในรังนั้น\n\nแล้วก็ {name} หากนางเสียสติจริงอย่างที่พวกเขาว่า... ก็จงทำสิ่งที่เจ้าจำเป็นต้องทำ\n\n<ผู้บัญชาการ Mar'alith หันหลังให้เจ้า>\r\n",
+      "dialogue": {
+        "c4b569258c48a6127906": "<ผู้บัญชาการ Mar'alith กุมหน้าอกของตน>$B$BC'Thun? ทั้งหมดนี่หมายความว่าอย่างไร? C'Thun คืออะไร? ปีศาจตนนี้เปลี่ยน Natalia แสนหวานของข้าให้กลายเป็นสัตว์ประหลาดอย่างที่เจ้าบรรยายได้อย่างไร?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ชะตากรรมของท่านหญิง Natalia Mar'alith",
+          "type": "monster"
+        }
+      ],
+      "summary": "ผู้บัญชาการ Mar'alith ที่ Cenarion Hold ใน Silithus ต้องการให้เจ้าตามหา Natalia ผู้เป็นที่รักของเขา ข้อมูลที่เจ้ารวบรวมมาชี้ว่าเจ้าอาจพบท่านหญิง Natalia Mar'alith ได้ที่ Hive'Regal ทางใต้\n\nอย่าลืมแวะไปหาพวกคนแคระที่ค่ายของ Bronzebeard ก่อนเข้าไปในรัง พวกเขาอาจมีงานและคำแนะนำเพิ่มเติมให้เจ้า\n\nแล้วก็ {name} จงจำคำพูดของผู้บัญชาการไว้: \"ทำสิ่งที่เจ้าจำเป็นต้องทำ...\"",
+      "title": "สู่ปากแห่งความวิกลจริต",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c4b569258c48a6127906": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

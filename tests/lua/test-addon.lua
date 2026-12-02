@@ -293,6 +293,9 @@ GameFontHighlight = { members = {}, GetFont = function() return "Fonts/FRIZQT__.
 ForeverRosettaStoneExtendedLatinLabelFont = { GetFont = function()
     return [[Interface\AddOns\ForeverRosettaStone\media\fonts\NotoSans-Regular.ttf]], 14, ""
 end }
+ForeverRosettaStoneThaiLabelFont = { GetFont = function()
+    return [[Interface\AddOns\ForeverRosettaStone\media\fonts\Sarabun-Regular.ttf]], 12, ""
+end }
 function GameFontHighlight:GetFontObjectForAlphabet(alphabet)
     self.members[alphabet] = self.members[alphabet] or { GetFont = self.GetFont }
     return self.members[alphabet]

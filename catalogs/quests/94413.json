@@ -568,7 +568,7 @@
     "koKR": {
       "description": "최근 제프라스 표면에 지맥이 드러난 건 우리 마법원에 큰 의미가 있습니다. 이곳에 스며 있는 마력을 더 뚜렷하고 손에 잡히게 다룰 수 있게 되었고, 그 덕분에 그 마법에 대한 이해도 크게 깊어졌습니다.\r\n\r\n하지만 바람구체자들은 이런 현상을 땅에 생긴 상처로 보고 반드시 \"치유\"해야 한다고 여깁니다. 이는 우리 마법원에 대한 모욕이며, 결코 묵과할 수 없는 일입니다.\r\n\r\n남서쪽 숲의 지맥으로 가서 그곳에 있는 바람구체자들을 몰아내세요.",
       "dialogue": {
-        "82de65d87ff37d3c3943": "때로는 알아케스 교단의 맹목적인 광신과 변화를 완고하게 거부하는 바람조율사들을 구별하기 어렵습니다.\n\n바람이 우리를 이끌 것이라 진정 믿는다면, 바람이 부는 방향을 느끼고 거스르기보다 함께 흘러야 할 텐데요.",
+        "82de65d87ff37d3c3943": "가끔은 알아케스 교단의 눈먼 광신과 끝내 변화를 거부하는 바람구체자의 고집이 뭐가 다른지 모르겠습니다.\n\n저들이 정말 바람이 우리를 인도한다고 믿는다면, 바람이 어디로 부는지 느끼고 거스르기보다 그 흐름을 따라야 할 텐데 말입니다.",
         "c579bee28e6f5b14b75a": "바람형상술사들은 우리가 종족으로서 가진 잠재력을 온전히 펼치도록 허락하느니 차라리 시들어 죽게 내버려 둘 것입니다. 우리에겐 운명을 되찾아 원하는 대로 빚어낼 힘이 있습니다. 그들은 그저 옛 방식에 너무 얽매여 그것을 허락하지 않는 것이지요.",
         "ee532fd22a81ddf2e299": "최근 제프라스의 지표에 지맥이 드러난 일은 우리 수도회에 큰 의미가 있습니다. 이곳을 가득 채운 에너지에 더 직접적이고 실질적으로 접근할 수 있게 되어 그 마법에 대한 이해가 크게 깊어졌지요.\n\n하지만 바람조율사들은 이를 “치유”해야 할 땅의 상처로 여깁니다. 이는 우리 수도회에 대한 모욕이며 결코 용납할 수 없습니다.\n\n남서쪽 숲의 지맥으로 가서 그곳에 있는 바람조율사들을 쫓아내세요."
       },
@@ -589,9 +589,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.82de65d87ff37d3c3943": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.c579bee28e6f5b14b75a": {
             "origin": "ai",
@@ -798,6 +800,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Apariția recentă a liniilor de energie la suprafața Zephras a avut un impact profund asupra ordinului nostru. Avem un acces mai direct și mai tangibil la energiile care străbat acest loc, iar asta ne-a sporit considerabil înțelegerea acestei magii.\r\n\r\nModelatorii Vântului, însă, privesc aceste apariții ca pe niște cicatrici ale pământului, care trebuie \"vindecate\". Aceasta este o insultă la adresa ordinului nostru și nu o putem tolera.\r\n\r\nDu-te la linia de energie din pădurea de la sud-vest și alungă-i pe Modelatorii Vântului pe care îi găsești acolo.",
+      "dialogue": {
+        "82de65d87ff37d3c3943": "Uneori îmi este greu să deosebesc fanatismul orb al cultului Al'Aketh de refuzul încăpățânat al Modelatorilor Vântului de a se schimba.\n\nDacă ar crede cu adevărat că vânturile ne vor călăuzi, ar trebui să simtă încotro bat și să le urmeze, în loc să li se împotrivească.",
+        "c579bee28e6f5b14b75a": "Modelatorii Vântului ar prefera să ne vadă slăbind și murind decât să ne lase să ne împlinim întregul potențial ca popor. Avem puterea de a ne revendica destinul și de a-l modela după cum credem de cuviință. Ei sunt pur și simplu prea înrădăcinați în vechile lor obiceiuri ca să permită asta.",
+        "ee532fd22a81ddf2e299": "Apariția recentă a liniilor de energie la suprafața Zephras a avut un impact profund asupra ordinului nostru. Avem un acces mai direct și mai tangibil la energiile care străbat acest loc, iar asta ne-a sporit considerabil înțelegerea acestei magii.\n\nModelatorii Vântului, însă, privesc aceste apariții ca pe niște cicatrici ale pământului, care trebuie \"vindecate\". Aceasta este o insultă la adresa ordinului nostru și nu o putem tolera.\n\nDu-te la linia de energie din pădurea de la sud-vest și alungă-i pe Modelatorii Vântului pe care îi găsești acolo."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} vizionari novici ai Modelatorilor Vântului învinși",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ucide 6 vizionari novici ai Modelatorilor Vântului în Ținuturile Înalte Shen'dar.",
+      "title": "O insultă magică",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.82de65d87ff37d3c3943": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c579bee28e6f5b14b75a": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ee532fd22a81ddf2e299": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Появление силовых линий на поверхности Зефриса имело большое значение для нашего ордена. Энергии, пронизывающие это место, стали для нас более осязаемыми, что значительно углубило наши знания о магии.\r\n\r\nВаятели ветра, однако, считают силовые линии шрамами на земле, которые нужно залечить. Для нашего ордена это оскорбление, и мы не намерены такое терпеть.\r\n\r\nОтправляйся к силовой линии в лесу к юго-западу и выдвори оттуда Ваятелей ветра.",
       "dialogue": {
@@ -912,6 +970,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "f79dc3886390c7a9880839594df28be61537b358dff8789de1a15276c386a2c2"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "การปรากฏขึ้นของเส้นพลังบนพื้นผิว Zephras เมื่อไม่นานมานี้ส่งผลอย่างยิ่งต่อนิกายของเรา เราเข้าถึงพลังที่แผ่ซ่านทั่วสถานที่แห่งนี้ได้โดยตรงและจับต้องได้มากขึ้น ทำให้ความเข้าใจในเวทมนตร์ดังกล่าวเพิ่มพูนขึ้นอย่างมาก\r\n\r\nแต่พวก Windshaper กลับมองว่าสิ่งที่ปรากฏขึ้นเหล่านี้เป็นบาดแผลของแผ่นดินที่ต้อง \"เยียวยา\" นี่เป็นการหยามเกียรตินิกายของเรา และเราไม่อาจยอมรับได้\r\n\r\nไปยังเส้นพลังในป่าทางตะวันตกเฉียงใต้และขับไล่พวก Windshaper ที่เจ้าพบที่นั่น",
+      "dialogue": {
+        "82de65d87ff37d3c3943": "บางครั้งข้าก็แยกไม่ออกระหว่างความคลั่งไคล้โดยไม่ลืมหูลืมตาของลัทธิ Al'Aketh กับการดื้อรั้นไม่ยอมเปลี่ยนแปลงของพวก Windshaper\n\nหากพวกเขาเชื่อจริงๆ ว่าสายลมจะนำทางเรา ก็ควรสัมผัสทิศทางที่ลมพัดและไหลไปตามลมแทนที่จะฝืนมัน",
+        "c579bee28e6f5b14b75a": "พวก Windshaper ยอมเห็นพวกเราอ่อนแอและล้มตายเสียดีกว่าปล่อยให้เผ่าพันธุ์ของเราบรรลุศักยภาพอย่างเต็มที่ เรามีพลังที่จะทวงคืนชะตาของเราและกำหนดมันตามที่เห็นสมควร แต่พวกเขายึดติดกับวิถีเดิมเกินกว่าจะยอมให้เกิดขึ้น",
+        "ee532fd22a81ddf2e299": "การปรากฏขึ้นของเส้นพลังบนพื้นผิว Zephras เมื่อไม่นานมานี้ส่งผลอย่างยิ่งต่อนิกายของเรา เราเข้าถึงพลังที่แผ่ซ่านทั่วสถานที่แห่งนี้ได้โดยตรงและจับต้องได้มากขึ้น ทำให้ความเข้าใจในเวทมนตร์ดังกล่าวเพิ่มพูนขึ้นอย่างมาก\n\nแต่พวก Windshaper กลับมองว่าสิ่งที่ปรากฏขึ้นเหล่านี้เป็นบาดแผลของแผ่นดินที่ต้อง \"เยียวยา\" นี่เป็นการหยามเกียรตินิกายของเรา และเราไม่อาจยอมรับได้\n\nไปยังเส้นพลังในป่าทางตะวันตกเฉียงใต้และขับไล่พวก Windshaper ที่เจ้าพบที่นั่น"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "ปราบ Windshaper Novice Seer แล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "สังหาร Windshaper Novice Seer 6 คนใน Shen'dar Highlands",
+      "title": "การหยามเกียรติแห่งเวทมนตร์",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.82de65d87ff37d3c3943": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c579bee28e6f5b14b75a": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ee532fd22a81ddf2e299": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1039,7 +1153,7 @@
     "zhCN": {
       "description": "最近，泽风岛的魔网开始涌出地表，这对我们教团来说意义重大。我们得以更直接、更真切地感受这片土地蕴含的能量，对这种魔法的理解也随之加深。\r\n\r\n可塑风者那帮人，却把这些显露出来的魔网视为大地的伤疤，非要将其“治愈”不可。这是对我们教团的公然挑衅，我们绝不答应。\r\n\r\n去西南边的森林里找到那处魔网，把你在那里遇见的塑风者统统赶走。",
       "dialogue": {
-        "82de65d87ff37d3c3943": "有时我很难区分阿尔阿克斯教派的盲目狂热和塑风者顽固拒绝改变的态度。\n\n如果他们真相信风会指引我们，就应该感受风吹来的方向，顺风而行，而不是逆风而行。",
+        "82de65d87ff37d3c3943": "有时候，我真分不清奥拉凯斯密教的盲目狂热，和塑风者那种死古板到底有什么区别。\n\n如果他们真的相信清风会指引我们，那就该去感受风向、顺势而为，而不是逆风硬顶。",
         "c579bee28e6f5b14b75a": "塑风者宁愿看着我们衰弱死去，也不愿让我们的族人充分发挥潜能。我们有力量夺回自己的命运，并随心塑造它。他们只是太固守旧习，不肯让这一切发生。",
         "ee532fd22a81ddf2e299": "最近魔网线在泽弗拉斯地表显现，对我们的教团意义重大。我们能更直接、更切实地接触充盈此地的能量，对这种魔法的理解也大大加深了。\n\n然而塑风者认为这些显现是大地上必须“治愈”的伤痕。这是对我们教团的冒犯，我们绝不能容忍。\n\n去西南方森林里的魔网线，赶走在那里发现的塑风者。"
       },
@@ -1060,9 +1174,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.82de65d87ff37d3c3943": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhCN@20261130T164833Z",
+            "sourceSha256": "5476f4406d95319a93b2e814444ac5d172d95306f543dc74267a84fce9d09bdc"
           },
           "dialogue.c579bee28e6f5b14b75a": {
             "origin": "ai",

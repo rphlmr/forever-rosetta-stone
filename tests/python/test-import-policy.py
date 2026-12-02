@@ -64,6 +64,15 @@ class ImportPolicyTests(unittest.TestCase):
         self.assertIsNone(ai_block_reason('itIT', 'spells', '1', 'description', 'Deals $s1 damage.', evidence))
         self.assertEqual(len(filter_queue(self.queue(), evidence)['jobs']), 1)
 
+    def test_globalstring_export_escapes_match_captured_client_text(self):
+        exported = r'Reduces damage by %.2f%%.\n\nIncreased by Agility.'
+        self.add(exported, exported, locale='enUS', kind='globalstrings', field='name')
+        evidence = self.evidence()
+        readable = 'Reduces damage by %.2f%%.\n\nIncreased by Agility.'
+        self.assertIsNone(ai_block_reason('thTH', 'globalstrings', '1', 'name', readable, evidence))
+        self.assertEqual(ai_block_reason('thTH', 'globalstrings', '1', 'name',
+                                        readable.replace('Agility', 'Stamina'), evidence), 'noVerifiedOfficialSource')
+
     def test_public_queue_api_uses_policy_and_keeps_blocked_gaps_visible(self):
         self.add()
         documents = {'quests': {'locales': ['enUS', 'frFR', 'itIT'], 'catalogs': {'quests': {}}},

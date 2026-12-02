@@ -434,7 +434,7 @@
     "koKR": {
       "description": "이교도가 어떤 속셈으로 감시탑을 공격했든 간에, 우리 사람의 목숨을 걸 가치는 없습니다.\r\n\r\n남서쪽 감시탑으로 가서 그곳을 살펴봐 주세요. 평화감시자들에게 마을로 돌아오라고 전해 주세요. 그 탑을 지키느라 더 이상 목숨을 잃게 할 수 없습니다. 차라리 이곳에 남은 수호병을 모아 시민을 지키고 싶습니다.\r\n\r\n책임자는 평화감시자 바니엘입니다. 최대한 빨리 이곳으로 돌아오라고 전해 주세요. 서두르세요!",
       "dialogue": {
-        "b243b92a0537880e9c3f": "교단이 무슨 이유로 탑을 공격하든, 그곳 때문에 우리 사람들을 잃을 수는 없네.\n\n남서쪽 감시탑에 가서 상황을 확인해 주게. 그곳의 평화감시단을 찾아 마을로 돌아오라고 전해 주게. 탑을 지키자고 목숨을 희생할 수는 없어. 차라리 남은 수비대를 이곳에 모아 주민들을 지키는 편이 낫겠네.\n\n평화감시자 바니엘이 책임자일세. 가능한 한 빨리 돌아오라고 전하게. 서두르게!"
+        "b243b92a0537880e9c3f": "이교도가 어떤 속셈으로 감시탑을 공격했든 간에, 우리 사람의 목숨을 걸 가치는 없습니다.\n\n남서쪽 감시탑으로 가서 그곳을 살펴봐 주세요. 평화감시자들에게 마을로 돌아오라고 전해 주세요. 그 탑을 지키느라 더 이상 목숨을 잃게 할 수 없습니다. 차라리 이곳에 남은 수호병을 모아 시민을 지키고 싶습니다.\n\n책임자는 평화감시자 바니엘입니다. 최대한 빨리 이곳으로 돌아오라고 전해 주세요. 서두르세요!"
       },
       "objectiveLines": [
         {
@@ -453,9 +453,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.b243b92a0537880e9c3f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioShared_koKR@20261201T225145Z",
+            "sourceSha256": "b0c41959ccc3090ac8ceed5a45ac0a73c523691973fc39612911f9ca94394322"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -616,6 +618,50 @@
         }
       }
     },
+    "roRO": {
+      "description": "Oricare ar fi motivul pentru care cultul atacă turnul, nu merită să ne pierdem oamenii pentru el.\r\n\r\nAș vrea să mergi spre sud-vest și să verifici turnul acela de veghe pentru noi. Găsește-i pe păzitorii păcii de acolo și spune-le să se întoarcă în sat. Apărarea turnului nu merită viețile pe care le-ar costa și aș prefera să-i adunăm aici pe apărătorii pe care îi mai avem, ca să ne protejăm locuitorii.\r\n\r\nPăzitorul păcii Vaaniel este la comandă; spune-i să se întoarcă aici cât mai repede posibil. Grăbește-te!",
+      "dialogue": {
+        "b243b92a0537880e9c3f": "Oricare ar fi motivul pentru care cultul atacă turnul, nu merită să ne pierdem oamenii pentru el.\n\nAș vrea să mergi spre sud-vest și să verifici turnul acela de veghe pentru noi. Găsește-i pe păzitorii păcii de acolo și spune-le să se întoarcă în sat. Apărarea turnului nu merită viețile pe care le-ar costa și aș prefera să-i adunăm aici pe apărătorii pe care îi mai avem, ca să ne protejăm locuitorii.\n\nPăzitorul păcii Vaaniel este la comandă, spune-i să se întoarcă aici cât mai repede posibil. Grăbește-te!"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Verifică Turnul de Veghe de Vest din Ținuturile Înalte Shen'dar",
+          "type": "monster"
+        }
+      ],
+      "summary": "Găsește-l pe păzitorul păcii Vaaniel la turnul de veghe de vest.",
+      "title": "Straja de vest",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b243b92a0537880e9c3f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Какой бы ни была причина нападения на башню, она не стоит жизни наших бойцов.\r\n\r\nОтправляйся на юго-запад и найди ее. Скажи размещенным там миротворцам, чтобы возвращались в деревню. Эта башня не стоит того, чтобы за нее умирать, – лучше собрать всех бойцов здесь для защиты мирных жителей.\r\n\r\nТам командует миротворец Вааниэл; пусть направляется сюда как можно скорее. Поторопись!",
       "dialogue": {
@@ -705,6 +751,50 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "db7fc9acda54a43ccd61985042844fc43207cee8bc11dfb61c118482a38ebc8f"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ไม่ว่าลัทธิจะมีเหตุผลใดในการโจมตีหอคอย ก็ไม่คุ้มที่เราจะต้องสูญเสียผู้คนไป\r\n\r\nข้าอยากให้เจ้ามุ่งหน้าไปทางตะวันตกเฉียงใต้และไปตรวจดูหอสังเกตการณ์แห่งนั้นให้เรา ตามหาเหล่าผู้รักษาสันติภาพที่นั่นและบอกให้พวกเขากลับหมู่บ้าน การยึดหอคอยนั้นไม่คุ้มกับชีวิตที่ต้องเสียไป ข้าอยากรวมกำลังผู้พิทักษ์ที่เรามีไว้ที่นี่เพื่อปกป้องชาวบ้านมากกว่า\r\n\r\nPeacekeeper Vaaniel เป็นผู้รับผิดชอบ บอกเขาให้กลับมาที่นี่โดยเร็วที่สุด เร็วเข้า!",
+      "dialogue": {
+        "b243b92a0537880e9c3f": "ไม่ว่าลัทธิจะมีเหตุผลใดในการโจมตีหอคอย ก็ไม่คุ้มที่เราจะต้องสูญเสียผู้คนไป\n\nข้าอยากให้เจ้ามุ่งหน้าไปทางตะวันตกเฉียงใต้และไปตรวจดูหอสังเกตการณ์แห่งนั้นให้เรา ตามหาเหล่าผู้รักษาสันติภาพที่นั่นและบอกให้พวกเขากลับหมู่บ้าน การยึดหอคอยนั้นไม่คุ้มกับชีวิตที่ต้องเสียไป ข้าอยากรวมกำลังผู้พิทักษ์ที่เรามีไว้ที่นี่เพื่อปกป้องชาวบ้านมากกว่า\n\nPeacekeeper Vaaniel เป็นผู้รับผิดชอบ บอกเขาให้กลับมาที่นี่โดยเร็วที่สุด เร็วเข้า!"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "ตรวจดูหอสังเกตการณ์ตะวันตกใน Shen'dar Highlands {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "ตามหา Peacekeeper Vaaniel ที่หอสังเกตการณ์ตะวันตก",
+      "title": "หอสังเกตการณ์ตะวันตก",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b243b92a0537880e9c3f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -809,7 +899,7 @@
     "zhCN": {
       "description": "不管密教出于什么原因攻击那座塔，都不值得让咱们的兄弟为此白白送命。\r\n\r\n我想请你往西南边走一趟，替我们去看看那座瞭望塔。找到那儿的维和者，让他们撤回村子。死守那座塔不值得搭上性命，我宁愿把手头仅有的守备力量集中在这儿保护平民。\r\n\r\n那儿由维和者瓦尼尔带队，通知他尽快带人撤回这里。抓紧时间！",
       "dialogue": {
-        "b243b92a0537880e9c3f": "无论教派出于什么原因攻击哨塔，都不值得我们为此失去同伴。\n\n请你前往西南方，替我们查看那座哨塔。找到那里的维和人员，告诉他们返回村庄。守住哨塔不值得付出生命的代价，我宁愿把现有的守卫集中在这里保护居民。\n\n维和者瓦尼尔负责那里，告诉他尽快返回。快去！"
+        "b243b92a0537880e9c3f": "不管密教出于什么原因攻击那座塔，都不值得让咱们的兄弟为此白白送命。\n\n我想请你往西南边走一趟，替我们去看看那座瞭望塔。找到那儿的维和者，让他们撤回村子。死守那座塔不值得搭上性命，我宁愿把手头仅有的守备力量集中在这儿保护平民。\n\n那儿由维和者瓦尼尔带队，通知他尽快带人撤回这里。抓紧时间！"
       },
       "objectiveLines": [
         {
@@ -828,9 +918,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.b243b92a0537880e9c3f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioShared_zhCN@20261130T164833Z",
+            "sourceSha256": "a57fbc6112afa0af09a56941432ef9b0c9f5a5656628fec0881dec32695723fa"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -856,7 +948,7 @@
     "zhTW": {
       "description": "無論教團是出於什麼原因攻擊高塔，都不值得犧牲我們的人命。\r\n\r\n我想請你幫我們前往西南方的瞭望塔，看看有什麼情況。去找那邊的保安官，然後請他們回到村子裡。若是繼續把守那座瞭望塔，就會犧牲掉許多性命，還不如讓這些人到村子裡保衛居民。\r\n\r\n那邊的一切都是由保安官梵尼爾在管的，務必讓他盡快回到村子裡。快去吧！",
       "dialogue": {
-        "b243b92a0537880e9c3f": "無論教派出於什麼原因攻擊哨塔，都不值得我們為此失去同伴。\n\n請你前往西南方，替我們查看那座哨塔。找到那裡的維和人員，告訴他們返回村莊。守住哨塔不值得付出性命的代價，我寧願把現有的守衛集中在這裡保護居民。\n\n保安官梵尼爾負責那裡，告訴他盡快返回。快去！"
+        "b243b92a0537880e9c3f": "無論教團是出於什麼原因攻擊高塔，都不值得犧牲我們的人命。\n\n我想請你幫我們前往西南方的瞭望塔，看看有什麼情況。去找那邊的保安官，然後請他們回到村子裡。若是繼續把守那座瞭望塔，就會犧牲掉許多性命，還不如讓這些人到村子裡保衛居民。\n\n那邊的一切都是由保安官梵尼爾在管的，務必讓他盡快回到村子裡。快去吧！"
       },
       "objectiveLines": [
         {
@@ -875,9 +967,11 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.b243b92a0537880e9c3f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioShared_zhTW@20261130T165519Z",
+            "sourceSha256": "e58f621f4726d22db3da1e00be804149c75ba53d9683cbf70c5aead3396a40a0"
           },
           "objectiveLines.1": {
             "origin": "original",

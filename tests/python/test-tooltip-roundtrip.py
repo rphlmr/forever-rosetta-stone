@@ -21,8 +21,10 @@ class TooltipRoundtripTests(unittest.TestCase):
 
     def test_every_target_translates_the_native_rows_and_reverses_the_derived_output(self):
         self.assertIn('ltLT', self.report['scope']['targets'])
-        self.assertEqual(len(self.report['scope']['targets']), 18)
-        self.assertEqual(len(self.report['cases']), 90)
+        self.assertIn('thTH', self.report['scope']['targets'])
+        self.assertIn('roRO', self.report['scope']['targets'])
+        self.assertEqual(len(self.report['scope']['targets']), 20)
+        self.assertEqual(len(self.report['cases']), 100)
         for case in self.report['cases']:
             with self.subTest(spell=case['id'], target=case['target']):
                 self.assertIn(case['status'], ('passed', 'text_difference_values_preserved'), case)

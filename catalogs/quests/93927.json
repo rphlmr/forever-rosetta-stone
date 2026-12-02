@@ -501,8 +501,8 @@
     "koKR": {
       "description": "<죽은 평화감시자의 시신을 살피자 피 묻은 쪽지가 손에서 떨어져 나옵니다. 쪽지를 읽어 보면 앞으로 어떻게 해야 할지 단서가 될지도 모릅니다.>",
       "dialogue": {
-        "c6f1547fa29c356d58d1": "서부 감시초소에서는 무슨 소식이 있습니까?",
-        "c99f25571e2a0fb64336": "그럼 모두 죽었군요. 폭풍이 그 이교도 놈들을 저주하길!\n\n당신이 사제를 처치하고 탑의 이교도들을 막아냈지만, 그들이 수정탑에 무슨 짓을 하고 있었다는 말이 이제 더욱 걱정됩니다. 그곳에 바람의 돌이 엄청나게 쌓여 있었다는 건 그 일에 막대한 에너지가 필요했다는 뜻이겠죠.\n\n대체 최종 목적이 무엇일까요? 수정탑을 훼손하고 마을을 공격해서 무엇을 얻으려는 걸까요?"
+        "c6f1547fa29c356d58d1": "서쪽 감시탑 소식을 가져왔습니까?",
+        "c99f25571e2a0fb64336": "그렇다면 모두 죽었다는 말이군요. 폭풍이 저 이교도 놈들을 저주하길!\n\n사제를 처치하고 감시탑의 이교도들을 막아 주셨지만, 수정탑에 무슨 짓을 하고 있었다는 얘기가 오히려 더 마음에 걸립니다. 그곳에 바람석이 그렇게 많이 쌓여 있었다면, 그만한 마력을 쏟아부었다는 뜻이니까요.\n\n대체 목적이 뭘까요? 수정탑을 더럽히고 마을까지 공격한다... 결국 뭘 노리는 걸까요?"
       },
       "objectiveLines": [
         {
@@ -521,14 +521,18 @@
             "sourceLocale": "koKR"
           },
           "dialogue.c6f1547fa29c356d58d1": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioShared_koKR@20261201T225145Z",
+            "sourceSha256": "b0c41959ccc3090ac8ceed5a45ac0a73c523691973fc39612911f9ca94394322"
           },
           "dialogue.c99f25571e2a0fb64336": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioShared_koKR@20261201T225145Z",
+            "sourceSha256": "b0c41959ccc3090ac8ceed5a45ac0a73c523691973fc39612911f9ca94394322"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -708,6 +712,56 @@
         }
       }
     },
+    "roRO": {
+      "description": "<În timp ce cercetezi trupul paznicului păcii mort, un bilet însângerat îi cade din mâini. Dacă îl ridici și îl citești, ai putea afla cum să procedezi mai departe.>",
+      "dialogue": {
+        "c6f1547fa29c356d58d1": "Ce vești ai de la postul de pază din vest?",
+        "c99f25571e2a0fb64336": "Deci au murit cu toții. Furtunile să-i blesteme pe ticăloșii ăștia de cultiști!\n\nDeși ai reușit să-l dobori pe preot și să-i oprești pe cultiști la turn, recunosc că acum sunt de două ori mai îngrijorat de ceea ce spuneai că făceau cu pilonul. Faptul că aveau acolo un depozit atât de mare de pietre ale vântului îmi spune că aveau nevoie de o energie uriașă.\n\nMă întreb care e scopul lor final. Să profaneze pilonul, să atace satul? Cu ce scop?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Ridică și citește biletul",
+          "type": "item"
+        }
+      ],
+      "summary": "Ridică biletul găsit lângă paznicul păcii mort și citește-l pentru a afla ce trebuie să faci mai departe.",
+      "title": "O ultimă rugăminte",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c6f1547fa29c356d58d1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c99f25571e2a0fb64336": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "<Когда вы осматриваете тело миротворца, из его рук выпадает окровавленная записка. Возможно, прочитав ее, вы поймете, что делать дальше.>",
       "dialogue": {
@@ -811,6 +865,56 @@
             "sourceLocale": "enUS",
             "sourceRevision": "0.10.1",
             "sourceTextSha256": "8a8897fdc00214c2ca6f52a10dfbaee3cd2fcd3e605857c4ec42f68925a7d4d0"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "<ขณะที่เจ้าตรวจดูร่างของผู้รักษาสันติภาพที่ตายไป จดหมายเปื้อนเลือดฉบับหนึ่งก็หลุดจากมือเขา การหยิบขึ้นมาอ่านอาจให้เบาะแสว่าเจ้าควรทำอย่างไรต่อไป>",
+      "dialogue": {
+        "c6f1547fa29c356d58d1": "หน่วยเฝ้าระวังฝั่งตะวันตกมีข่าวอะไรบ้าง?",
+        "c99f25571e2a0fb64336": "ถ้าอย่างนั้นพวกเขาก็ตายกันหมดแล้ว ขอให้พายุสาปส่งไอ้พวกลัทธิชั่วนั่น!\n\nแม้เจ้าจะจัดการนักบวชและหยุดพวกลัทธิที่หอคอยได้แล้ว แต่ข้ายอมรับว่าตอนนี้ข้ายิ่งกังวลเป็นสองเท่ากับสิ่งที่เจ้าบอกว่าพวกมันทำกับเสาพลัง การที่พวกมันมีหินลมสะสมไว้มากมายมหาศาลที่นั่นบอกข้าว่าพวกมันต้องใช้พลังงานจำนวนมหาศาลเพื่อการนั้น\n\nข้าอดสงสัยไม่ได้ว่าเป้าหมายสุดท้ายคืออะไรกันแน่? ล่วงละเมิดเสาพลัง โจมตีหมู่บ้าน? เพื่ออะไรกัน?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} เก็บและอ่านจดหมาย",
+          "type": "item"
+        }
+      ],
+      "summary": "เก็บจดหมายที่พบใกล้ผู้รักษาสันติภาพที่ตายไปแล้วอ่านเพื่อหาว่าควรทำอย่างไรต่อ",
+      "title": "คำขอสุดท้าย",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c6f1547fa29c356d58d1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c99f25571e2a0fb64336": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -927,8 +1031,8 @@
     "zhCN": {
       "description": "<当你检查这名阵亡维和者的尸体时，一张带血的便笺从他手中滑落。捡起来看看，也许能为你下一步的行动提供线索。>",
       "dialogue": {
-        "c6f1547fa29c356d58d1": "西部哨所有什么消息？",
-        "c99f25571e2a0fb64336": "那么他们都死了。愿风暴诅咒那些邪教混蛋！\n\n虽然你成功除掉了祭司，阻止了塔里的邪教徒，但我得承认，你说他们对水晶塔做的事让我更加担忧了。他们在那里储藏了如此大量的风石，说明那件事需要巨大的能量。\n\n我不禁要问，他们的最终目的是什么？亵渎水晶塔，袭击村庄？到底为了什么？"
+        "c6f1547fa29c356d58d1": "西部瞭望塔那边有什么消息吗？",
+        "c99f25571e2a0fb64336": "这么说，他们都死了……愿风暴诅咒那帮该死的密教徒！\n\n你除掉了那个祭司，也阻止了塔里的密教徒。可听你说完他们对水晶塔动的手脚，我反倒更不踏实了。他们在那里囤积了那么多风石，准是在谋划什么大事，而且需要极其庞大的能量。\n\n可他们究竟想干什么？摧毁水晶塔？袭击村庄？到头来，他们到底图什么？"
       },
       "objectiveLines": [
         {
@@ -947,14 +1051,18 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.c6f1547fa29c356d58d1": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioShared_zhCN@20261130T164833Z",
+            "sourceSha256": "a57fbc6112afa0af09a56941432ef9b0c9f5a5656628fec0881dec32695723fa"
           },
           "dialogue.c99f25571e2a0fb64336": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioShared_zhCN@20261130T164833Z",
+            "sourceSha256": "a57fbc6112afa0af09a56941432ef9b0c9f5a5656628fec0881dec32695723fa"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -980,8 +1088,8 @@
     "zhTW": {
       "description": "<檢視陣亡保安官的遺體時，一張血淋淋的紙條從他手中掉了出來。閱讀紙條或許能獲得下一步該怎麼做的線索。>",
       "dialogue": {
-        "c6f1547fa29c356d58d1": "西方哨所有什麼消息？",
-        "c99f25571e2a0fb64336": "所以他們全都死了。願風暴詛咒那些邪教混蛋！\n\n雖然你成功除掉祭司，阻止了塔裡的邪教徒，但我得承認，你說他們對水晶塔做的事讓我更加擔憂。他們在那裡儲藏了如此大量的風石，表示那件事需要龐大的能量。\n\n我不禁要問，他們最終的目的是什麼？褻瀆水晶塔、攻擊村莊？究竟為了什麼？"
+        "c6f1547fa29c356d58d1": "西部守望有什麼消息嗎？",
+        "c99f25571e2a0fb64336": "所以他們都陣亡了。這些該死的教徒！\n\n雖然你成功除掉了祭司，也在高塔阻止了那些教徒，但不得不承認，我現在更加擔心你之前說他們對尖塔所做的這件事了。鑒於他們存了一大箱風石，代表他們需要大量的能量。\n\n這讓我不禁思考，他們的目標到底是什麼？是為了玷汙尖塔，還是攻擊村莊？這一切又都是為了什麼？"
       },
       "objectiveLines": [
         {
@@ -1000,14 +1108,18 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.c6f1547fa29c356d58d1": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioShared_zhTW@20261130T165519Z",
+            "sourceSha256": "e58f621f4726d22db3da1e00be804149c75ba53d9683cbf70c5aead3396a40a0"
           },
           "dialogue.c99f25571e2a0fb64336": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioShared_zhTW@20261130T165519Z",
+            "sourceSha256": "e58f621f4726d22db3da1e00be804149c75ba53d9683cbf70c5aead3396a40a0"
           },
           "objectiveLines.1": {
             "origin": "original",

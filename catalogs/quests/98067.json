@@ -860,7 +860,7 @@
       "dialogue": {
         "68645bd6ca5df352e183": "페더문 장군님은 모든 파수꾼이 엘룬께 기도할 시간을 보장하십니다. 진정한 여사냥꾼이라면 칼뿐만 아니라 여신께서 내리신 힘도 활용해 적을 물리칠 줄 알아야 하지요.\r\n\r\n제 일과를 좀 도와주시겠습니까? 도시 곳곳에 파수꾼 올빼미를 배치해 주십시오. 북쪽의 세나리온 요새 아래로 이어지는 굴부터 시작해 도시 중앙의 은행과 북동쪽 장인의 정원에 있는 여관, 도시 관문까지입니다. 경비병들이 도와줄 겁니다.\r\n\r\n텔드랏실에 심상치 않은 일이 벌어지고 있습니다. 늘 경계를 늦추지 말아야 합니다.",
         "6c1cab34215a79aef3c4": "다르나서스가 잘 보호받고 있더라도 적은 어디에나 있으니 경계를 늦춰서는 안 됩니다.",
-        "9f0f36f107ac25549295": "도와주셔서 감사합니다. 매일의 의식에서 평안을 얻지만, 잠시 생각에 잠길 시간을 갖는 것도 좋군요."
+        "9f0f36f107ac25549295": "도와주셔서 감사합니다. 매일 치르는 의식에서도 평온을 얻지만 이렇게 잠시 생각을 가다듬을 시간을 갖는 것도 좋군요."
       },
       "objectiveLines": [
         {
@@ -904,9 +904,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9f0f36f107ac25549295": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -1213,6 +1215,92 @@
         }
       }
     },
+    "roRO": {
+      "description": "Generalul Feathermoon se asigură că toate santinelele au timp să se roage lui Elune. O adevărată vânătoare își învinge dușmanii nu doar cu sabia, ci și cu darurile zeiței.\r\n\r\nMă poți ajuta cu îndatoririle mele zilnice. Plasează santinele prin oraș--începe cu tunelurile care duc sub Cenarion Hold, la nord, banca din centrul orașului, hanul din Craftsman's Terrace, la nord-est, și porțile orașului. Gărzile te pot ajuta.\r\n\r\nCeva nu e în regulă în Teldrassil--trebuie să rămânem vigilente.",
+      "dialogue": {
+        "68645bd6ca5df352e183": "Generalul Feathermoon se asigură că toate santinelele au timp să se roage lui Elune. O adevărată vânătoare își învinge dușmanii nu doar cu sabia, ci și cu darurile zeiței.\n\nMă poți ajuta cu îndatoririle mele zilnice. Plasează santinele prin oraș--începe cu tunelurile care duc sub Cenarion Hold, la nord, banca din centrul orașului, hanul din Craftsman's Terrace, la nord-est, și porțile orașului. Gărzile te pot ajuta.\n\nCeva nu e în regulă în Teldrassil--trebuie să rămânem vigilente.",
+        "6c1cab34215a79aef3c4": "Trebuie să rămânem vigilente, căci, deși Darnassus este bine apărat, dușmanii noștri sunt pretutindeni.",
+        "9f0f36f107ac25549295": "Îți mulțumesc pentru ajutor. Deși îmi găsesc liniștea în ritualurile zilnice, e plăcut să am și un răgaz pentru cugetare."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Intrarea în adâncurile Cenarion Hold",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Banca din Darnassus",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Hanul din Craftsman's Terrace",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} Poarta orașului",
+          "type": "monster"
+        }
+      ],
+      "summary": "Plasează Bufnițele santinelă la intrarea în adâncurile Cenarion Hold, la Banca din Darnassus, la Hanul din Craftsman's Terrace și la Poarta orașului pentru santinela Dalia Sunblade din Templul Lunii din Darnassus.",
+      "title": "Ochii santinelelor",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.68645bd6ca5df352e183": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.6c1cab34215a79aef3c4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9f0f36f107ac25549295": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Генерал Лунное Перо следит за тем, чтобы у всех часовых было время на молитву Элуне. Чтобы одолеть врагов, настоящая охотница использует не только свой клинок, но и дары богини.\r\n\r\nПомоги мне в моих ежедневных обязанностях и расставь часовых по городу. Начни с туннелей, ведущих под крепость Кенария на севере, а затем иди к банку в центре города, таверне на Террасе Ремесленников на северо-востоке и городским воротам. Стражники могут тебе помочь.\r\n\r\nВ Тельдрассиле не все спокойно. Мы должны оставаться начеку.",
       "dialogue": {
@@ -1391,6 +1479,92 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "443085885f64cd0f948402fec34e9d42aa336acf607e2c8d8de5409c763a01a3"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "นายพล Feathermoon ดูแลให้เซนทิเนลทุกคนมีเวลาสวดภาวนาต่อ Elune นักล่าหญิงที่แท้จริงไม่ได้ใช้เพียงคมดาบ แต่ยังใช้ของขวัญจากเทพีเพื่อเอาชนะศัตรูของเรา\r\n\r\nเจ้าช่วยข้าทำหน้าที่ประจำวันได้ จงวางนกฮูกเซนทิเนลรอบเมือง--เริ่มจากอุโมงค์ที่ทอดลงไปใต้ Cenarion Hold ทางเหนือ ธนาคารกลางเมือง โรงเตี๊ยมใน Craftsman's Terrace ทางตะวันออกเฉียงเหนือ และประตูเมือง เหล่าทหารยามช่วยเจ้าได้\r\n\r\nมีบางอย่างผิดปกติใน Teldrassil--เราต้องระวังตัวอยู่เสมอ",
+      "dialogue": {
+        "68645bd6ca5df352e183": "นายพล Feathermoon ดูแลให้เซนทิเนลทุกคนมีเวลาสวดภาวนาต่อ Elune นักล่าหญิงที่แท้จริงไม่ได้ใช้เพียงคมดาบ แต่ยังใช้ของขวัญจากเทพีเพื่อเอาชนะศัตรูของเรา\n\nเจ้าช่วยข้าทำหน้าที่ประจำวันได้ จงวางนกฮูกเซนทิเนลรอบเมือง--เริ่มจากอุโมงค์ที่ทอดลงไปใต้ Cenarion Hold ทางเหนือ ธนาคารกลางเมือง โรงเตี๊ยมใน Craftsman's Terrace ทางตะวันออกเฉียงเหนือ และประตูเมือง เหล่าทหารยามช่วยเจ้าได้\n\nมีบางอย่างผิดปกติใน Teldrassil--เราต้องระวังตัวอยู่เสมอ",
+        "6c1cab34215a79aef3c4": "เราต้องระวังตัวอยู่เสมอ แม้ Darnassus จะได้รับการคุ้มกันอย่างดี แต่ศัตรูของเรามีอยู่ทุกหนแห่ง",
+        "9f0f36f107ac25549295": "ข้าขอบใจที่เจ้าช่วยเหลือ แม้ข้าจะพบความสงบในพิธีประจำวัน แต่ก็ดีที่มีเวลาหยุดคิดทบทวนบ้าง"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ทางเข้าส่วนลึกของ Cenarion Hold",
+          "type": "monster"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} ธนาคาร Darnassus",
+          "type": "monster"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} โรงเตี๊ยม Craftsman's Terrace",
+          "type": "monster"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} ประตูเมือง",
+          "type": "monster"
+        }
+      ],
+      "summary": "วางนกฮูกเซนทิเนลที่ทางเข้าส่วนลึกของ Cenarion Hold ธนาคาร Darnassus โรงเตี๊ยม Craftsman's Terrace และประตูเมือง ให้ Sentinel Dalia Sunblade ที่ Temple of the Moon ใน Darnassus",
+      "title": "ดวงตาแห่งเซนทิเนล",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.68645bd6ca5df352e183": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.6c1cab34215a79aef3c4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9f0f36f107ac25549295": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1676,7 +1850,7 @@
       "dialogue": {
         "68645bd6ca5df352e183": "羽月將軍確保每個衛兵都有時間可以向伊露恩祈禱。能幹的女獵手不只需要手中的武器，也需要女神的贈禮才能擊潰敵人。\r\n\r\n你可以幫我完成每日工作嗎？從北邊的塞納里奧城堡下的通道開始，把哨兵放在城鎮中心、東北方的工匠區旅館，還有城鎮大門各處。守衛會協助你的。\r\n\r\n泰達希爾暗潮洶湧，而我們必須保持警惕。",
         "6c1cab34215a79aef3c4": "我們必須保持警惕，雖然達納蘇斯防守嚴密，但敵人無所不在。",
-        "9f0f36f107ac25549295": "感謝你的幫助。雖然日常儀式能讓我心境平和，但能有片刻靜思也很好。"
+        "9f0f36f107ac25549295": "多謝有你的協助。雖然我在每日的儀式中就能尋求寧靜，但能有額外的時間進行反思也蠻好的。"
       },
       "objectiveLines": [
         {
@@ -1720,9 +1894,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.9f0f36f107ac25549295": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "objectiveLines.1": {
             "origin": "original",

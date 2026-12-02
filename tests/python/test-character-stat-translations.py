@@ -9,19 +9,26 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from lupa.lua51 import LuaRuntime
+from database_harness import install_metadata, load_database, read_metadata
 
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from tools.catalogs.catalog_storage import load_catalog
 
-lua = LuaRuntime(encoding=None)
+lua = LuaRuntime(encoding=None, unpack_returned_tuples=True)
 lua.execute(b'Addon = {}; canaccessallvalues = function() return true end; GetLocale = function() return "frFR" end')
 load = lua.eval(b'function(path) assert(loadfile(path))("ForeverRosettaStone", Addon) end')
 load(b'ForeverRosettaStone/tooltips/character-stat-formats.lua')
 load(b'ForeverRosettaStone/locales/character-stat-locales.lua')
 load(b'ForeverRosettaStone/tooltips/spell-live-values.lua')
+load(b'ForeverRosettaStone/database/item-data.lua')
+load(b'ForeverRosettaStone/tooltips/english-tooltip-formats.lua')
+load(b'ForeverRosettaStone/tooltips/localized-tooltip-formats.lua')
 load(b'ForeverRosettaStone/tooltips/tooltip-descriptions.lua')
+load(b'ForeverRosettaStone/tooltips/client-labels.lua')
+install_metadata(lua, read_metadata(ROOT / 'ForeverRosettaStone/ForeverRosettaStone.toc'))
+db = load_database(lua)
 addon = lua.globals().Addon
 configuration = load_catalog(ROOT, 'quests', ids={})
 authored_locales = sorted({*configuration['rosettaLocales'], 'itIT'})
@@ -37,10 +44,16 @@ def literal_numbers(text):
 
 
 for locale in authored_locales:
-    targets = dict(addon.characterStatFormats[locale.encode()].items())
+    static = addon.characterStatFormats[locale.encode()]
+    targets = dict(static.items()) if static else {
+        key: db.GetGlobalStringByKey(db, key, locale.encode())[0] for key in english
+    }
     assert set(targets) == set(english), f'Incomplete stat targets: {locale}'
     for key, source in english.items():
         target = targets[key]
+        assert target, (locale, key, 'missing stat text')
+        if not static:
+            source = db.GetGlobalStringByKey(db, key, b'enUS')[0]
         assert formats.findall(source) == formats.findall(target), (locale, key, 'format arguments')
         assert colors.findall(source) == colors.findall(target), (locale, key, 'color markup')
         assert literal_numbers(source) == literal_numbers(target), (locale, key, 'literal values')
@@ -86,12 +99,12 @@ assert addon.TranslateCharacterStatText(addon, b'Unknown future stat', b'enUS', 
 assert addon.TranslateCharacterStatText(addon, b'4 - 7', b'enUS', None) == b'4 - 7'
 print(f'PASS: {len(translated)} captured character-stat tooltips, including five resistance schools')
 
-for locale, formats in addon.characterStatFormats.items():
+for locale in sorted(set(key.decode() for key in addon.characterStatFormats) | set(authored_locales)):
     for case in fixture['cases']:
         for row in case['lines']:
             for side in ('left', 'right'):
                 if side in row:
-                    result = addon.TranslateCharacterStatText(addon, row[side].encode(), locale, None)
+                    result = addon.TranslateCharacterStatText(addon, row[side].encode(), locale.encode(), None)
                     assert result is not None, (locale, case['label'], row[side])
 
 loading = LuaRuntime()

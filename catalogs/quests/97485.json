@@ -504,7 +504,7 @@
       "description": "안쉬의 축복이 함께하기를, 친구여.\r\n\r\n저희 타우렌은 향을 바람에 실어 보내는 오랜 전통이 있는데, 혹시 함께 기려 보실 생각은 없는지요?\r\n\r\n향을 만들려면 니다에게서 약초를, 나타에게서 삼나무를, 중간층의 마후에게서 힘줄로 꼰 실을, 상부의 나알에게서 의식용 부싯돌과 부싯깃을 사 와야 합니다. 다 모았으면 한데 섞어 향을 만든 뒤, 수렵의 봉우리 남쪽 절벽에서 바람에 흩뿌리면 됩니다.\r\n\r\n의식 장소에 가면 깔개와 향이 놓여 있을 겁니다.",
       "dialogue": {
         "128460565d5fb5b71b64": "잘해 주었네.\n\n우리의 오래된 전통을 따르기 위해 시간을 내 주어 고맙네, $r. 여행하면서 감사할 일이 많이 생기기를 바라네.\n\n언젠가 의식을 다시 치르고 싶다면 자네에게 모아 오라고 한 재료를 다시 살 수 있을 걸세.\n\n안셰의 온기와 함께 가게.",
-        "5ca1fac76c164a90eb0f": "향을 바람에 흩뿌리는 데에는 여러 이유가 있네. 대지모신께 누군가를 보살펴 달라고 빌거나, 사냥을 축복하고, 기념할 일을 축하하거나, 조상들의 지도를 구할 수도 있지.\n\n전혀 다른 이유일 수도 있고.\n\n경건한 마음으로 행하지만 반드시 의식일 필요는 없네. 보통 전통적인 절차를 따르지만 부족마다 관습은 다르지."
+        "5ca1fac76c164a90eb0f": "바람에 향을 흩뿌리는 데는 여러 의미가 있습니다. 대지모신께 누군가를 보살펴 달라고 청하거나, 사냥에 축복을 빌 수도 있고, 특별한 일을 기념하거나 조상께 길잡이가 되어 달라고 할 수도 있지요.\n\n아니면 완전히 다른 이유일 수도 있고요.\n\n경건한 마음으로 행하지만, 꼭 격식을 갖춘 의식을 치러야 하는 건 아닙니다. 보통은 몇 가지 전통적인 절차를 따르지만 부족마다 방식이 다릅니다."
       },
       "objectiveLines": [
         {
@@ -528,9 +528,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.5ca1fac76c164a90eb0f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioHorde_koKR@20261201T225145Z",
+            "sourceSha256": "61a7b51255a669f0cd6c51666db0c488b9cde8ffee3c432ab81068364c93d002"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -708,6 +710,56 @@
         }
       }
     },
+    "roRO": {
+      "description": "Binecuvântarea lui An'she fie cu tine, prietene.\r\n\r\nNoi, taureni, avem tradiția de a împrăștia tămâie în vânt și speram că ai dori să cinstești această tradiție.\r\n\r\nVa trebui să pregătești tămâia cumpărând ierburi de la Nida, cedru de la Nata, fir din tendoane de la Mahu, pe înălțimea din mijloc, și cremene și iască ceremoniale de la Naal, pe înălțimea de sus. După ce ai aceste lucruri, combină-le și împrăștie-le de pe stânca din Hunter's Rise care dă spre sud.\r\n\r\nLa locul ceremonial vei găsi un covoraș și tămâie.",
+      "dialogue": {
+        "128460565d5fb5b71b64": "Ai făcut treabă bună.\n\nÎți mulțumesc că ți-ai făcut timp să îndeplinești una dintre tradițiile noastre străvechi, $r. Sper ca în călătoriile tale să găsești multe prilejuri pentru care să dorești să mulțumești.\n\nDacă vei dori vreodată să îndeplinești ritualul din nou, ar trebui să poți cumpăra din nou componentele pe care te-am trimis să le aduni.\n\nMergi cu căldura lui An'she.",
+        "5ca1fac76c164a90eb0f": "Sunt multe prilejuri cu care cineva poate alege să împrăștie tămâie în vânt. Ai putea să o rogi pe Mama Pământ să vegheze asupra cuiva, să binecuvântezi o vânătoare, să sărbătorești un eveniment sau chiar să cauți îndrumarea strămoșilor noștri.\n\nSau ar putea fi cu totul altceva.\n\nDeși gestul este făcut cu evlavie, nu este neapărat unul ceremonial. De obicei se respectă anumiți pași tradiționali, dar multe triburi au obiceiuri diferite."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Tămâie preparată",
+          "type": "item"
+        }
+      ],
+      "summary": "Cumpără un Mănunchi de ierburi de la Nida, negustoreasa de ierburi, un Mănunchi de crenguțe de cedru de la Nata, negustoreasa de materiale pentru vrăjit, Fir din tendoane de la Mahu, negustorul de materiale pentru prelucrarea pieilor, și Cremene și iască ceremoniale de la Naal, negustorul de ingrediente pentru gătit.\n\nCombină obiectele și împrăștie tămâia de pe Hunter's Rise.",
+      "title": "Tradițiile din Thunder Bluff",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.128460565d5fb5b71b64": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.5ca1fac76c164a90eb0f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Да благословит тебя Ан'ше.\r\n\r\nУ нас, тауренов, есть традиция развеивать благовония по ветру. Я надеюсь, ты тоже захочешь почтить ее.\r\n\r\nТебе нужно будет смешать благовония, купив травы у Ниды, кедр у Наты, нить из жил у Маху на центральном холме. А Наал на верхнем холме продаст тебе огниво и кремень. Когда соберешь эти предметы, совмести их и развей на Вершине охотников, над утесом, что смотрит на юг.\r\n\r\nНа месте проведения церемонии будет коврик и благовония.",
       "dialogue": {
@@ -810,6 +862,56 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "402a778052756fc67b23f01a87b61300458a1c1f9772bb22cccfb62c2856a3b6"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ขอพรแห่ง An'she จงอยู่กับเจ้า เพื่อนเอ๋ย\r\n\r\nพวกทอเรนมีธรรมเนียมโปรยเครื่องหอมให้สายลมพัดพาไป และข้าหวังว่าเจ้าจะสนใจร่วมสืบสานธรรมเนียมนี้\r\n\r\nเจ้าจะต้องทำเครื่องหอมโดยซื้อสมุนไพรจาก Nida ไม้ซีดาร์จาก Nata ด้ายเอ็นจาก Mahu ที่เนินชั้นกลาง และหินเหล็กไฟกับเชื้อไฟสำหรับพิธีจาก Naal ที่เนินชั้นบน เมื่อได้ของเหล่านี้แล้ว จงนำมารวมกันและโปรยจากหน้าผาด้านใต้ของ Hunter's Rise\r\n\r\nเจ้าจะพบเสื่อและเครื่องหอมที่สถานประกอบพิธี",
+      "dialogue": {
+        "128460565d5fb5b71b64": "เจ้าทำได้ดีมาก\n\nข้าขอบใจที่เจ้าสละเวลามาร่วมปฏิบัติธรรมเนียมเก่าแก่ของเรา $r ข้าหวังว่าระหว่างเดินทาง เจ้าจะพบโอกาสมากมายที่ทำให้เจ้าอยากกล่าวขอบคุณ\n\nหากเจ้าต้องการประกอบพิธีอีกครั้ง เจ้าก็น่าจะซื้อส่วนประกอบที่ข้าให้เจ้าไปหามาได้อีก\n\nขอให้ความอบอุ่นแห่ง An'she คุ้มครองเจ้า",
+        "5ca1fac76c164a90eb0f": "มีหลายโอกาสที่คนเราอาจเลือกโปรยเครื่องหอมให้สายลมพัดพาไป เจ้าอาจขอให้พระแม่ธรณีเฝ้าดูแลใครสักคน อวยพรการล่า เฉลิมฉลองโอกาสพิเศษ หรือแม้แต่ขอคำชี้แนะจากบรรพชนของเรา\n\nหรืออาจเป็นเหตุผลอื่นโดยสิ้นเชิงก็ได้\n\nแม้จะทำด้วยความเคารพ แต่ก็ไม่จำเป็นต้องเป็นพิธีการเสมอไป โดยทั่วไปจะมีขั้นตอนตามธรรมเนียมในการปฏิบัติ แต่แต่ละเผ่าก็มีวิธีที่แตกต่างกัน"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "สร้างเครื่องหอมแล้ว {current}/{required}",
+          "type": "item"
+        }
+      ],
+      "summary": "ซื้อมัดสมุนไพรจาก Nida ผู้ขายสมุนไพร มัดกิ่งซีดาร์จาก Nata ผู้ขายอุปกรณ์ร่ายมนตร์ ด้ายเอ็นจาก Mahu ผู้ขายอุปกรณ์ทำเครื่องหนัง และหินเหล็กไฟกับเชื้อไฟสำหรับพิธีจาก Naal ผู้ขายอุปกรณ์ทำอาหาร\n\nนำสิ่งของมารวมกันแล้วโปรยเครื่องหอมจาก Hunter's Rise",
+      "title": "ธรรมเนียมแห่งหน้าผา",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.128460565d5fb5b71b64": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.5ca1fac76c164a90eb0f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -977,7 +1079,7 @@
       "description": "安希祝福你，朋友。\r\n\r\n我們牛頭人有將薰香灑入風中的傳統，我希望你也能入境隨俗一下。\r\n\r\n想要製作薰香，你必須向尼達購買草藥，向納塔購買雪松，向中央高地的曼胡購買肌腱線，再向上層高地的納爾購買儀祭燧石和火絨。買齊這些物品後，就將它們混在一起，然後在獵人高地向南的懸崖灑出。\r\n\r\n儀祭地點有墊子和薰香。",
       "dialogue": {
         "128460565d5fb5b71b64": "你做得很好。\n\n感謝你花時間實踐我們的一項古老傳統，$r。希望你在旅途中能遇見許多值得感恩的時刻。\n\n如果你以後想再次舉行儀式，應該可以重新購買我請你收集的材料。\n\n願安舍的溫暖與你同在。",
-        "5ca1fac76c164a90eb0f": "人們可以在許多場合將香料撒向風中。你可以請求大地母親庇護某人、祝福一場狩獵、慶祝某件事，或向祖先尋求指引。\n\n也可能是完全不同的原因。\n\n雖然這個行為充滿敬意，卻不一定是正式儀式。通常會遵循一些傳統步驟，但各部族的做法並不相同。"
+        "5ca1fac76c164a90eb0f": "有很多事情值得將薰香灑入風中。像是請大地之母照拂其他人、為狩獵祈禱、慶祝特別的一刻，或是尋求先祖的指引都可以。\n\n也有可能是為了截然不同的事情。\n\n雖然我們會虔誠之心待之，不過也不是非做不可的儀式。一般來說，揮灑薰香有一些傳統要遵守，但每個氏族都有不同的做法。"
       },
       "objectiveLines": [
         {
@@ -1001,9 +1103,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.5ca1fac76c164a90eb0f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioHorde_zhTW@20261130T165519Z",
+            "sourceSha256": "fe11ecbf255a333bce6b436dc690aac172dfdb239d850922aabb7882df950904"
           },
           "objectiveLines.1": {
             "origin": "original",

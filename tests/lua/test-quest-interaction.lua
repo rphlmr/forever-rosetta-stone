@@ -143,9 +143,13 @@ do
         Addon.GetTargetLocale = function() return locale end
         progress = Addon:GetCatalogDialogueSections(94, "progress")
         reward = Addon:GetCatalogDialogueSections(94, "reward")
-        check(progress and progress[2] and reward and reward[2]
-            and reward[2].text:find("Rafen", 1, true),
-            "both quest object dialogue stages render in " .. locale)
+        if locale == "thTH" and not ForeverRosettaStoneDB:GetQuestDialogue(94, nil, locale) then
+            check(not progress and not reward, "quest object outside the Thai pilot keeps its native dialogue")
+        else
+            check(progress and progress[2] and reward and reward[2]
+                and reward[2].text:find("Rafen", 1, true),
+                "both quest object dialogue stages render in " .. locale)
+        end
     end
     Addon.GetTargetLocale = function() return "enUS" end
     guid = "Creature-0-1-0-4-31-ABCD"

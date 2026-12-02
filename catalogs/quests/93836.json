@@ -484,6 +484,7 @@
     "koKR": {
       "description": "멀른에게 정령 군주들에 대한 이야기를 많이 들었습니다. 알아키르를 두려워해야 할 이유도 충분하다고 생각해요. 제프라스를 알아키르의 시선에서 숨겨 주던 수호물이 사라졌으니, 우린 완전히 무방비로 노출된 셈입니다. 알아키르의 영역 안에서는 맞설 가망이 없습니다.\r\n\r\n섀도송 대장로께 이 위험을 알려야 합니다. 더 중요한 건, 우리가 아제로스로 가서 이루려는 뜻도 전해야 한다는 점입니다. 우린 고향을 구할 방법을 찾아낼 겁니다. 맹세합니다.",
       "dialogue": {
+        "136b6e44e20d3b7489ce": "<당신이 아키르 사당에서 벌어진 일과 제프라스 섬을 떠나려고 하는 아에사의 계획을 전하자, 탈라니스 섀도송이 진지하게 귀를 기울입니다.>\n\n이 일은 좀 더 생각해 봐야겠습니다. 그래도 다행인 점은 로르투나를 없애고 이교도의 지도자를 제거했다는 겁니다. 아직 우리 고향은 침공당하지 않았고, 정령 신의 시간 감각으로 보면 알아키르가 우리에게 시선을 돌리기까지 몇 년... 아니, 수십 년이 걸릴 수도 있습니다.\n\n두려워할 일도 많지만, 기뻐할 일도 많습니다.",
         "c511b2fd84f2938fedca": "물른에게 정령 군주들에 관해 많은 이야기를 들었습니다. 알아키르를 두려워할 이유가 충분한 것 같습니다. 제프라스를 그의 눈에서 숨겨 주던 결계가 무너진 지금, 우리는 완전히 무방비 상태입니다. 그가 공격하기로 한다면 그의 영역인 이곳에서 우리는 당해 낼 수 없습니다.\n\n대장로 섀도송께 지금 우리가 처한 위험과, 더 중요하게는 아제로스로 향하는 임무에 대한 우리의 의도를 알려야 합니다. 고향을 구할 방법을 찾아내겠습니다. 맹세합니다."
       },
       "objectiveLines": [
@@ -501,6 +502,13 @@
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "koKR"
+          },
+          "dialogue.136b6e44e20d3b7489ce": {
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioHorde_koKR@20261201T225145Z",
+            "sourceSha256": "61a7b51255a669f0cd6c51666db0c488b9cde8ffee3c432ab81068364c93d002"
           },
           "dialogue.c511b2fd84f2938fedca": {
             "origin": "ai",
@@ -676,6 +684,56 @@
         }
       }
     },
+    "roRO": {
+      "description": "Muln mi-a spus multe despre stăpânii elementali și mă tem că avem motive întemeiate să ne temem de Al'Akir. Acum că vrăjile de protecție care ascundeau Zephras de privirea lui au căzut, suntem complet lipsiți de apărare. Dacă alege să ne atace, nu avem nicio șansă împotriva lui aici, pe propriul său tărâm.\r\n\r\nMarele Bătrân Shadowsong trebuie să afle despre pericolul în care ne aflăm și, mai ales, despre intențiile noastre în privința misiunii noastre pe Azeroth. Vom găsi o cale să ne salvăm casa. Jur.",
+      "dialogue": {
+        "136b6e44e20d3b7489ce": "<Talaanis Shadowsong ascultă cu atenție în timp ce îi povestești ce s-a petrecut deasupra Sanctuarului lui Akir și despre planul Ayessei de a părăsi Insula Zephras.>\n\nTrebuie să mai cuget la asta, dar, privind partea bună a lucrurilor, am scăpat de Lorthuna și am lăsat cultul fără conducătoarea sa. Casa noastră nu a fost încă invadată și, după măsura timpului pentru zeii elementali, ar putea trece ani... chiar decenii, până când Al'Akir va binevoi să-și îndrepte atenția asupra noastră.\n\nAvem multe motive de teamă acum, dar și multe de sărbătorit.",
+        "c511b2fd84f2938fedca": "Muln mi-a spus multe despre stăpânii elementali și mă tem că avem motive întemeiate să ne temem de Al'Akir. Acum că vrăjile de protecție care ascundeau Zephras de privirea lui au căzut, suntem complet lipsiți de apărare.. Dacă alege să ne atace, nu avem nicio șansă împotriva lui aici, pe propriul său tărâm.\n\nMarele Bătrân Shadowsong trebuie să afle despre pericolul în care ne aflăm și, mai ales, despre intențiile noastre în privința misiunii noastre pe Azeroth. Vom găsi o cale să ne salvăm casa. Jur."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Vorbește cu Talaanis Shadowsong",
+          "type": "monster"
+        }
+      ],
+      "summary": "Vorbește cu Talaanis Shadowsong în Valanaar.",
+      "title": "Soarta Zephrasului",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.136b6e44e20d3b7489ce": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c511b2fd84f2938fedca": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Мулн рассказал мне про повелителей элементалей, и я боюсь, что у нас есть все основания бояться Ал'акира. Без оберегов, которые скрывали Зефрис от его взора, мы совершенно беззащитны. И если он нападет на нас здесь, в его владениях, мы обречены.\r\n\r\nНадо сообщить верховному старейшине Песня Теней об этой угрозе и, что еще важнее, о нашем плане отправиться на Азерот. Клянусь, мы придумаем, как защитить наш дом!",
       "dialogue": {
@@ -772,6 +830,56 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "ceadb6bca9685943952f2f349d671deeedd87b44a63dcf72d46499723a4e7526"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "Muln เล่าเรื่องเจ้าแห่งธาตุให้ข้าฟังมากมาย และข้าเกรงว่าเรามีเหตุผลมากพอที่จะหวาดกลัว Al'Akir ตอนนี้เครื่องป้องกันที่ซ่อน Zephras จากสายตาของเขาสลายไปแล้ว เราจึงไร้ทางป้องกันโดยสิ้นเชิง หากเขาเลือกโจมตีเรา เราไม่มีทางสู้เขาได้ที่นี่ ในอาณาเขตของเขาเอง\r\n\r\nHigh Elder Shadowsong ต้องรู้ถึงอันตรายที่เรากำลังเผชิญ และที่สำคัญกว่านั้นคือความตั้งใจของเราต่อภารกิจไปยัง Azeroth เราจะหาหนทางช่วยบ้านของเราให้ได้ ข้าขอสาบาน",
+      "dialogue": {
+        "136b6e44e20d3b7489ce": "<Talaanis Shadowsong ตั้งใจฟังขณะที่เจ้าเล่าถึงสิ่งที่เกิดขึ้นเหนือ Shrine of Akir และแผนของ Ayessa ที่จะออกจาก Zephras Isle>\n\nข้าต้องใคร่ครวญเรื่องนี้ให้มากกว่านี้ แต่หากมองในแง่ดี เรากำจัด Lorthuna และพรากผู้นำไปจากลัทธิได้แล้ว บ้านของเรายังไม่ถูกบุกรุก และเมื่อเทียบกับช่วงเวลาของเทพแห่งธาตุ อาจต้องใช้เวลาหลายปี... หรือหลายสิบปี กว่า Al'Akir จะลดตัวลงมาสนใจเรา\n\nตอนนี้มีเรื่องให้หวาดกลัวมากมาย แต่ก็มีเรื่องให้เฉลิมฉลองมากเช่นกัน",
+        "c511b2fd84f2938fedca": "Muln เล่าเรื่องเจ้าแห่งธาตุให้ข้าฟังมากมาย และข้าเกรงว่าเรามีเหตุผลมากพอที่จะหวาดกลัว Al'Akir ตอนนี้เครื่องป้องกันที่ซ่อน Zephras จากสายตาของเขาสลายไปแล้ว เราจึงไร้ทางป้องกันโดยสิ้นเชิง หากเขาเลือกโจมตีเรา เราไม่มีทางสู้เขาได้ที่นี่ ในอาณาเขตของเขาเอง\n\nHigh Elder Shadowsong ต้องรู้ถึงอันตรายที่เรากำลังเผชิญ และที่สำคัญกว่านั้นคือความตั้งใจของเราต่อภารกิจไปยัง Azeroth เราจะหาหนทางช่วยบ้านของเราให้ได้ ข้าขอสาบาน"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "พูดคุยกับ Talaanis Shadowsong {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "พูดคุยกับ Talaanis Shadowsong ใน Valanaar",
+      "title": "ชะตากรรมของ Zephras",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.136b6e44e20d3b7489ce": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c511b2fd84f2938fedca": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -876,6 +984,7 @@
     "zhCN": {
       "description": "穆恩跟我讲了不少元素领主的事。既然隐藏泽风岛的结界已经失效，恐怕我们真的得对奥拉基尔多加防备了。我们现在完全不设防，一旦他决定动手，在他的地盘上我们根本毫无胜算。\r\n\r\n大长者影歌必须了解我们正面临的危险，更重要的是，他得知道我们前往艾泽拉斯的远征究竟意欲何为。我们会找到拯救家园的办法的。我发誓。",
       "dialogue": {
+        "136b6e44e20d3b7489ce": "<当你讲述阿基尔神殿上方发生的事，以及阿耶莎离开泽风岛的计划时，塔拉尼斯·影歌全神贯注地倾听着。>\n\n这事我得再好好斟酌斟酌，但往好处想，我们除掉了洛苏娜，让密教群龙无首。我们的家园暂时还没遭到入侵，而且对于元素神明那漫长的时间观念来说，奥拉基尔可能要过几年……甚至几十年，才会屈尊降贵把注意力转向我们。\n\n眼下我们固然危机四伏，但也同样有不少值得庆幸的事。",
         "c511b2fd84f2938fedca": "穆恩告诉了我许多关于元素领主的事，我担心我们有充分的理由畏惧奥拉基尔。如今，隐藏泽弗拉斯、不让他察觉的结界已经消失，我们完全没有防备。如果他决定攻击我们，在他自己的领域里，我们毫无胜算。\n\n影歌大长老必须知道我们面临的危险，更重要的是，知道我们前往艾泽拉斯执行任务的意图。我们会找到拯救家园的办法。我发誓。"
       },
       "objectiveLines": [
@@ -893,6 +1002,13 @@
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "zhCN"
+          },
+          "dialogue.136b6e44e20d3b7489ce": {
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioHorde_zhCN@20261130T164833Z",
+            "sourceSha256": "f37a0dfdcdf67da75dc81f2dbabcf1fbadf3e980eafe8c6bd3943bbab6c39e4c"
           },
           "dialogue.c511b2fd84f2938fedca": {
             "origin": "ai",

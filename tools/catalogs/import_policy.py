@@ -7,13 +7,18 @@ import re
 from pathlib import Path
 
 from datasources.corpus.translation_corpus import open_corpus, language_flags
+from tools.build.runtime_catalog import decode_client_escapes
 from tools.catalogs.catalog_storage import load_catalog
 from tools.catalogs.official_text import OFFICIAL_LOCALES, TEXT_FIELDS, SOURCE_PROVIDERS, source_build
 
 BOOK_FIELDS = {('books', 'name'), ('bookpages', 'description')}
 
-def normalize(text):
-    return re.sub(r'\s+', ' ', text or '').strip()
+def normalize(text, kind=None):
+    text = text or ''
+    if kind == 'globalstrings':
+        # Compare the same readable text the client shows after decoding exports.
+        text = decode_client_escapes(text)
+    return re.sub(r'\s+', ' ', text).strip()
 
 
 def text_fields(record):
@@ -156,7 +161,7 @@ class OfficialEvidence:
                     and provenance.get('englishSha256') == hashlib.sha256((row['english'] or '').encode()).hexdigest()
                     and (row['kind'] != 'bookpages' or provenance.get('sourceRecord') == int(row['entity_id'])))
                 locale = row['locale']
-                text, english = normalize(row['text']), normalize(row['english'])
+                text, english = normalize(row['text'], row['kind']), normalize(row['english'], row['kind'])
                 if (locale not in OFFICIAL_LOCALES or provenance.get('sourceLocale') != locale or
                         (provenance.get('source') not in SOURCE_PROVIDERS and not vmangos_book)
                         or not version or not text or not english
@@ -232,13 +237,13 @@ class OfficialEvidence:
             owned = entity.get('tooltipData', {}).get('set', {}).get('name')
             return bool(source and source[2] and normalize(english if english is not None else owned) == normalize(source[0]))
         identity = (kind, str(entity_id), field)
-        context = normalize(english)
+        context = normalize(english, kind)
         return self.source_contexts.get(identity, {context}) == {context} and (*identity, context) in self.proofs
 
     def has_localized_source(self, kind, entity_id, field, english, locale):
         field = field.removeprefix('tooltip.')
         field = 'setName' if field == 'set.name' else field
-        return (kind, str(entity_id), field, normalize(english), locale) in self.localized_proofs
+        return (kind, str(entity_id), field, normalize(english, kind), locale) in self.localized_proofs
 
 
 def is_captured_objective(record, line):

@@ -569,8 +569,8 @@
     "koKR": {
       "description": "마법사로 입문하지 않으셨음에도, 당신의 몸을 감싼 비전 마력의 기운이 상당히 강하군요. 분명 유능한 모험가가 될 겁니다. 설령 힘의 진언을 입에 올릴 일이 없더라도, 고대 마법과 이어진 우리의 유대는 언제나 큰 힘이 되어 줄 겁니다.\r\n\r\n오세요. 제 마법원이 어떤 곳인지, 제프라스의 비전 마법이 어떤 의미를 담고 있는지, 또 우리 종족이 어떤 곤경에 처했는지 잠시 앉아 이야기합시다.",
       "dialogue": {
-        "d450de9797982d54ec79": "고위회의 사명은 우리 백성의 생존에 필수적입니다. 우리는 원소의 은인들을 지극히 존경하지만 현실을 마주해야 합니다. 그들은 떠났고, 이제 우리는 홀로 서야 합니다.\n\n알아케스와 같은 내부의 위협과 이 차원에서의 불확실한 안전 속에서, 선조의 고향 엘드레탈라스에서 온 명가의 후손인 우리는 재능을 사용해 셴도레이가 다시 스스로 설 수 있도록 해야 합니다.",
-        "e169c7c4afb18ed23f9a": "우리 땅이 변화를 겪고 있지만, 그 속에서 좋은 일이 생길지도 모릅니다.",
+        "d450de9797982d54ec79": "고등 마법원의 사명은 종족의 생존과 직결됩니다. 우리는 정령 은인들을 더없이 존중하지만 현실도 직시해야 합니다. 정령들은 떠났고, 우리는 홀로 남았습니다.\n\n알아케스 같은 내부의 위협과 이 차원에서 언제까지 안전하게 지낼 수 있는지 알 수 없는 불안 속에서, 명가의 후예인 우리가 선조의 고향 엘드레탈라스에서 물려받은 재능으로 셴도레이가 다시 자립할 수 있게 해야 합니다. 그것이 우리의 운명입니다.",
+        "e169c7c4afb18ed23f9a": "우리 땅은 변화를 겪고 있습니다. 그래도 이 변화 속에서 좋은 일이 싹틀지도 모릅니다.",
         "ff52bb1f88df6f2e3135": "당신을 둘러싼 비전 에너지의 기운은 $c인 당신에게도 강한 편이군요.\n\n자, 앉아서 비전의 본질과 우리 고향의 어려움에 대해 이야기합시다."
       },
       "objectiveLines": [
@@ -590,14 +590,18 @@
             "sourceLocale": "koKR"
           },
           "dialogue.d450de9797982d54ec79": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.e169c7c4afb18ed23f9a": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.ff52bb1f88df6f2e3135": {
             "origin": "ai",
@@ -800,6 +804,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Aura de energie arcană care te înconjoară este puternică, deși nu ești inițiat în artele magice. Sunt convins că vei fi un aventurier capabil, iar legătura ta cu magia noastră străveche îți va fi mereu de folos, chiar dacă nu vei rosti niciodată vreun cuvânt de putere pentru a lansa o vrajă.\r\n\r\nVino, să ne așezăm și să vorbim puțin despre ordinul meu, despre natura magiei arcane de aici, de pe Zephras, și despre situația grea a poporului nostru.",
+      "dialogue": {
+        "d450de9797982d54ec79": "Misiunea Înaltului Ordin este vitală pentru supraviețuirea poporului nostru. Îi prețuim nespus pe binefăcătorii noștri elementali, dar trebuie să înfruntăm realitatea; acum au plecat, iar noi suntem pe cont propriu.\n\nÎntre amenințările din interior, precum Al'Aketh, și nesiguranța în care trăim pe acest plan, ne este dat, ca descendenți ai celor de viță aleasă din străvechiul nostru cămin Eldre'Thalas, să ne folosim darurile pentru ca shen'dorei să poată sta din nou pe propriile picioare.",
+        "e169c7c4afb18ed23f9a": "Ținutul nostru trece prin schimbări, dar s-ar putea ca ele să aducă și ceva bun.",
+        "ff52bb1f88df6f2e3135": "Aura de energie arcană care te înconjoară este puternică, chiar și pentru un $c ca tine.\n\nVino, să ne așezăm și să vorbim puțin despre natura magiei arcane și despre situația grea a ținutului nostru."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Ascultă-l pe Rathiril Sunlance",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ia loc și vorbește cu Rathiril Sunlance.",
+      "title": "Înaltul Ordin",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d450de9797982d54ec79": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e169c7c4afb18ed23f9a": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ff52bb1f88df6f2e3135": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Тебя окружает мощная аура чародейской энергии, хотя ты не проходил посвящение в маги. Не сомневаюсь, тебя ждет успех в странствиях, а связь с нашей древней магией станет для тебя великим даром, даже если за всю жизнь ты не произнесешь ни единого слова силы.\r\n\r\nДавай побеседуем о моем ордене, природе магии на Зефрисе и судьбе нашего народа.",
       "dialogue": {
@@ -913,6 +973,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "a76ca36d51da9d1733b06410285083e9eca1a894ebdf7e32ed7324fc91b18f90"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "รัศมีพลังอาร์เคนที่ล้อมรอบตัวเจ้านั้นแข็งแกร่ง แม้ว่าเจ้าจะยังไม่ได้เข้ารับการฝึกเป็นเมจก็ตาม ข้ามั่นใจมากว่าเจ้าจะเป็นนักผจญภัยที่มีความสามารถ และสายสัมพันธ์ที่เจ้ามีกับเวทมนตร์โบราณของเราจะเป็นประโยชน์ต่อเจ้าเสมอ แม้เจ้าจะไม่เคยเอ่ยคำแห่งอำนาจแม้แต่คำเดียวเพื่อร่ายคาถาก็ตาม\r\n\r\nมาเถิด มานั่งพูดคุยกันเรื่องคณะของข้า ธรรมชาติของอาร์เคนที่นี่บน Zephras และความยากลำบากของชนเผ่าของเรา",
+      "dialogue": {
+        "d450de9797982d54ec79": "ภารกิจของคณะชั้นสูงมีความสำคัญอย่างยิ่งต่อการอยู่รอดของชนเผ่าเรา เราเคารพเหล่าธาตุผู้มีพระคุณอย่างสูงสุด แต่เราต้องเผชิญความจริง พวกเขาจากไปแล้ว และเราต้องพึ่งพาตนเอง\n\nท่ามกลางภัยคุกคามจากภายในอย่าง Al'Aketh และความไม่แน่นอนด้านความปลอดภัยของเราในระนาบแห่งนี้ เป็นชะตาของเราในฐานะลูกหลาน Highborne จาก Eldre'Thalas บ้านเกิดของบรรพชน ที่จะใช้พรสวรรค์ของเราเพื่อให้ชาว shen'dorei ยืนหยัดได้ด้วยตนเองอีกครั้ง",
+        "e169c7c4afb18ed23f9a": "ดินแดนของเรากำลังเปลี่ยนแปลง แต่อาจยังมีสิ่งดี ๆ เกิดขึ้นจากเรื่องนี้ก็ได้",
+        "ff52bb1f88df6f2e3135": "รัศมีพลังอาร์เคนที่ล้อมรอบตัวเจ้านั้นแข็งแกร่ง แม้แต่สำหรับ $c อย่างเจ้าก็ตาม\n\nมาเถิด มานั่งพูดคุยกันเรื่องธรรมชาติของอาร์เคนและความยากลำบากของบ้านเกิดเรา"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ฟัง Rathiril Sunlance",
+          "type": "monster"
+        }
+      ],
+      "summary": "นั่งลงและพูดคุยกับ Rathiril Sunlance",
+      "title": "คณะชั้นสูง",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d450de9797982d54ec79": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.e169c7c4afb18ed23f9a": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ff52bb1f88df6f2e3135": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1040,7 +1156,7 @@
     "zhCN": {
       "description": "你身上散发出的奥术光环非常强烈，哪怕你还没被正式接纳为一名法师。我敢说你绝对会成为一名出色的冒险者。而且，你与我们古老魔法的这份羁绊只会对你大有裨益，哪怕你这辈子都不会开口念出半句施法咒语。\r\n\r\n来，坐下来吧。咱们聊聊我的教团、泽风岛上奥术的本质，还有咱们族人面临的困境。",
       "dialogue": {
-        "d450de9797982d54ec79": "高等议会的使命对我们人民的生存至关重要。我们无比尊敬元素恩人，但必须面对现实：他们已经离去，我们只能依靠自己。\n\n面对阿尔艾凯斯等内部威胁，以及我们在这个位面的安全所面临的不确定性，作为祖居地埃雷萨拉斯的上层精灵后裔，我们注定要运用自己的天赋，确保shen’dorei再次自立。",
+        "d450de9797982d54ec79": "高阶会的使命对咱们族人的生死存亡至关重要。我们当然对元素恩主致以最崇高的敬意，但我们也得面对现实：他们已经走了，我们只能靠自己。\n\n面对奥拉凯斯这种内部威胁，还有在这个位面朝不保夕的处境，作为来自祖居地埃雷萨拉斯的上层精灵后裔，动用咱们的天赋让申多雷再次自立自强，就是咱们的宿命。",
         "e169c7c4afb18ed23f9a": "我们的土地正在经历变化，但也许仍会有好事发生。",
         "ff52bb1f88df6f2e3135": "你周身散发的奥术能量十分惊人，哪怕在$C之中也绝不多见。\n\n来，坐吧。我们探讨一下奥术的本质，聊聊故土如今的劫难。"
       },
@@ -1061,9 +1177,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.d450de9797982d54ec79": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhCN@20261130T164833Z",
+            "sourceSha256": "5476f4406d95319a93b2e814444ac5d172d95306f543dc74267a84fce9d09bdc"
           },
           "dialogue.e169c7c4afb18ed23f9a": {
             "origin": "ai",
@@ -1101,7 +1219,7 @@
     "zhTW": {
       "description": "雖然你並未入門法師之道，但你周遭的秘法能量光環非常之強。我很確定你會是可靠的冒險者，即便你永不誦念任何法術咒語，你和古代魔法的聯繫也會是一種祝福。\r\n\r\n來吧，讓我們坐下來談談我的職業，微風島這裡的秘法性質，還有我們同胞的困境。",
       "dialogue": {
-        "d450de9797982d54ec79": "高等議會的使命對我們人民的生存至關重要。我們無比尊敬元素恩人，但必須面對現實：他們已經離去，我們只能依靠自己。\n\n面對阿爾艾凱斯等內部威脅，以及我們在這個位面所面臨的不確定安全局勢，作為祖居地埃雷薩拉斯的上層精靈後裔，我們注定要運用自己的天賦，確保shen’dorei再次自立。",
+        "d450de9797982d54ec79": "高天盟的使命對我們族人的生存至關重要。我們非常敬重庇護我們的元素，但我們也必須面對現實，他們已經不在了，我們必須自立自強。\n\n考慮到奧拉凱斯這種內部威脅，還有這界域不安定的現狀，我們身為埃德薩拉斯精靈貴族後裔的宿命，就是活用我們的天賦，確保申多雷能夠再次靠一己之力，自強不息。",
         "e169c7c4afb18ed23f9a": "我們的土地正經歷變化，但也許仍會有好事發生。",
         "ff52bb1f88df6f2e3135": "環繞著你的奧術能量十分強大，即使對你這樣的$c來說也是如此。\n\n來，讓我們坐下談談奧術的本質，以及我們家鄉的困境。"
       },
@@ -1122,9 +1240,11 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.d450de9797982d54ec79": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.e169c7c4afb18ed23f9a": {
             "origin": "ai",

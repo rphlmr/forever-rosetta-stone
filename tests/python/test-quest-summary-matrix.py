@@ -23,6 +23,7 @@ LABELS = {
     'zhCN': ('战士', '人类', '完成'), 'zhTW': ('戰士', '人類', '完成'),
     'csCZ': ('Válečník', 'Člověk', 'Dokončeno'), 'daDK': ('Kriger', 'Menneske', 'Fuldført'),
     'hrHR': ('Ratnik', 'Čovjek', 'Dovršeno'), 'plPL': ('Wojownik', 'Człowiek', 'Ukończono'),
+    'ltLT': ('Karys', 'Žmogus', 'Atlikta'), 'thTH': ('นักรบ', 'มนุษย์', 'สำเร็จ'),
     'svSE': ('Krigare', 'Människa', 'Slutfört'), 'trTR': ('Savaşçı', 'İnsan', 'Tamamlandı'),
     'ukUA': ('Воїн', 'Людина', 'Виконано'),
 }
@@ -81,8 +82,8 @@ def main():
         nativeLocale, targetLocale, currentID, objective = "enUS", "enUS", 0, {}
         function GetLocale() return nativeLocale end
         function UnitName() return "TestName" end
-        function UnitClass() return "NativeClass", "WARRIOR" end
-        function UnitRace() return "NativeRace", "Human" end
+        function UnitClass() return "NativeClass", "WARRIOR", 1 end
+        function UnitRace() return "NativeRace", "Human", 1 end
         function UnitSex() return 2 end
         liveObjectives = {}
         for index = 1, maxObjectiveIndex do liveObjectives[index] = { numRequired = 6 + index } end

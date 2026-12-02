@@ -566,7 +566,7 @@
       "description": "명심하세요. 고등 마법원 구성원들이 마을 북쪽 입석 근처에서 목격되었습니다. 우리는 성지에 간섭하지 말라고 몇 번이고 경고했지만, 고등 마법원은 점점 더 대담하게 우리를 몰아붙이고 있습니다. 입석으로 가서 그 마법사들을 흩어 놓아 결의를 증명해 주세요.\r\n\r\n피를 보는 일은 되도록 피하고 싶지만, 몰아내기 위해 해야 할 일이 있다면 하세요. 끝나면 돌아오세요.",
       "dialogue": {
         "17f2d503a66a1c224a07": "조심하게. 마을 북쪽 선돌 근처에서 고위회 회원들이 목격되었네. 성지에 손대지 말라고 거듭 경고했지만, 놈들은 점점 더 대담하게 우리를 압박하고 있지. 선돌로 가서 그들을 흩어 놓아 자네의 결의를 보여 주게.\n\n노골적인 유혈 사태를 용인하고 싶지는 않지만, 그들을 몰아내기 위해 필요한 일을 하게. 끝나면 돌아오게.",
-        "8dcae8a2e93aa57271d9": "우리 셴도레이 형제자매와 직접 충돌하면 종족 전체가 약해질 뿐이지만, 더 큰 비극을 막기 위해 때로는 단호하게 행동해야 합니다.\n\n고위회의 마법사들은 마법을 함부로 건드린 결과를 전혀 신경 쓰지 않습니다. 우리 섬을 지탱하는 힘은 연약하고 취약해서, 생각 없는 행동 한 번으로도 고향이 파괴될 수 있습니다.",
+        "8dcae8a2e93aa57271d9": "셴도레이 형제자매들과 직접 충돌하면 우리 종족만 약해질 뿐입니다. 하지만 더 큰 비극을 막으려면 때로는 단호하게 움직여야 합니다.\n\n고등 마법원의 마법사들은 자신들의 마법이 어떤 결과를 낳을지 전혀 생각하지 않습니다. 우리 섬을 묶어 두는 힘은 연약하고 위태롭습니다. 무심한 행동 하나만으로도 고향이 무너질 수 있습니다.",
         "d78715c225284589b795": "해야 할 일을 하세요, $c."
       },
       "objectiveLines": [
@@ -591,9 +591,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.8dcae8a2e93aa57271d9": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioHorde_koKR@20261201T225145Z",
+            "sourceSha256": "61a7b51255a669f0cd6c51666db0c488b9cde8ffee3c432ab81068364c93d002"
           },
           "dialogue.d78715c225284589b795": {
             "origin": "ai",
@@ -793,6 +795,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Fii cu băgare de seamă, membri ai Înaltului Ordin au fost văzuți în apropierea pietrelor în picioare de la nord de sat. I-am avertizat în repetate rânduri să nu se amestece în treburile locurilor noastre sacre, dar îndrăznesc tot mai mult să ne provoace. Dovedește-ne hotărârea ta mergând la pietrele în picioare și împrăștiindu-i.\r\n\r\nNu-mi place să încuviințez vărsarea de sânge, dar fă ce trebuie ca să-i alungi. Întoarce-te la mine când ai terminat.",
+      "dialogue": {
+        "17f2d503a66a1c224a07": "Fii cu băgare de seamă, membri ai Înaltului Ordin au fost văzuți în apropierea pietrelor în picioare de la nord de sat. I-am avertizat în repetate rânduri să nu se amestece în treburile locurilor noastre sacre, dar îndrăznesc tot mai mult să ne provoace. Dovedește-ne hotărârea ta mergând la pietrele în picioare și împrăștiindu-i.\n\nNu-mi place să încuviințez vărsarea de sânge, dar fă ce trebuie ca să-i alungi. Întoarce-te la mine când ai terminat.",
+        "8dcae8a2e93aa57271d9": "Conflictul direct cu frații și surorile noastre shen'dorei nu face decât să ne slăbească poporul, dar uneori trebuie să acționăm hotărât pentru a preveni o tragedie și mai mare.\n\nMagilor Înaltului Ordin nu le pasă deloc de urmările intervențiilor lor magice. Forțele care țin insula noastră laolaltă sunt fragile și vulnerabile, iar o singură faptă nechibzuită ar putea fi de ajuns pentru a ne distruge căminul.",
+        "d78715c225284589b795": "Fă ce trebuie făcut, $c."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ucenici ai Înaltului Ordin învinși",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ucide 6 ucenici ai Înaltului Ordin în Ținuturile Înalte Shen'dar.",
+      "title": "Magi băgăcioși",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.17f2d503a66a1c224a07": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.8dcae8a2e93aa57271d9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d78715c225284589b795": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Хочу тебя предупредить: у каменных монолитов на севере деревни были замечены представители Высшего ордена. Мы не раз говорили им держаться подальше от наших священных мест, но их дерзость не знает границ. Докажи свою решимость: отправляйся к монолитам и разгони незваных гостей.\r\n\r\nОчень не хотелось бы доводить до кровопролития, но если придется, сделай, что должно. После этого возвращайся ко мне.",
       "dialogue": {
@@ -906,6 +964,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "88055f222294f81e3af0f787789d9d4198f60954eea9754fd11dee63191b44f3"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ระวังตัวไว้ มีผู้พบเห็นสมาชิกของ High Order อยู่แถวเสาหินทางเหนือของหมู่บ้าน เราเตือนพวกเขาครั้งแล้วครั้งเล่าว่าอย่ามายุ่งกับสถานที่ศักดิ์สิทธิ์ของเรา แต่พวกเขากลับยิ่งกล้ากดดันเรามากขึ้น จงพิสูจน์ความมุ่งมั่นของเจ้าโดยไปยังเสาหินและขับไล่พวกเขาให้กระจัดกระจาย\r\n\r\nข้าไม่อยากยอมรับการนองเลือดโดยตรง แต่จงทำสิ่งที่จำเป็นเพื่อขับไล่พวกเขา แล้วกลับมาหาข้าเมื่อเสร็จแล้ว",
+      "dialogue": {
+        "17f2d503a66a1c224a07": "ระวังตัวไว้ มีผู้พบเห็นสมาชิกของ High Order อยู่แถวเสาหินทางเหนือของหมู่บ้าน เราเตือนพวกเขาครั้งแล้วครั้งเล่าว่าอย่ามายุ่งกับสถานที่ศักดิ์สิทธิ์ของเรา แต่พวกเขากลับยิ่งกล้ากดดันเรามากขึ้น จงพิสูจน์ความมุ่งมั่นของเจ้าโดยไปยังเสาหินและขับไล่พวกเขาให้กระจัดกระจาย\n\nข้าไม่อยากยอมรับการนองเลือดโดยตรง แต่จงทำสิ่งที่จำเป็นเพื่อขับไล่พวกเขา แล้วกลับมาหาข้าเมื่อเสร็จแล้ว",
+        "8dcae8a2e93aa57271d9": "การขัดแย้งโดยตรงกับพี่น้อง shen'dorei ของเรามีแต่จะทำให้เผ่าพันธุ์เราอ่อนแอลง แต่บางครั้งก็ต้องลงมืออย่างเด็ดขาดเพื่อป้องกันโศกนาฏกรรมที่ใหญ่หลวงกว่า\n\nจอมเวทแห่ง High Order ไม่สนใจผลที่จะตามมาจากการใช้เวทมนตร์แทรกแซงของพวกเขาเลย พลังที่ยึดเหนี่ยวเกาะของเรานั้นเปราะบางและเสี่ยงต่ออันตราย การกระทำที่ขาดความยั้งคิดเพียงครั้งเดียวอาจทำลายบ้านของเราได้",
+        "d78715c225284589b795": "จงทำสิ่งที่จำเป็น $c"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "กำจัด High Order Apprentice แล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "สังหาร High Order Apprentice 6 คนใน Shen'dar Highlands",
+      "title": "เหล่าจอมเวทจอมวุ่นวาย",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.17f2d503a66a1c224a07": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.8dcae8a2e93aa57271d9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.d78715c225284589b795": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1035,7 +1149,7 @@
       "description": "你要当心，有人看到高阶会的人在村子北边的立石附近出没。我们一再警告他们不要染指我们的圣地，可他们却越来越明目张胆、步步紧逼。去立石那边驱散他们，向我们证明你的决心。\r\n\r\n我其实极不情愿看到公然的流血冲突，但只要能把他们赶走，就放手去做吧。办妥之后回来找我。",
       "dialogue": {
         "17f2d503a66a1c224a07": "小心，高等议会的成员曾出现在村庄北面的立石附近。我们一次又一次警告他们不要干涉我们的圣地，但他们越来越肆无忌惮。去立石那里驱散他们，向我们证明你的决心。\n\n我不愿纵容公开的流血冲突，但你可以采取必要的手段将他们赶走。完成后回来见我。",
-        "8dcae8a2e93aa57271d9": "与我们的shen’dorei兄弟姐妹直接冲突只会削弱整个族群，但有时必须采取果断行动，防止更大的悲剧。\n\n高等议会的法师完全不在乎他们肆意摆弄魔法的后果。维系我们岛屿的力量十分脆弱，或许只需一次欠考虑的行动就会毁掉我们的家园。",
+        "8dcae8a2e93aa57271d9": "跟申多雷同胞起正面冲突，只会削弱我们整个族群的力量。但为了避免酿成大祸，有时候我们不得不果断出手。\n\n高阶会那帮法师根本不在乎他们瞎搞魔法会有什么后果。维系这座岛屿的力量已经够脆弱了，他们随便一个鲁莽的举动都可能毁了我们的家园。",
         "d78715c225284589b795": "做该做的事，$c。"
       },
       "objectiveLines": [
@@ -1060,9 +1174,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.8dcae8a2e93aa57271d9": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioHorde_zhCN@20261130T164833Z",
+            "sourceSha256": "f37a0dfdcdf67da75dc81f2dbabcf1fbadf3e980eafe8c6bd3943bbab6c39e4c"
           },
           "dialogue.d78715c225284589b795": {
             "origin": "ai",

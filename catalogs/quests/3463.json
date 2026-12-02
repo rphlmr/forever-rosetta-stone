@@ -1211,6 +1211,92 @@
         }
       }
     },
+    "roRO": {
+      "description": "Ascultă cu atenție, {name}. Deși cele patru turnuri nu pot fi distruse niciodată, poți folosi torța răzbunării pentru a le da foc pentru foarte mult timp: un foc pe care niciun element și nicio forță nu-l pot stinge.\n\nCât timp ard, nicio unitate de pază sau de santinele nu poate sta în posturile de observație, iar astfel prima lor linie de apărare este anihilată.\n\nTrebuie să intri în fiecare turn și să folosești Torța Răzbunării în interiorul fortificațiilor. Ferește-te de unitățile de santinele de elită ale Fierului Negru, {name}.",
+      "dialogue": {
+        "9435b88b5ad99dca2280": "Ascultă cu atenție, $N. Deși cele patru turnuri nu pot fi distruse niciodată, poți folosi torța răzbunării pentru a le da foc pentru foarte mult timp: un foc pe care niciun element și nicio forță nu-l pot stinge.$B$BCât timp ard, nicio unitate de pază sau de santinele nu poate sta în posturile de observație, iar astfel prima lor linie de apărare este anihilată.$B$BTrebuie să intri în fiecare turn și să folosești Torța Răzbunării în interiorul fortificațiilor. Ferește-te de unitățile de santinele de elită ale Fierului Negru, $N.",
+        "9de2473c6b4427111c32": "E măreț! Nu-i așa că e măreț, stăpâne? ",
+        "c5cd4a1cce1fcd2084da": "Te-ai rătăcit, $N?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Turnul de Vest incendiat",
+          "type": "object"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Turnul de Sud incendiat",
+          "type": "object"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} Turnul de Est incendiat",
+          "type": "object"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} Turnul de Nord incendiat",
+          "type": "object"
+        }
+      ],
+      "summary": "Dă foc Turnurilor de Santinelă de Nord, Sud, Est și Vest folosind Torța Răzbunării în interiorul fiecărei clădiri. \n",
+      "title": "Dați-le foc!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9435b88b5ad99dca2280": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9de2473c6b4427111c32": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c5cd4a1cce1fcd2084da": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Слушай меня внимательно, {name}. Четыре башни нельзя разрушить, но если поджечь их с помощью факела воздаяния, пламя не угаснет очень долго – и это пламя нельзя будет унять никакими силами. \n\nПока башни горят, ни один страж или караульный не сможет подняться на них – а значит, первая линия обороны противника фактически будет прорвана. \n\nТы должен пробраться в башни и поджечь их с помощью факела воздаяния. И берегись патрульных клана Черного Железа, {name}!",
       "dialogue": {
@@ -1389,6 +1475,92 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "345ed53062912775e238229a5f3b7f34bb4efe892ad90961c062e70ef24859b7"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "จงฟังให้ดี {name} แม้หอคอยทั้งสี่จะไม่มีวันถูกทำลายได้ แต่เจ้าสามารถใช้คบเพลิงแห่งการลงทัณฑ์จุดไฟเผาพวกมันให้ลุกโชนเป็นเวลานานยิ่งได้ เปลวไฟนี้ไม่มีธาตุหรือพลังใดดับได้\n\nตราบใดที่ไฟยังลุกโชน ยามหรือหน่วยทหารเฝ้าการณ์ก็จะไม่สามารถประจำอยู่ที่ป้อมยามได้ แนวป้องกันด่านแรกของพวกมันจึงจะเป็นอันใช้การไม่ได้\n\nเจ้าต้องเข้าไปในหอคอยแต่ละแห่งและใช้คบเพลิงแห่งการลงทัณฑ์ภายในป้อมปราการของพวกมัน ระวังหน่วยทหารเฝ้าการณ์ชั้นยอดของพวก Dark Iron ด้วย {name}",
+      "dialogue": {
+        "9435b88b5ad99dca2280": "จงฟังให้ดี $N แม้หอคอยทั้งสี่จะไม่มีวันถูกทำลายได้ แต่เจ้าสามารถใช้คบเพลิงแห่งการลงทัณฑ์จุดไฟเผาพวกมันให้ลุกโชนเป็นเวลานานยิ่งได้ เปลวไฟนี้ไม่มีธาตุหรือพลังใดดับได้$B$Bตราบใดที่ไฟยังลุกโชน ยามหรือหน่วยทหารเฝ้าการณ์ก็จะไม่สามารถประจำอยู่ที่ป้อมยามได้ แนวป้องกันด่านแรกของพวกมันจึงจะเป็นอันใช้การไม่ได้$B$Bเจ้าต้องเข้าไปในหอคอยแต่ละแห่งและใช้คบเพลิงแห่งการลงทัณฑ์ภายในป้อมปราการของพวกมัน ระวังหน่วยทหารเฝ้าการณ์ชั้นยอดของพวก Dark Iron ด้วย $N",
+        "9de2473c6b4427111c32": "ช่างงดงามจริงๆ! งดงามใช่ไหมขอรับ นายท่าน? ",
+        "c5cd4a1cce1fcd2084da": "เจ้าหลงทางหรือ $N?"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} จุดไฟเผาหอคอยตะวันตกแล้ว",
+          "type": "object"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} จุดไฟเผาหอคอยใต้แล้ว",
+          "type": "object"
+        },
+        {
+          "index": 3,
+          "text": "{current}/{required} จุดไฟเผาหอคอยตะวันออกแล้ว",
+          "type": "object"
+        },
+        {
+          "index": 4,
+          "text": "{current}/{required} จุดไฟเผาหอคอยเหนือแล้ว",
+          "type": "object"
+        }
+      ],
+      "summary": "ใช้คบเพลิงแห่งการลงทัณฑ์ภายในหอคอยเฝ้าการณ์แต่ละแห่งเพื่อจุดไฟเผาหอคอยเหนือ ใต้ ตะวันออก และตะวันตก \n",
+      "title": "จุดไฟเผาพวกมัน!",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9435b88b5ad99dca2280": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.9de2473c6b4427111c32": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.c5cd4a1cce1fcd2084da": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.4": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

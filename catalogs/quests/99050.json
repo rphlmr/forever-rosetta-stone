@@ -689,8 +689,8 @@
     "koKR": {
       "description": "에랄리야가 이곳으로 돌아와서 제대로 치료를 받을 때까지 병을 멈추려면 재료가 필요한데, 그걸 모으는 데 당신의 도움이 필요해요.\r\n\r\n다행히도, 우리 삶의 터전은 아직 풍요롭고, 우리가 곤경에 처할 때는 베풀어 준답니다.\r\n\r\n핵심적인 재료는 이슬 맺힌 덩굴손 잎이에요. 여기서 정남향에 있는 알아메스 호수 주위나, 북서쪽에 있는 생명의 호수와 강에서 구할 수 있을 거예요.\r\n\r\n추가로, 빈 약병과 샘물도 필요해요. 둘 다 마을 상점에서 사거나, 거래로 얻을 수 있어요.",
       "dialogue": {
-        "82c49e2e54977db498db": "도와주셔서 고맙습니다. 약병과 물을 구하는 데 쓴 비용에 보태도록 이것을 받아 주세요.\n\n이제 연고를 만들겠습니다. 잠시만 기다려 주세요.",
-        "ad1ca169d8b721b64605": "재료는 가져오셨나요? 에랄야에게 시간이 얼마 남지 않은 것 같아요.",
+        "82c49e2e54977db498db": "고마워요. 약병과 물값으로 이걸 드릴게요.\n\n자, 이제 연고를 만들어야 해요. 얼마 안 걸릴 거예요.",
+        "ad1ca169d8b721b64605": "재료는 가져오셨나요? 안타깝지만 에랄리야에겐 시간이 별로 없어요.",
         "b0ed2f2f9d935d0de882": "에랄리야가 이곳으로 돌아와서 제대로 치료를 받을 때까지 병을 멈추려면 재료가 필요한데, 그걸 모으는 데 당신의 도움이 필요해요.\r\n\r\n다행히도, 우리 삶의 터전은 아직 풍요롭고, 우리가 곤경에 처할 때는 베풀어 준답니다.\r\n\r\n핵심적인 재료는 이슬 맺힌 덩굴손 잎이에요. 여기서 정남향에 있는 알아메스 호수 주위나, 북서쪽에 있는 생명의 호수와 강에서 구할 수 있을 거예요.\r\n\r\n추가로, 빈 약병과 샘물도 필요해요. 둘 다 마을 상점에서 사거나, 거래로 얻을 수 있어요."
       },
       "objectiveLines": [
@@ -715,14 +715,18 @@
             "sourceLocale": "koKR"
           },
           "dialogue.82c49e2e54977db498db": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.ad1ca169d8b721b64605": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "dialogue.b0ed2f2f9d935d0de882": {
             "origin": "original",
@@ -962,6 +966,72 @@
         }
       }
     },
+    "roRO": {
+      "description": "Voi avea nevoie de ajutorul tău ca să fac rost de ingredientele necesare pentru a ține suferința în loc destul cât Eralya să poată ajunge înapoi aici pentru îngrijiri.\r\n\r\nDin fericire, casa noastră vie este încă darnică și ne va oferi cele de trebuință la nevoie.\r\n\r\nIngredientul principal este frunza de biciuitoare înrourată. O vei găsi în jurul lacului Al'Ameth, chiar la sud de aici, sau în jurul lacului Wellspring și al râului său, la nord-vest.\r\n\r\nÎn plus, voi avea nevoie de o fiolă goală și de niște apă de izvor. Pe amândouă le poți cumpăra sau obține prin schimb aici, în oraș.",
+      "dialogue": {
+        "82c49e2e54977db498db": "Îți mulțumesc pentru ajutor. Te rog, primește asta pentru a acoperi costul fiolei și al apei.\n\nAcum, să facem alifia. N-ar trebui să dureze decât o clipă.",
+        "ad1ca169d8b721b64605": "Ai ingredientele? Mă tem că Eralya nu mai are mult timp.",
+        "b0ed2f2f9d935d0de882": "Voi avea nevoie de ajutorul tău ca să fac rost de ingredientele necesare pentru a ține suferința în loc destul cât Eralya să poată ajunge înapoi aici pentru îngrijiri.\n\nDin fericire, casa noastră vie este încă darnică și ne va oferi cele de trebuință la nevoie.\n\nIngredientul principal este frunza de biciuitoare înrourată. O vei găsi în jurul lacului Al'Ameth, chiar la sud de aici, sau în jurul lacului Wellspring și al râului său, la nord-vest.\n\nÎn plus, voi avea nevoie de o fiolă goală și de niște apă de izvor. Pe amândouă le poți cumpăra sau obține prin schimb aici, în oraș."
+      },
+      "objectiveLines": [
+        {
+          "index": 2,
+          "text": "Fiolă goală: {current}/{required}",
+          "type": "item"
+        },
+        {
+          "index": 3,
+          "text": "Apă răcoritoare de izvor: {current}/{required}",
+          "type": "item"
+        }
+      ],
+      "summary": "Adună 6 frunze de biciuitoare înrourată, o fiolă goală și o apă răcoritoare de izvor pentru Byancie din Dolanaar.",
+      "title": "Arborele cel Mare ne poartă de grijă",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.82c49e2e54977db498db": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ad1ca169d8b721b64605": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b0ed2f2f9d935d0de882": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Мне нужны кое-какие ингредиенты, чтобы на время ослабить недуг Эралии – тогда она сможет добраться сюда для дальнейшего лечения.\r\n\r\nК счастью, наш живой дом до сих пор щедро нас одаривает. Поможет и сейчас.\r\n\r\nКлючевой ингредиент, который мне нужен, это росистые ветви плеточников. Их можно найти у озера Аль'Амет на юге отсюда или у Родникового озера и его притока на северо-западе.\r\n\r\nЕще мне понадобится пустая колба и немного ключевой воды. Все это можно купить в городе или у кого-нибудь выменять.",
       "dialogue": {
@@ -1099,6 +1169,72 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "1df8806784317ae6ad73eb4d3bd923f031d72f0c411ee0d6ed4d298b11f32f02"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ข้าต้องการให้เจ้าช่วยหาส่วนผสมที่จำเป็นเพื่อยับยั้งอาการไว้ให้นานพอที่ Eralya จะกลับมารับการรักษาต่อที่นี่ได้\r\n\r\nโชคดีที่บ้านอันมีชีวิตของเรายังคงอุดมสมบูรณ์และจะมอบสิ่งที่เราต้องการในยามคับขัน\r\n\r\nส่วนผสมหลักคือใบ Dewy Lasher เจ้าจะพบมันได้รอบ Lake Al'Ameth ทางใต้ของที่นี่ หรือที่ Wellspring Lake และแม่น้ำซึ่งไหลจากทะเลสาบนั้นทางตะวันตกเฉียงเหนือ\r\n\r\nนอกจากนี้ ข้ายังต้องการขวดเปล่าและน้ำพุ ทั้งสองอย่างซื้อหรือแลกมาได้ที่นี่ในเมือง",
+      "dialogue": {
+        "82c49e2e54977db498db": "ขอบคุณที่ช่วยเหลือ โปรดรับสิ่งนี้ไว้เป็นค่าขวดและน้ำ\n\nทีนี้ก็มาทำยาทากัน คงใช้เวลาเพียงครู่เดียว",
+        "ad1ca169d8b721b64605": "เจ้าได้ส่วนผสมมาหรือยัง? ข้าเกรงว่า Eralya อาจเหลือเวลาไม่มากแล้ว",
+        "b0ed2f2f9d935d0de882": "ข้าต้องการให้เจ้าช่วยหาส่วนผสมที่จำเป็นเพื่อยับยั้งอาการไว้ให้นานพอที่ Eralya จะกลับมารับการรักษาต่อที่นี่ได้\n\nโชคดีที่บ้านอันมีชีวิตของเรายังคงอุดมสมบูรณ์และจะมอบสิ่งที่เราต้องการในยามคับขัน\n\nส่วนผสมหลักคือใบ Dewy Lasher เจ้าจะพบมันได้รอบ Lake Al'Ameth ทางใต้ของที่นี่ หรือที่ Wellspring Lake และแม่น้ำซึ่งไหลจากทะเลสาบนั้นทางตะวันตกเฉียงเหนือ\n\nนอกจากนี้ ข้ายังต้องการขวดเปล่าและน้ำพุ ทั้งสองอย่างซื้อหรือแลกมาได้ที่นี่ในเมือง"
+      },
+      "objectiveLines": [
+        {
+          "index": 2,
+          "text": "ขวดเปล่า: {current}/{required}",
+          "type": "item"
+        },
+        {
+          "index": 3,
+          "text": "น้ำพุสดชื่น: {current}/{required}",
+          "type": "item"
+        }
+      ],
+      "summary": "รวบรวมใบ Dewy Lasher 6 ใบ ขวดเปล่าหนึ่งขวด และน้ำพุสดชื่นหนึ่งขวดให้ Byancie ใน Dolanaar",
+      "title": "ต้นไม้ใหญ่เกื้อหนุน",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.82c49e2e54977db498db": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.ad1ca169d8b721b64605": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.b0ed2f2f9d935d0de882": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1323,8 +1459,8 @@
     "zhTW": {
       "description": "我需要你幫忙採集所需的材料，來緩和這種折磨，讓伊拉亞有足夠的時間回到這裡接受進一步治療。\r\n\r\n值得慶幸的是，我們棲身的家園依然豐饒，可以在我們危難之際伸出援手。\r\n\r\n核心材料是帶露水的鞭笞者複葉。你可以在正南方的奧拉密斯湖周圍，或是在湧泉湖及其西北方的河流沿岸找到它們。\r\n\r\n此外，我還需要一個空瓶和一些泉水。這兩樣東西都可以在鎮上買到，或是透過交易取得。",
       "dialogue": {
-        "82c49e2e54977db498db": "謝謝你的幫忙。請收下這個，貼補瓶子和水的費用。\n\n現在來製作藥膏，應該只要一會兒。",
-        "ad1ca169d8b721b64605": "你拿到材料了嗎？恐怕艾拉莉亞的時間不多了。",
+        "82c49e2e54977db498db": "謝謝你幫忙。請收下這個作為瓶子和泉水的補償。\n\n好了，該來做藥膏了。應該不會花太多時間。",
+        "ad1ca169d8b721b64605": "你拿到材料了嗎？我擔心伊拉亞撐不了多久。",
         "b0ed2f2f9d935d0de882": "我需要你幫忙採集所需的材料，來緩和這種折磨，讓伊拉亞有足夠的時間回到這裡接受進一步治療。\r\n\r\n值得慶幸的是，我們棲身的家園依然豐饒，可以在我們危難之際伸出援手。\r\n\r\n核心材料是帶露水的鞭笞者複葉。你可以在正南方的奧拉密斯湖周圍，或是在湧泉湖及其西北方的河流沿岸找到它們。\r\n\r\n此外，我還需要一個空瓶和一些泉水。這兩樣東西都可以在鎮上買到，或是透過交易取得。"
       },
       "objectiveLines": [
@@ -1349,14 +1485,18 @@
             "sourceLocale": "zhTW"
           },
           "dialogue.82c49e2e54977db498db": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.ad1ca169d8b721b64605": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "dialogue.b0ed2f2f9d935d0de882": {
             "origin": "original",

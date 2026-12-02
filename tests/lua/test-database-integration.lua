@@ -27,6 +27,18 @@ equal(Addon:FormatQuestText("Hello <name>! $N $B<class>"), "Hello Rosetta! Roset
     "player placeholders render without editing the stored source")
 C_QuestLog.GetQuestObjectives = originalObjectives
 
+do
+    local originalClass, originalRace, originalSex = UnitClass, UnitRace, UnitSex
+    UnitClass = function() return "Prêtresse", "PRIEST", 5 end
+    UnitRace = function() return "Humaine", "Human", 1 end
+    UnitSex = function() return 3 end
+    equal(Addon:FormatQuestText("$C $R <class> {race}", nil, "thTH"), "นักบวช มนุษย์ นักบวช มนุษย์",
+        "Thai player placeholders use the shipped class and female race records")
+    UnitRace = function() return "Unknown", "Unknown", 99999999 end
+    equal(Addon:FormatQuestText("$R", nil, "thTH"), nil, "missing player records retain the native fallback")
+    UnitClass, UnitRace, UnitSex = originalClass, originalRace, originalSex
+end
+
 local wolfMeat = { type = "item", text = "Viande de loup coriace : 8/8", numFulfilled = 8, numRequired = 8 }
 C_QuestLog.GetQuestObjectives = function(id)
     if id == 179 then return { wolfMeat } end

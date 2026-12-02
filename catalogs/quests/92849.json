@@ -433,7 +433,7 @@
     "koKR": {
       "description": "<방금 찾은 단서로 미루어 봤을 때, 필리온은 이곳에서 변을 당한 모양입니다. 아직 근처 어딘가에 있고 도움을 기다리고 있을지도 모릅니다. 지금 있는 곳 바로 북쪽으로 동굴 하나가 보입니다. 그곳에서 필리온을 계속 찾아봐야 합니다.>",
       "dialogue": {
-        "02c613acd9724cb37f5f": "고... 고맙습니다, 낯선 분. 전망대 선돌에서 임무를 마치고 돌아오다가 바람조형자들의 기습을 받았습니다. 그들은 저를 동굴 입구로 몰아넣고 피를 흘리며 의식도 희미한 채로 버려뒀죠. 정신을 잃기 전 마지막으로 기억나는 건 거대한 날개 달린 짐승이 동굴에서 나와 저를 낚아챈 모습입니다.\n\n당신이 오지 않았다면 저 짐승과 새끼들의 저녁거리가 됐을 겁니다."
+        "02c613acd9724cb37f5f": "가... 감사합니다, 이방인이여. 전망대 입석에서 임무를 마치고 돌아오다가 갑자기 바람구체자들의 습격을 받았습니다. 저를 동굴 입구로 끌고 가서는 피를 흘리며 겨우 의식만 붙어 있는 채로 버려뒀습니다. 정신을 잃기 직전, 거대한 날개 달린 야수가 동굴에서 나와 저를 낚아채던 것이 마지막 기억입니다.\n\n구해주지 않으셨다면 전 꼼짝없이 그 야수와 새끼들의 저녁밥이 되었을 겁니다."
       },
       "objectiveLines": [
         {
@@ -452,9 +452,11 @@
             "sourceLocale": "koKR"
           },
           "dialogue.02c613acd9724cb37f5f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -615,6 +617,50 @@
         }
       }
     },
+    "roRO": {
+      "description": "<Judecând după ce tocmai ai găsit, e foarte probabil ca Fillion să fi pățit ceva aici. S-ar putea să fie încă prin apropiere și să aibă nevoie de ajutor. Observi o peșteră chiar la nord de locul în care te afli. Ar trebui să-l cauți în continuare acolo.>",
+      "dialogue": {
+        "02c613acd9724cb37f5f": "Î... îți mulțumesc, străine. Mă întorceam dintr-o misiune la Pietrele în picioare de la Belvedere când am fost prins pe neașteptate într-o ambuscadă și atacat de Modelatorii vântului. M-au împins până la gura peșterii și m-au lăsat acolo, abia conștient și sângerând. Ultimul lucru pe care mi-l amintesc înainte să-mi pierd cunoștința este o fiară înaripată uriașă care a ieșit din peșteră și m-a înșfăcat.\n\nCred că pot spune cu siguranță că, dacă nu apăreai tu, aș fi fost cina fiarei și a puilor ei."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Găsește-l pe Fillion Flamebreeze",
+          "type": "monster"
+        }
+      ],
+      "summary": "Continuă să-l cauți pe Fillion Flamebreeze.",
+      "title": "Învățatul dispărut",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.02c613acd9724cb37f5f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "<Судя по вашей находке, Филлиона постигла какая-то беда. А вдруг он где-то рядом и нуждается в помощи. Вы замечаете пещеру с северной стороны от вас. Пожалуй, стоит продолжить поиски там.>",
       "dialogue": {
@@ -704,6 +750,50 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "812fa5e36aa62bb69fe095b370995c18cddecadf859218c4bfdd507f4c10fec1"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "<จากสิ่งที่เจ้าเพิ่งพบ มีความเป็นไปได้สูงว่า Fillion ประสบเคราะห์ร้ายที่นี่ เขาอาจยังอยู่แถวนี้และอาจต้องการความช่วยเหลือ เจ้าเห็นถ้ำแห่งหนึ่งอยู่ทางเหนือจากจุดที่เจ้ายืนอยู่ เจ้าน่าจะไปตามหาเขาต่อที่นั่น>",
+      "dialogue": {
+        "02c613acd9724cb37f5f": "ขะ... ขอบคุณนะ คนแปลกหน้า ข้ากำลังกลับจากภารกิจที่ Overlook Standing Stones แล้วจู่ๆ ก็ถูกพวก Windshaper ซุ่มโจมตี พวกมันบังคับให้ข้าไปที่ปากถ้ำและทิ้งข้าไว้ตรงนั้น ทั้งเลือดไหลและแทบหมดสติ สิ่งสุดท้ายที่ข้าจำได้ก่อนจะสลบไปคือสัตว์มีปีกตัวมหึมาโผล่ออกมาจากถ้ำแล้วโฉบเอาตัวข้าไป\n\nข้าว่าคงพูดได้เต็มปากว่าถ้าเจ้าไม่มาช่วย ข้าคงกลายเป็นอาหารเย็นของเจ้าสัตว์นั่นกับลูกๆ ของมันไปแล้ว"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ตามหา Fillion Flamebreeze",
+          "type": "monster"
+        }
+      ],
+      "summary": "ตามหา Fillion Flamebreeze ต่อไป",
+      "title": "นักปราชญ์ที่หายตัวไป",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.02c613acd9724cb37f5f": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -808,7 +898,7 @@
     "zhCN": {
       "description": "<从你的发现来看，菲里昂很可能在这里遭遇了不测。他也许还在附近，需要帮助。你看到北面不远处有个山洞，应该到那里继续找他。>",
       "dialogue": {
-        "02c613acd9724cb37f5f": "谢……谢谢你，陌生人。我完成眺望台立石的任务后正要返回，突然遭到塑风者伏击。他们把我逼到洞口，丢在那里，任我流血，几乎失去意识。昏迷前我最后记得的，是一头巨大的有翼野兽从洞里出来，把我抓走了。\n\n我想可以肯定地说，如果你没有出现，我就成了那头野兽和它幼崽的晚餐。"
+        "02c613acd9724cb37f5f": "谢……谢谢你，陌生人。我从瞰台立石办完差事回来，半路突然遭到塑风者伏击。他们把我逼到洞口，就把我扔在了那里。当时我还流着血，神志也不清了。昏过去之前，我只记得一头巨大的有翼野兽从洞里出来，把我抓了起来。\n\n要不是你赶来，我准成了那头野兽和它幼崽的晚餐。"
       },
       "objectiveLines": [
         {
@@ -827,9 +917,11 @@
             "sourceLocale": "zhCN"
           },
           "dialogue.02c613acd9724cb37f5f": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhCN",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhCN@20261130T164833Z",
+            "sourceSha256": "5476f4406d95319a93b2e814444ac5d172d95306f543dc74267a84fce9d09bdc"
           },
           "objectiveLines.1": {
             "origin": "original",

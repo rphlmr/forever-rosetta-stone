@@ -221,7 +221,7 @@ function Addon:GetClientLabelFormats(text, locale, allowed)
     end
     for key in pairs(keys) do
         if not allowed or allowed[key] ~= nil then
-            formats[key] = Label(key, locale) or (allowed and allowed[key])
+            formats[key] = Label(key, locale) or (allowed and allowed[key]) or nil
         end
     end
     -- Retain specialized fixture/adaptor keys outside the shared registry.

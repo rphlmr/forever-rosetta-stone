@@ -20,7 +20,7 @@
   },
   "locales": {
     "csCZ": {
-      "description": "Nejzuřivější felová chiméra Hyjalu se jmenuje Ghansurok. Snáší se z výšky a loví zvěř, která se nestihla schovat do nor. A nejen to – kvůli ní jsou lety na hipogryfech na Hyjal a zpátky ještě nervóznější než obvykle!\n\nNejdřív ulov jednoho z nočních šavlozubů, kteří se skrývají ve stínech u vrcholu. Pak maso z padlé kočky polož někam na severní hřeben, kde se chiméry krmí.\n\nNalákej k němu Ghansuroka. Zabij tu bestii a vrať se s jejím srdcem. Marn ho prozkoumá a pomůže tak Hyjal uzdravit.",
+      "description": "Nejzuřivější felová chiméra Hyjalu se jmenuje Ghansurok. Snáší se z výšky a loví zvěř, která se nestihla schovat do nor. A nejen to, kvůli ní jsou lety na hipogryfech na Hyjal a zpátky ještě nervóznější než obvykle!\n\nNejdřív ulov jednoho z nočních šavlozubů, kteří se skrývají ve stínech u vrcholu. Pak maso z padlé kočky polož někam na severní hřeben, kde se chiméry krmí.\n\nNalákej k němu Ghansuroka. Zabij tu bestii a vrať se s jejím srdcem. Marn ho prozkoumá a pomůže tak Hyjal uzdravit.",
       "dialogue": {
         "a3bdafed3e761c4a7a6d": "Ghansurok je stejně jedovatý jako zuřivý. Nesmíte váhat.",
         "a77fd4e8cd46a50317e6": "Nebe i kopce teď budou mnohem bezpečnější. Děkuji, $N. Tím jedem jsme trpěli příliš dlouho."
@@ -45,7 +45,7 @@
             "origin": "community",
             "source": "czechForever",
             "sourceLocale": "csCZ",
-            "sourceRevision": "0.7.3"
+            "sourceRevision": "0.8.6"
           },
           "dialogue.a3bdafed3e761c4a7a6d": {
             "origin": "ai",
@@ -831,6 +831,56 @@
         }
       }
     },
+    "roRO": {
+      "description": "Cea mai feroce himeră demonică din Hyjal este cunoscută drept Ghansurok. Îi place să se năpustească asupra animalelor sălbatice surprinse în afara vizuinilor. Mai mult, face călătoriile cu hipogrifii spre și dinspre Hyjal mai stresante decât de obicei!\r\n\r\nMai întâi, vânează unul dintre sabrii nopții care se ascund în umbrele vârfului. Apoi, pune carnea felinei doborâte undeva pe creasta nordică, unde se hrănesc himerele.\r\n\r\nAdu-l pe Ghansurok spre ea. Ucide fiara și întoarce-te cu inima ei. Marn o va studia pentru a ajuta la vindecarea Hyjalului.",
+      "dialogue": {
+        "a3bdafed3e761c4a7a6d": "Ghansurok este pe cât de toxic, pe atât de feroce. Nu trebuie să eziți.",
+        "a77fd4e8cd46a50317e6": "Cerul și dealurile vor fi mult mai sigure acum. Mulțumesc, $N. Am suferit prea mult timp din cauza veninului său otrăvitor."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Ghansurok ademenit cu carne de sabru al nopții",
+          "type": "monster"
+        }
+      ],
+      "summary": "Ucide un Gardian sabru al nopții, apoi ademenește-l și ucide-l pe Ghansurok folosind pulpa Gardianului sabru al nopții pe creasta nordică a vârfului.\r\n\r\nÎntoarce-te cu inima himerei.",
+      "title": "Ademenește fiara",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a3bdafed3e761c4a7a6d": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a77fd4e8cd46a50317e6": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Гансурок – самая злобная химера Скверны на всем Хиджале. Он любит охотиться, пикируя на зверей, осмелившихся покинуть нору. Кроме того, пока здесь свирепствует этот зверь, путешествия на гиппогрифах до горы и обратно стали уж очень напряженными!\r\n\r\nВыследи одного из ночных саблезубов, что прячутся в тенях скал, и убей. Затем оставь его тушу на северной гряде, где любит кормиться химера.\r\n\r\nПримани туда Гансурока. Убей зверя и возвращайся с его сердцем. Марн изучит его, чтобы помочь исцелить Хиджал.",
       "dialogue": {
@@ -953,6 +1003,56 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "8d55b21a9390dd2f0a83bbe801a32bc16619639ba25ac80c4205c1d6025d3013"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ไคเมราปีศาจที่ดุร้ายที่สุดแห่ง Hyjal มีชื่อว่า Ghansurok มันชอบโฉบลงมาล่าสัตว์ที่ออกมานอกโพรง แถมยังทำให้การเดินทางเข้าออก Hyjal ด้วยฮิปโปกริฟฟ์น่าหวาดหวั่นกว่าปกติอีกด้วย!\r\n\r\nก่อนอื่น จงตามล่า Nightsaber ตัวหนึ่งที่ซ่อนอยู่ในเงามืดบนยอดเขา จากนั้นนำเนื้อของมันไปวางไว้ที่ใดสักแห่งบนสันเขาทางเหนือซึ่งเป็นแหล่งหากินของเหล่าไคเมรา\r\n\r\nล่อ Ghansurok ไปหาเหยื่อ สังหารมันแล้วนำหัวใจกลับมา Marn จะศึกษาหัวใจนั้นเพื่อช่วยเยียวยา Hyjal",
+      "dialogue": {
+        "a3bdafed3e761c4a7a6d": "Ghansurok มีพิษร้ายไม่แพ้ความดุร้ายของมัน เจ้าต้องอย่าได้ลังเล",
+        "a77fd4e8cd46a50317e6": "ท้องฟ้าและเนินเขาจะปลอดภัยขึ้นมากแล้ว ขอบใจเจ้า $N พวกเราต้องทนทุกข์กับพิษร้ายนั่นมานานเกินไปแล้ว"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} ล่อ Ghansurok ด้วยเนื้อ Nightsaber แล้ว",
+          "type": "monster"
+        }
+      ],
+      "summary": "สังหาร Nightsaber Guardian แล้วใช้เนื้อสะโพกของมันล่อ Ghansurok ออกมาสังหารบนสันเขาทางเหนือของยอดเขา\r\n\r\nนำหัวใจของไคเมรากลับมา",
+      "title": "ล่ออสูร",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a3bdafed3e761c4a7a6d": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.a77fd4e8cd46a50317e6": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

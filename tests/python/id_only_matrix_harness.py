@@ -228,8 +228,8 @@ class IdOnlyHarness:
             GetLocale = function() return 'enUS' end
             canaccessallvalues = function() return true end
             UnitName = function() return 'TestName' end
-            UnitClass = function() return 'Warrior', 'WARRIOR' end
-            UnitRace = function() return 'Human', 'Human' end
+            UnitClass = function() return 'Warrior', 'WARRIOR', 1 end
+            UnitRace = function() return 'Human', 'Human', 1 end
             UnitSex = function() return HarnessProfile.sex end
             UnitLevel = function(unit)
                 if unit ~= 'player' then return HarnessForbidden('unsupportedContext:UnitLevel') end

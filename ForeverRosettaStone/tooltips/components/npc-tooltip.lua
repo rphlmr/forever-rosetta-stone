@@ -70,6 +70,17 @@ local function GetGlobalFormat(key, locale)
     if ok and Readable(value, "string") and value ~= "" then return value end
 end
 
+local npcLevelFormatKeys = {
+    "UNIT_LEVEL_TEMPLATE", "UNIT_PLUS_LEVEL_TEMPLATE", "UNIT_LETHAL_LEVEL_TEMPLATE",
+    "UNIT_TYPE_LEVEL_TEMPLATE", "UNIT_TYPE_PLUS_LEVEL_TEMPLATE", "UNIT_TYPE_LETHAL_LEVEL_TEMPLATE",
+    "UNIT_LEVEL_DEAD_TEMPLATE", "UNIT_LETHAL_LEVEL_DEAD_TEMPLATE",
+}
+local npcClassificationKeys = { "ELITE", "BOSS" }
+
+local function GetNpcClassification(targets, locale, index)
+    return targets and targets[index] or GetGlobalFormat(npcClassificationKeys[index], locale)
+end
+
 -- A format that is only "%s" would match any line; a usable owner title needs literal text.
 local function IsOwnerFormat(format)
     return Readable(format, "string") and Normalize((format:gsub("%%%d*%$?s", ""))) ~= ""
@@ -306,30 +317,36 @@ function Addon:TranslateNpcTooltipText(text, locale, npcID)
     local sourceLocale = GetLocale()
     sourceLocale = self.npcTooltipSourceLocales[sourceLocale] or sourceLocale
     local source, target = self.npcTooltipData[sourceLocale], self.npcTooltipData[locale]
-    if not source or not target then return end
-    if Normalize(text) == Normalize(source.pvp) then return target.pvp end
+    if not source then return end
+    if Normalize(text) == Normalize(source.pvp) then
+        return target and target.pvp or GetGlobalFormat("PVP_ENABLED", locale)
+    end
     local classifications = self.npcTooltipClassifications[sourceLocale]
     local targetClassifications = self.npcTooltipClassifications[locale]
-    if classifications and targetClassifications then
+    if classifications then
         for index, value in ipairs(classifications) do
-            if Normalize(text) == Normalize(value) then return targetClassifications[index] end
+            if Normalize(text) == Normalize(value) then
+                return GetNpcClassification(targetClassifications, locale, index)
+            end
         end
     end
     -- Newer clients append the classification to the level row: "Level 61 (Elite)". Translate the level
     -- part with the format pass below and re-attach the classification from the owned label lists.
     local levelPart, classification = Normalize(text):match("^(.-) %((.-)%)$")
-    if levelPart and classifications and targetClassifications then
+    if levelPart and classifications then
         for index, value in ipairs(classifications) do
-            if classification == Normalize(value) and targetClassifications[index] then
-                local translatedLevel = self:TranslateNpcTooltipText(levelPart, locale)
-                if translatedLevel then return translatedLevel .. " (" .. targetClassifications[index] .. ")" end
+            if classification == Normalize(value) then
+                local label = GetNpcClassification(targetClassifications, locale, index)
+                local translatedLevel = label and self:TranslateNpcTooltipText(levelPart, locale)
+                if translatedLevel then return translatedLevel .. " (" .. label .. ")" end
             end
         end
     end
     for index, format in ipairs(source.formats) do
         local arguments = not format:find("%%[%d%$]*s") and MatchFormat(text, format)
         if arguments then
-            return RenderFormat(target.formats[index], arguments)
+            local targetFormat = target and target.formats[index] or GetGlobalFormat(npcLevelFormatKeys[index], locale)
+            return targetFormat and RenderFormat(targetFormat, arguments)
         end
     end
     local ownerTitle = TranslateOwnerTitle(text, sourceLocale, locale)

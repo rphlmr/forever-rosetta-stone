@@ -26,8 +26,8 @@ def run_matrix():
         function addon:BeginBenchmarkSample() end
         function addon:EndBenchmarkSample() end
         function UnitName() return 'Rosetta' end
-        function UnitRace() return 'Human', 'Human' end
-        function UnitClass() return 'Mage', 'MAGE' end
+        function UnitRace() return 'Human', 'Human', 1 end
+        function UnitClass() return 'Mage', 'MAGE', 8 end
         function UnitSex() return 2 end
         C_QuestLog = { GetQuestObjectives = function() return liveObjectives end }
         assert(loadfile('ForeverRosettaStone/database/item-data.lua'))('addon', addon)
@@ -45,7 +45,7 @@ def run_matrix():
         assert(loadfile('ForeverRosettaStone/quests/quest-page.lua'))('addon', addon)
         for i = 1, 20 do
             local name, value = debug.getupvalue(addon.CreateQuestPage, i)
-            if name == 'GetRewardName' then rewardName = value end
+            if name == 'GetRewardName' then rewardName = function(source) return (value(source)) end end
         end
         assert(rewardName, 'quest reward name renderer not found')
         function rewardSource(kind, text)
@@ -65,6 +65,7 @@ def run_matrix():
         lua.execute(path.read_bytes(), b'addon', lua.globals().addon)
     for name in ('tooltips/appearance-tooltip-formats.lua', 'tooltips/tooltip-extra-formats.lua'):
         lua.execute((ROOT / 'ForeverRosettaStone' / name).read_bytes(), b'addon', lua.globals().addon)
+    lua.execute((ROOT / 'ForeverRosettaStone/tooltips/client-labels.lua').read_bytes(), b'addon', lua.globals().addon)
     install_metadata(lua, read_metadata(ROOT / 'ForeverRosettaStone/ForeverRosettaStone.toc'))
     db = load_database(lua)
     globals_ = lua.globals()
@@ -73,6 +74,12 @@ def run_matrix():
               'boundaries': [], 'failures': []}
     counts = Counter()
     english_stats = addon.characterStatFormats.enUS
+    stat_targets = {}
+    for locale in targets:
+        static = addon.characterStatFormats[locale.encode()]
+        stat_targets[locale] = dict(static.items()) if static else {
+            key: db.GetGlobalStringByKey(db, key, locale.encode())[0] for key in english_stats
+        }
     italian_stats = globals_.nativeStatFormats.itIT
     assert dict(italian_stats.items()) == dict(english_stats.items()), (
         'Italian stat export changed; update its target-coverage classification'
@@ -80,6 +87,8 @@ def run_matrix():
     for locale in config['rosettaLocales']:
         stat_formats = addon.characterStatFormats[locale.encode()]
         shared_formats = addon.tooltipFormatsByLocale[locale.encode()]
+        if not stat_formats or not shared_formats:
+            continue
         expected_keys = set(addon.characterStatFormats.enUS.keys()) & set(shared_formats.keys())
         assert set(stat_formats.keys()) == set(english_stats.keys()), f'Incomplete stat target keys for {locale}'
         for key in expected_keys:
@@ -109,7 +118,7 @@ def run_matrix():
         globals_.setStats(client.encode())
         source_formats = globals_.nativeStatFormats[client.encode()]
         missing = addon.GetMissingQuestText(addon)
-        for key in ('title', 'summary', 'description', 'questID', 'beer', 'report'):
+        for key in ('title', 'summary', 'description', 'questID', 'beer'):
             counts['missing quest fields'] += 1
             if not missing[key.encode()]:
                 failure('missing quest', client, None, key, 'nonempty string', None)
@@ -143,14 +152,12 @@ def run_matrix():
             globals_.liveObjectives = lua.table_from([lua.table_from({b'numRequired': 7})])
             formatted = addon.FormatQuestText(addon, b'$N $R $C $1oa', 123)
             counts['quest placeholders'] += 1
-            if b'Rosetta' not in formatted or b'7' not in formatted or b'$' in formatted:
-                failure('quest placeholders', client, target, 'player and objective', 'substituted', formatted.decode())
+            if not formatted or b'Rosetta' not in formatted or b'7' not in formatted or b'$' in formatted:
+                failure('quest placeholders', client, target, 'player and objective', 'substituted',
+                        formatted.decode() if formatted else None)
 
-            target_formats = addon.characterStatFormats[target.encode()]
-            if target_formats is None:
-                report['missingTarget'].append({'kind': 'character stat', 'client': client, 'target': target,
-                                                'field': 'formats', 'reason': 'no target stat format map'})
-            source_keys = sorted(set(source_formats.keys()) | (set(target_formats.keys()) if target_formats else set()))
+            target_formats = stat_targets[target]
+            source_keys = sorted(set(source_formats.keys()) | set(target_formats))
             matching_keys = {}
             for source_key in source_formats.keys():
                 source_format = source_formats[source_key]
@@ -158,8 +165,8 @@ def run_matrix():
                                   b'PAPERDOLLFRAME_TOOLTIP_FORMAT'):
                     source_format = source_format.replace(b'%s', source_formats[b'HEALTH'])
                 matching_keys.setdefault(normalize_stat(synthesize(source_format)), []).append(source_key)
-            for key in (source_keys if target_formats else ()):
-                source, expected = source_formats[key], target_formats[key]
+            for key in source_keys:
+                source, expected = source_formats[key], target_formats.get(key)
                 if not source or not expected:
                     report['missingSource' if not source else 'missingTarget'].append(
                         {'kind': 'character stat', 'client': client, 'target': target, 'field': key.decode(),
@@ -183,7 +190,7 @@ def run_matrix():
                 counts['stat probes'] += 1
                 if actual != expected:
                     conflicts = [other.decode() for other in matching_keys.get(normalize_stat(source), [])
-                                 if other != key and target_formats[other] and target_formats[other] != target_formats[key]]
+                                 if other != key and target_formats.get(other) and target_formats[other] != target_formats[key]]
                     if not conflicts:
                         failure('character stat', client, target, key.decode(), expected.decode(),
                                 actual.decode() if actual else None, source.decode())

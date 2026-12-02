@@ -70,7 +70,8 @@ class ClientLabelTests(unittest.TestCase):
         cls.lua.execute(b'''
             canaccessallvalues = function() return true end
             GetLocale = function() return sourceLocale end
-            Enum = {TooltipDataLineType = {UsageRequirement = 43}}
+            Enum = {TooltipDataLineType = {UsageRequirement = 43, SellPrice = 11}}
+            MoneyFormatterUtil = {FormatMoney = function(amount) return amount .. '|Tcoin|t' end}
             ForeverRosettaStoneDB = {GetItemRules = function() return nil end}
             addon = {itemTooltipLabels = {}, itemSubclasses = {}}
         ''')
@@ -104,6 +105,18 @@ class ClientLabelTests(unittest.TestCase):
         self.assertIn('WARDROBE_TOOLTIP_TRANSMOGRIFIER', keys)
         self.assertIn('LARGE_NUMBER_SEPERATOR', keys)
         self.assertFalse((ROOT / 'ForeverRosettaStone/locales/client-labels').exists())
+
+    def test_typed_sell_price_can_use_catalog_only_labels(self):
+        self.lua.globals().sourceLocale = b'frFR'
+        line = self.lua.table_from({b'type': 11, b'leftText': b'Prix de vente', b'price': 12345})
+        for locale in (b'ltLT', b'thTH'):
+            label = self.addon.GetClientLabel(self.addon, b'SELL_PRICE', locale)
+            self.assertTrue(label)
+            left, right, incomplete = self.addon.GetLocalizedTooltipLine(self.addon, line, b'item', 0, locale)
+            self.assertTrue(left.startswith(label.rstrip()), (locale, left))
+            self.assertTrue(left.endswith(b'12345|Tcoin|t'))
+            self.assertIsNone(right)
+            self.assertIsNone(incomplete)
 
     def test_shared_formats_resolve_repeated_captures_once_per_row(self):
         self.lua.globals().sourceLocale = b'frFR'
@@ -167,8 +180,7 @@ class ClientLabelTests(unittest.TestCase):
         item = json.loads((ROOT / 'catalogs/items/279968.json').read_text())
         category_id = item['tooltipData']['requirements']['skillCategoryID']
         category = json.loads((ROOT / f'catalogs/professioncategories/{category_id}.json').read_text())
-        targets = ['csCZ', 'daDK', 'deDE', 'enUS', 'esES', 'esMX', 'frFR', 'hrHR', 'itIT',
-                   'koKR', 'plPL', 'ptBR', 'ruRU', 'svSE', 'trTR', 'ukUA', 'zhCN', 'zhTW']
+        targets = load_catalog(ROOT, 'quests', ids=[])['locales']
         install = self.lua.eval(b'''function(values)
             for key, value in pairs(values) do _G[key] = value end
         end''')

@@ -2,7 +2,7 @@
   "areaId": 616,
   "locales": {
     "csCZ": {
-      "description": "Mezi pichlavými keři leží pevný batoh nacpaný vybavením pro přežití a rádiovými přijímači. Na jednom z rádií bliká kontrolka.\n\nSáhneš po batohu a rádio připevněné k němu s bzučením ožije.\n\n„Pilot přítomen! Gnómský polohovací systém navazuje spojení!\n\nPotvrzuji obsah k výdeji: Aviator's Survival Kit, na 3 dny, univerzální velikost, množství: 1\n\nProsím vyčkat, než se pojistný mechanismus před otevřením bezpečně vybije.“",
+      "description": "Mezi pichlavými keři leží pevný batoh nacpaný vybavením pro přežití a rádiovými přijímači. Na jednom z rádií bliká kontrolka.\n\nSáhneš po batohu a rádio připevněné k němu s bzučením ožije.\n\n„Pilot přítomen! Gnómský polohovací systém navazuje spojení!\n\nPotvrzuji obsah k výdeji: Aviator's Survival Kit, na tři dny, univerzální velikost, množství jedna.\n\nProsím vyčkat, než se pojistný mechanismus před otevřením bezpečně vybije.“",
       "objectiveLines": [
         {
           "index": 1,
@@ -18,7 +18,7 @@
             "origin": "community",
             "source": "czechForever",
             "sourceLocale": "csCZ",
-            "sourceRevision": "0.7.3"
+            "sourceRevision": "0.8.6"
           },
           "objectiveLines.1": {
             "origin": "ai",
@@ -468,7 +468,7 @@
           "type": "monster"
         }
       ],
-      "summary": "Wait until you can safely open the Personal Survival Pack.",
+      "summary": "Aguarde até poder abrir o Pacote de Sobrevivência Pessoal com segurança.",
       "title": "Controle de solo chamando Trocamola",
       "translationMetadata": {
         "fields": {
@@ -486,13 +486,49 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "enUS",
-            "sourceRevision": "a444a6418113ae0fce5d30c897674132e756ba1d"
+            "sourceLocale": "ptBR",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "ptBR"
+          }
+        }
+      }
+    },
+    "roRO": {
+      "description": "Un rucsac rezistent, îndesat cu echipament de supraviețuire și receptoare radio, zace între niște tufișuri spinoase. Un indicator luminos clipește pe unul dintre aparatele radio.\r\n\r\nÎntinzi mâna spre rucsac, iar aparatul radio prins de el pornește cu un bâzâit.\r\n\r\n„Pilot prezent! Sistemul Gnom de Poziționare stabilește conexiunea!\r\n\r\nConfirmarea conținutului care urmează să fie eliberat: Kit de supraviețuire pentru aviator, trei zile, mărime universală, cantitate: unu\r\n\r\nVă rugăm să așteptați descărcarea în siguranță a mecanismului de securitate înainte de deschidere.”",
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Pachet personal de supraviețuire descărcat în siguranță",
+          "type": "monster"
+        }
+      ],
+      "summary": "Așteaptă până când poți deschide în siguranță Pachetul personal de supraviețuire.",
+      "title": "Conținut sub presiune",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -570,6 +606,42 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "839a7e94e204dd4d215584a62b9bcfecba2227c50b924ae0294ba92f674177d6"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "เป้สะพายหลังแข็งแรงที่อัดแน่นด้วยอุปกรณ์เอาชีวิตรอดและเครื่องรับวิทยุวางอยู่ระหว่างพุ่มไม้หนาม ไฟแสดงสถานะบนวิทยุเครื่องหนึ่งกำลังกะพริบ\r\n\r\nคุณเอื้อมมือไปหยิบกระเป๋า แล้ววิทยุที่รัดอยู่กับเป้ก็ส่งเสียงซ่าขึ้นมา\r\n\r\n\"พบนักบิน! ระบบระบุตำแหน่งโนมกำลังสร้างการเชื่อมต่อ!\r\n\r\nยืนยันสิ่งของที่จะจ่าย: ชุดเอาชีวิตรอดของนักบิน สำหรับสามวัน ขนาดเดียว จำนวนหนึ่งชุด\r\n\r\nโปรดรอขณะกลไกนิรภัยปลดปล่อยแรงดันอย่างปลอดภัยก่อนเปิด\"",
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "ปลดปล่อยแรงดันจากชุดเอาชีวิตรอดส่วนบุคคลอย่างปลอดภัยแล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "รอจนกว่าจะเปิดชุดเอาชีวิตรอดส่วนบุคคลได้อย่างปลอดภัย",
+      "title": "สิ่งของภายในมีแรงดัน",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

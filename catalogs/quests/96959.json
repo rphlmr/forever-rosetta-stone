@@ -12,7 +12,7 @@
   },
   "locales": {
     "csCZ": {
-      "description": "Válka.\n\nVolání našich klanů ke mně dolehlo pozdě. Bitva už byla pryč a mé čepeli odpověděl jen popel.\n\nMé poslání se kuje nanovo.\n\nTahle hora si pamatuje sílu – prastarou moc, která se nese v jejích větrech a dlí v jejích vodách. Chci si vysloužit právo kráčet po jejím hřbetu a dojít k padlé pevnosti, která leží na cestě k vrcholu.\n\nDémoni znesvěcují tyhle hroby. Než budu bojovat po tvém boku, musím vědět, že na to máš. Zapal oba ohně a vrať se ke mně. Jejich plameny vylákají našeho nepřítele.",
+      "description": "Válka.\n\nVolání našich klanů ke mně dolehlo pozdě. Bitva už byla pryč a mé čepeli odpověděl jen popel.\n\nMé poslání se kuje nanovo.\n\nTahle hora si pamatuje sílu, prastarou moc, která se nese v jejích větrech a dlí v jejích vodách. Chci si vysloužit právo kráčet po jejím hřbetu a dojít k padlé pevnosti, která leží na cestě k vrcholu.\n\nDémoni znesvěcují tyhle hroby. Než budu bojovat po tvém boku, musím vědět, že na to máš. Zapal oba ohně a vrať se ke mně. Jejich plameny vylákají našeho nepřítele.",
       "dialogue": {
         "85495d108e3337255bdb": "Pach znovu zapálených hranic vyláká démonické velitele ven.\n\nTohle je naše šance ukončit jejich vládu."
       },
@@ -36,7 +36,7 @@
             "origin": "community",
             "source": "czechForever",
             "sourceLocale": "csCZ",
-            "sourceRevision": "0.7.3"
+            "sourceRevision": "0.8.6"
           },
           "dialogue.85495d108e3337255bdb": {
             "origin": "ai",
@@ -318,7 +318,7 @@
           "type": "object"
         }
       ],
-      "summary": "Light the two bonfires in Dae'gun and return to Yashiro.",
+      "summary": "Enciende las dos fogatas de Dae'gun y regresa con Yashiro.",
       "title": "Las fogatas del maestro del acero",
       "translationMetadata": {
         "fields": {
@@ -347,8 +347,8 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "enUS",
-            "sourceRevision": "a444a6418113ae0fce5d30c897674132e756ba1d"
+            "sourceLocale": "esMX",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
@@ -721,7 +721,7 @@
           "type": "object"
         }
       ],
-      "summary": "Light the two bonfires in Dae'gun and return to Yashiro.",
+      "summary": "Acenda as duas fogueiras em Dae'gun e volte a falar com Yashiro.",
       "title": "As fogueiras do mestre de espadas",
       "translationMetadata": {
         "fields": {
@@ -750,13 +750,67 @@
           "summary": {
             "origin": "community",
             "source": "questie",
-            "sourceLocale": "enUS",
-            "sourceRevision": "a444a6418113ae0fce5d30c897674132e756ba1d"
+            "sourceLocale": "ptBR",
+            "sourceRevision": "04f6d2784a11d5cb683dcf4650612c0f5378cce5"
           },
           "title": {
             "origin": "original",
             "source": "blizzard",
             "sourceLocale": "ptBR"
+          }
+        }
+      }
+    },
+    "roRO": {
+      "description": "Război.\r\n\r\nCând am răspuns chemării clanurilor noastre, bătălia trecuse, iar lamei mele i-a răspuns doar cenușa.\r\n\r\nȚelul meu se făurește din nou.\r\n\r\nAcest munte își amintește de putere--o putere străveche purtată de vânturile sale și păstrată în apele sale. Vreau să câștig dreptul de a-i străbate creasta, de a ajunge la fortăreața căzută de pe drumul către vârf.\r\n\r\nDemonii pângăresc aceste morminte. Înainte de a lupta alături de tine, trebuie să știu că ești în stare. Aprinde cele două ruguri și întoarce-te la mine. Flăcările lor ne vor atrage dușmanul afară.",
+      "dialogue": {
+        "85495d108e3337255bdb": "Comandanții demonilor vor fi atrași de mirosul acestor ruguri aprinse din nou.\n\nAceasta este șansa noastră de a pune capăt domniei lor."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} Rugul din sud aprins",
+          "type": "object"
+        },
+        {
+          "index": 2,
+          "text": "{current}/{required} Rugul din sud-est aprins",
+          "type": "object"
+        }
+      ],
+      "summary": "Aprinde cele două ruguri din Dae'gun și întoarce-te la Yashiro.",
+      "title": "Rugurile maestrului spadasin",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.85495d108e3337255bdb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -873,6 +927,60 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "ce7bc64c57e54ecfff13f4b39925135f42f2e37169414caaa05c0224c5cb208c"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "สงคราม\r\n\r\nกว่าข้าจะตอบรับเสียงเรียกของเหล่าเผ่า ศึกก็ผ่านพ้นไปแล้ว และมีเพียงเถ้าถ่านที่ตอบรับคมดาบของข้า\r\n\r\nบัดนี้เป้าหมายของข้าถูกหลอมขึ้นใหม่\r\n\r\nภูเขาลูกนี้ยังจดจำความแข็งแกร่ง พลังโบราณที่แฝงอยู่ในสายลมและสายน้ำของมัน ข้าจะพิสูจน์ตนให้คู่ควรแก่การเดินไปตามสันเขา จนถึงป้อมปราการที่ล่มสลายบนเส้นทางสู่ยอดเขา\r\n\r\nเหล่าปีศาจลบหลู่หลุมศพเหล่านี้ ก่อนที่ข้าจะร่วมรบเคียงข้างเจ้า ข้าต้องรู้ก่อนว่าเจ้ามีความสามารถเพียงพอ จงจุดกองไฟทั้งสองแล้วกลับมาหาข้า เปลวไฟจะล่อศัตรูของเราออกมา",
+      "dialogue": {
+        "85495d108e3337255bdb": "กลิ่นของกองไฟที่ถูกจุดขึ้นอีกครั้งจะล่อเหล่าผู้บัญชาการปีศาจออกมา\n\nนี่คือโอกาสที่เราจะยุติการครองอำนาจของพวกมัน"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "จุดกองไฟทางใต้แล้ว {current}/{required}",
+          "type": "object"
+        },
+        {
+          "index": 2,
+          "text": "จุดกองไฟทางตะวันออกเฉียงใต้แล้ว {current}/{required}",
+          "type": "object"
+        }
+      ],
+      "summary": "จุดกองไฟทั้งสองใน Dae'gun แล้วกลับไปหา Yashiro",
+      "title": "กองไฟของปรมาจารย์ดาบ",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.85495d108e3337255bdb": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.2": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }

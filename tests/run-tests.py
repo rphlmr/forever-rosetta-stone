@@ -89,6 +89,7 @@ for filename, class_name in (
 
 quest_fallbacks = runpy.run_path(str(root / 'tests/python/test-quest-ui-fallback-matrix.py'))
 assert not quest_fallbacks['run_matrix']()['failures'], 'Quest text fallback regressions failed'
+runpy.run_path(str(root / 'tests/python/test-character-stat-translations.py'))
 spell_refresh = runpy.run_path(str(root / 'tests/python/test-spell-value-refresh.py'))
 spell_refresh_suite = unittest.defaultTestLoader.loadTestsFromTestCase(spell_refresh['SpellValueRefreshTests'])
 assert unittest.TextTestRunner().run(spell_refresh_suite).wasSuccessful(), "Spell numeric refresh failed"
@@ -133,10 +134,11 @@ for entry in toc.read_text().splitlines():
 panel_xml = ET.parse(toc.parent / "quests/quest-panel.xml")
 namespace = {"ui": "http://www.blizzard.com/wow/ui/"}
 label_fonts = ET.parse(toc.parent / "settings/fonts.xml")
-label_font = label_fonts.find("ui:Font[@name='ForeverRosettaStoneExtendedLatinLabelFont']", namespace)
-assert label_font is not None and float(label_font.get("height", "0")) > 0, "WoW requires an explicit font height"
-font_path = label_font.attrib["font"].replace("\\", "/").removeprefix("Interface/AddOns/")
-assert (root / font_path).is_file(), f"Missing label font asset: {font_path}"
+for font_name in ("ForeverRosettaStoneExtendedLatinLabelFont", "ForeverRosettaStoneThaiLabelFont"):
+    label_font = label_fonts.find(f"ui:Font[@name='{font_name}']", namespace)
+    assert label_font is not None and float(label_font.get("height", "0")) > 0, "WoW requires an explicit font height"
+    font_path = label_font.attrib["font"].replace("\\", "/").removeprefix("Interface/AddOns/")
+    assert (root / font_path).is_file(), f"Missing label font asset: {font_path}"
 panel_template = panel_xml.find("ui:Frame", namespace)
 assert panel_template.attrib["inherits"] == "PortraitFrameTemplateNoCloseButton"
 layout = panel_template.find("ui:KeyValues/ui:KeyValue[@key='layoutType']", namespace)

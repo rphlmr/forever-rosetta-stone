@@ -325,6 +325,16 @@ class SpellLiveValueTests(LiveValueHarness, unittest.TestCase):
         result=self.lua.globals().item(159,430,44,native.encode(),b'frFR',b'frFR')
         self.assertEqual(result[0],native.encode())
 
+    def test_thai_hearthstone_uses_catalog_formats_and_live_values(self):
+        self.lua.execute(b"GetBindLocation = function() return 'Goldshire' end")
+        native = ('Use: Returns you to Goldshire.  Speak to an Innkeeper in a different place '
+                  'to change your home location. (1 |4Hr:Hr; Cooldown)')
+        text = self.lua.globals().item(6948, 8690, 44, native.encode(), b'enUS', b'thTH')[0]
+        self.assertIsNotNone(text)
+        self.assertTrue(text.startswith('ใช้: '.encode()))
+        self.assertIn(b'Goldshire', text)
+        self.assertIn('1 ชั่วโมง'.encode(), text)
+
     def test_item_ranges_and_cooldown_use_the_displayed_values(self):
         self.lua.execute('''
             local text=item(118,439,44,'Use: Restores 12-34 health. (2 Min Cooldown)','enUS','frFR')

@@ -573,7 +573,7 @@
       "dialogue": {
         "144673c56bec7defa0b9": "이제 모든 것이 당신에게 달렸어요, $N.",
         "587c281aa002021ebb1e": "대장간을 찾고 폭탄을 설치했군요... 이제 한 가지만 남았어요.",
-        "fb3b7ad2bc2a0f9046b3": "독의 근원은 아마도 대형 금속 제련로일 거예요. 죽음의 폐광에 들어가 제련로를 찾아 폭발물을 설치하세요.\n저는 달빛시내 뒤쪽 언덕에서 기다릴게요. 돌아오면 폭발물을 터뜨릴 수 있어요. 제련로가 사라지면 땅도 회복되기 시작하길 바라요."
+        "fb3b7ad2bc2a0f9046b3": "독의 원인은 아마 거대한 금속 가열로 같은 시설일 겁니다. 죽음의 폐광에 들어간 다음, 가열로를 찾아 폭발물을 설치해 주시겠습니까?\n저는 문브룩 뒤편 언덕에서 기다리겠습니다. 돌아오시는 대로 함께 폭발물을 터뜨리죠. 가열로만 없애면 이 땅도 다시 살아날 수 있을 겁니다."
       },
       "objectiveLines": [
         {
@@ -602,9 +602,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.fb3b7ad2bc2a0f9046b3": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "koKR",
+            "sourceRevision": "SpokenQuestsAudioAlliance_koKR@20261201T225145Z",
+            "sourceSha256": "c8a7b2f2fe83f1083bab3e7a5c938982857337ac949a75af44b287b2936e3ae5"
           },
           "objectiveLines.1": {
             "origin": "original",
@@ -803,6 +805,62 @@
         }
       }
     },
+    "roRO": {
+      "description": "Sursa otrăvii este probabil o mare forjă metalurgică. Găsește o cale de intrare în Deadmines și localizează forja, apoi amplasează explozibilii.\r\nTe voi aștepta pe dealurile din spatele Moonbrook. După ce te întorci, putem detona explozibilii. Să sperăm că, odată distrusă forja, ținutul va începe să se vindece.",
+      "dialogue": {
+        "144673c56bec7defa0b9": "Totul depinde acum de tine, $N.",
+        "587c281aa002021ebb1e": "Așadar, ai găsit forja și ai amplasat bomba... mai rămâne un singur lucru de făcut.",
+        "fb3b7ad2bc2a0f9046b3": "Sursa otrăvii este probabil o mare forjă metalurgică. Găsește o cale de intrare în Deadmines și localizează forja, apoi amplasează explozibilii.\nTe voi aștepta pe dealurile din spatele Moonbrook. După ce te întorci, putem detona explozibilii. Să sperăm că, odată distrusă forja, ținutul va începe să se vindece."
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "{current}/{required} explozibili amplasați",
+          "type": "monster"
+        }
+      ],
+      "summary": "Găsește forja ascunsă în Deadmines și amplasează explozibilii extradistructivi în apropiere. Apoi întâlnește-te cu Alba Fairmoon la ieșirea din Deadmines.",
+      "title": "Distrugere în Deadmines",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.144673c56bec7defa0b9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.587c281aa002021ebb1e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fb3b7ad2bc2a0f9046b3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          }
+        }
+      }
+    },
     "ruRU": {
       "description": "Скорее всего, источником яда является какой-то крупный металлургический горн. Проберись в Мертвые копи и найти этот горн, а затем заложи взрывчатку.\r\nЯ буду ждать тебя в холмах за Луноречьем. Мы детонируем взрывчатку, когда ты вернешься. Надеюсь, когда этот горн будет уничтожен, земля сможет исцелиться.",
       "dialogue": {
@@ -917,6 +975,62 @@
             "source": "ForeverRosettaStoneAI",
             "sourceLocale": "enUS",
             "sourceTextSha256": "436db195722295766734b688fc87d182d8a10d5c2643dc8a52b8ae07bffbd2a7"
+          }
+        }
+      }
+    },
+    "thTH": {
+      "description": "ต้นตอของพิษน่าจะเป็นเตาหลอมโลหะขนาดใหญ่สักชนิด จงหาทางเข้า Deadmines ตามหาเตาหลอม แล้ววางวัตถุระเบิด\r\nข้าจะรอเจ้าอยู่บนเนินเขาหลัง Moonbrook เมื่อเจ้ากลับมาแล้ว เราจะจุดระเบิดกัน หวังว่าเมื่อเตาหลอมถูกทำลาย ผืนดินจะเริ่มฟื้นตัวได้",
+      "dialogue": {
+        "144673c56bec7defa0b9": "ตอนนี้ทุกอย่างขึ้นอยู่กับเจ้าแล้ว $N",
+        "587c281aa002021ebb1e": "เจ้าพบเตาหลอมและวางระเบิดแล้วสินะ... เหลืออีกเพียงสิ่งเดียวที่ต้องทำ",
+        "fb3b7ad2bc2a0f9046b3": "ต้นตอของพิษน่าจะเป็นเตาหลอมโลหะขนาดใหญ่สักชนิด จงหาทางเข้า Deadmines ตามหาเตาหลอม แล้ววางวัตถุระเบิด\nข้าจะรอเจ้าอยู่บนเนินเขาหลัง Moonbrook เมื่อเจ้ากลับมาแล้ว เราจะจุดระเบิดกัน หวังว่าเมื่อเตาหลอมถูกทำลาย ผืนดินจะเริ่มฟื้นตัวได้"
+      },
+      "objectiveLines": [
+        {
+          "index": 1,
+          "text": "วางวัตถุระเบิดแล้ว {current}/{required}",
+          "type": "monster"
+        }
+      ],
+      "summary": "หาเตาหลอมที่ซ่อนอยู่ใน Deadmines และวางวัตถุระเบิดพลังทำลายสูงไว้ใกล้ๆ จากนั้นไปพบ Alba Fairmoon ที่ทางออก Deadmines",
+      "title": "ทำลายล้างใน Deadmines",
+      "translationMetadata": {
+        "fields": {
+          "description": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.144673c56bec7defa0b9": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.587c281aa002021ebb1e": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "dialogue.fb3b7ad2bc2a0f9046b3": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "objectiveLines.1": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "summary": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
+          },
+          "title": {
+            "origin": "ai",
+            "source": "ForeverRosettaStoneAI",
+            "sourceLocale": "enUS"
           }
         }
       }
@@ -1106,7 +1220,7 @@
       "dialogue": {
         "144673c56bec7defa0b9": "現在一切都靠你了，$N。",
         "587c281aa002021ebb1e": "你找到了熔爐，也安放了炸彈……現在只剩一件事要做。",
-        "fb3b7ad2bc2a0f9046b3": "毒物的來源很可能是一座大型冶金熔爐。想辦法進入死亡礦坑，找到熔爐並安放炸藥。\n我會在月溪鎮後方的山丘等你。等你回來，我們就能引爆炸藥。希望熔爐消失後，土地能開始恢復。"
+        "fb3b7ad2bc2a0f9046b3": "毒素的來源很可能與某種大型冶金熔爐有關。設法進入死亡礦坑並找到熔爐，然後放置炸藥。\n我會在月溪鎮後方的山丘上等你。等你回來之後，我們就可以引爆炸藥。但願隨著熔爐被摧毀，這片土地能開始恢復生機。"
       },
       "objectiveLines": [
         {
@@ -1135,9 +1249,11 @@
             "sourceLocale": "enUS"
           },
           "dialogue.fb3b7ad2bc2a0f9046b3": {
-            "origin": "ai",
-            "source": "ForeverRosettaStoneAI",
-            "sourceLocale": "enUS"
+            "origin": "community",
+            "source": "Spoken",
+            "sourceLocale": "zhTW",
+            "sourceRevision": "SpokenQuestsAudioAlliance_zhTW@20261130T165519Z",
+            "sourceSha256": "507af5e15d4fc195622c540b744ccead2b88a32dd962a80c884a9cebac65d401"
           },
           "objectiveLines.1": {
             "origin": "original",
